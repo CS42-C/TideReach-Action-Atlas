@@ -1,0 +1,20 @@
+site_id,name,site_type,basin_id,sub_basin,country,city_or_field,lat,lon,first_oil_year,pob
+HQ-OSL,Tidereach Group Headquarters,HQ,,,Norway,Oslo,59.91,10.75,,640
+GBS-KRK,GBS Europe,GBS,,,Poland,Kraków,50.06,19.94,,520
+GBS-BOG,GBS Americas,GBS,,,Colombia,Bogotá,4.71,-74.07,,430
+GBS-KUL,GBS Asia,GBS,,,Malaysia,Kuala Lumpur,3.14,101.69,,470
+GBS-CPT,GBS Africa,GBS,,,South Africa,Cape Town,-33.92,18.42,,310
+ALD,TR Aldebaran,FPSO,AMS,Santos,Brazil,Santos Basin,-25.2,-43.05,2019,160
+CAP,TR Capella,FPSO,AMS,Santos,Brazil,Santos Basin,-24.55,-42.35,2021,158
+MIR,TR Mira,FPSO,AMS,Santos,Brazil,Santos Basin,-25.85,-43.7,2023,165
+RIG,TR Rigel,FPSO,AMS,Campos,Brazil,Campos Basin,-22.4,-40.1,2016,150
+DEN,TR Deneb,FPSO,AMS,Campos,Brazil,Campos Basin,-21.85,-39.75,2018,152
+ALT,TR Altair,FPSO,ATL,Gulf of Guinea,Nigeria,Niger Delta offshore,3.55,5.05,2015,140
+VEG,TR Vega,FPSO,ATL,Gulf of Guinea,Ghana,Tano Basin,4.45,-2.9,2017,135
+SPI,TR Spica,FPSO,ATL,Gulf of Guinea,Equatorial Guinea,Rio Muni offshore,1.9,8.6,2014,130
+ANT,TR Antares,FPSO,ATL,Guyana-Suriname,Guyana,Stabroek area,8.1,-56.85,2022,170
+POL,TR Pollux,FPSO,ATL,Guyana-Suriname,Suriname,Block 58 area,7.55,-55.4,2025,168
+CAS,TR Castor,FPSO,APAC,Malaysia,Malaysia,Sarawak offshore,5.3,112.6,2016,120
+ELE,TR Electra,FPSO,APAC,Malaysia,Malaysia,Sabah offshore,6.15,115.05,2020,125
+BEL,TR Bellatrix,FPSO,APAC,NW Australia,Australia,Carnarvon Basin,-19.45,115.35,2018,110
+ACR,TR Acrux,FPSO,APAC,NW Australia,Australia,Exmouth Plateau,-19.95,112.9,2021,115

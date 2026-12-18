@@ -1,0 +1,26 @@
+class_id,name,discipline
+TURRET,Turret bearing system,Marine
+SWIVEL,Fluid swivel stack,Mechanical
+RISER,Flexible riser system,Integrity
+WINCH,Winch,Mechanical
+SEPARATOR,Production separator,Process Safety
+HEATEX,Heat exchanger,Mechanical
+COMPRESSOR,Centrifugal gas compressor,Mechanical
+VESSEL,Pressure vessel,Process Safety
+GASTREAT,Gas treatment skid,Process Safety
+PUMP_HP,High pressure injection pump,Mechanical
+PWT,Produced water treatment,Process Safety
+CHEMSKID,Chemical injection skid,Process Safety
+METERING,Fiscal metering skid,Instrumentation
+GTG,Gas turbine generator,Electrical
+EDG,Emergency diesel generator,Electrical
+UTILITY,Utility package,Mechanical
+AIRCOMP,Instrument air compressor,Instrumentation
+FLARE,Flare tower & tip,Process Safety
+FWPUMP,Fire water pump,Process Safety
+DELUGE,Deluge valve skid,Process Safety
+LIFEBOAT,Lifeboat & davit,Marine
+CRANE,Pedestal crane,Mechanical
+HOSEREEL,Offloading hose reel,Marine
+HULL,Hull structure & tanks,Structural
+PUMP,Cargo / ballast pump,Mechanical

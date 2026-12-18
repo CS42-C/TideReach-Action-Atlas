@@ -1,0 +1,617 @@
+equipment_id,site_id,area_id,equip_key,tag,name,class_id,model,install_year
+ALD:TUR,ALD,ALD:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2019
+ALD:SWV,ALD,ALD:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2019
+ALD:RIS,ALD,ALD:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2019
+ALD:MWN,ALD,ALD:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2019
+ALD:SEP1,ALD,ALD:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2019
+ALD:SEP2,ALD,ALD:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2019
+ALD:HTR,ALD,ALD:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2019
+ALD:CMP1,ALD,ALD:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2019
+ALD:CMP2,ALD,ALD:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Arden C-310,2019
+ALD:SCR,ALD,ALD:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2019
+ALD:DEH,ALD,ALD:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2019
+ALD:MEM,ALD,ALD:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,TEG unit T-4,2019
+ALD:WIP1,ALD,ALD:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Brannor WIP-6,2019
+ALD:WIP2,ALD,ALD:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2019
+ALD:PWT,ALD,ALD:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2019
+ALD:SRU,ALD,ALD:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2019
+ALD:CIS,ALD,ALD:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2023
+ALD:MET,ALD,ALD:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2022
+ALD:GTG1,ALD,ALD:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2019
+ALD:GTG2,ALD,ALD:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Varga VG-25,2019
+ALD:GTG3,ALD,ALD:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2019
+ALD:EDG,ALD,ALD:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2019
+ALD:CMS,ALD,ALD:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2021
+ALD:HMS,ALD,ALD:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2019
+ALD:IAC,ALD,ALD:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2019
+ALD:N2G,ALD,ALD:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2019
+ALD:FWM,ALD,ALD:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2019
+ALD:FLR,ALD,ALD:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2019
+ALD:FKO,ALD,ALD:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2019
+ALD:FWP1,ALD,ALD:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2019
+ALD:FWP2,ALD,ALD:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Fyrst FP-12,2019
+ALD:DLG,ALD,ALD:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2019
+ALD:LB1,ALD,ALD:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2019
+ALD:LB2,ALD,ALD:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2019
+ALD:CR1,ALD,ALD:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2019
+ALD:CR2,ALD,ALD:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2019
+ALD:CR3,ALD,ALD:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2019
+ALD:HWR,ALD,ALD:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2019
+ALD:HRL,ALD,ALD:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2019
+ALD:CT,ALD,ALD:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2019
+ALD:BT,ALD,ALD:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2019
+ALD:STK,ALD,ALD:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2019
+ALD:CPP,ALD,ALD:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Framnes CP-3,2019
+ALD:BLP,ALD,ALD:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2019
+CAP:TUR,CAP,CAP:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2021
+CAP:SWV,CAP,CAP:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2021
+CAP:RIS,CAP,CAP:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2021
+CAP:MWN,CAP,CAP:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2021
+CAP:SEP1,CAP,CAP:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2021
+CAP:SEP2,CAP,CAP:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2023
+CAP:HTR,CAP,CAP:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2021
+CAP:CMP1,CAP,CAP:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2022
+CAP:CMP2,CAP,CAP:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Arden C-310,2021
+CAP:SCR,CAP,CAP:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2021
+CAP:DEH,CAP,CAP:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2021
+CAP:MEM,CAP,CAP:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2021
+CAP:WIP1,CAP,CAP:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Brannor WIP-6,2022
+CAP:WIP2,CAP,CAP:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2021
+CAP:PWT,CAP,CAP:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Hydrocyclone HC-3,2021
+CAP:SRU,CAP,CAP:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2023
+CAP:CIS,CAP,CAP:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2021
+CAP:MET,CAP,CAP:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2021
+CAP:GTG1,CAP,CAP:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2021
+CAP:GTG2,CAP,CAP:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Varga VG-25,2021
+CAP:GTG3,CAP,CAP:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2021
+CAP:EDG,CAP,CAP:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2021
+CAP:CMS,CAP,CAP:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2021
+CAP:HMS,CAP,CAP:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2021
+CAP:IAC,CAP,CAP:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2021
+CAP:N2G,CAP,CAP:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2021
+CAP:FWM,CAP,CAP:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2021
+CAP:FLR,CAP,CAP:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2021
+CAP:FKO,CAP,CAP:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2021
+CAP:FWP1,CAP,CAP:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2023
+CAP:FWP2,CAP,CAP:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2021
+CAP:DLG,CAP,CAP:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2025
+CAP:LB1,CAP,CAP:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2021
+CAP:LB2,CAP,CAP:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2025
+CAP:CR1,CAP,CAP:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2021
+CAP:CR2,CAP,CAP:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Halvik HK-40,2021
+CAP:CR3,CAP,CAP:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2021
+CAP:HWR,CAP,CAP:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2021
+CAP:HRL,CAP,CAP:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2021
+CAP:CT,CAP,CAP:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2021
+CAP:BT,CAP,CAP:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2021
+CAP:STK,CAP,CAP:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2021
+CAP:CPP,CAP,CAP:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Framnes CP-3,2021
+CAP:BLP,CAP,CAP:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2021
+MIR:TUR,MIR,MIR:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2023
+MIR:SWV,MIR,MIR:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2023
+MIR:RIS,MIR,MIR:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2027
+MIR:MWN,MIR,MIR:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2026
+MIR:SEP1,MIR,MIR:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2023
+MIR:SEP2,MIR,MIR:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2023
+MIR:HTR,MIR,MIR:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2023
+MIR:CMP1,MIR,MIR:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2023
+MIR:CMP2,MIR,MIR:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2023
+MIR:SCR,MIR,MIR:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2023
+MIR:DEH,MIR,MIR:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2023
+MIR:MEM,MIR,MIR:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2023
+MIR:WIP1,MIR,MIR:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2023
+MIR:WIP2,MIR,MIR:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2023
+MIR:PWT,MIR,MIR:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2023
+MIR:SRU,MIR,MIR:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Hydrocyclone HC-3,2023
+MIR:CIS,MIR,MIR:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2023
+MIR:MET,MIR,MIR:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2023
+MIR:GTG1,MIR,MIR:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2023
+MIR:GTG2,MIR,MIR:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2027
+MIR:GTG3,MIR,MIR:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2023
+MIR:EDG,MIR,MIR:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2023
+MIR:CMS,MIR,MIR:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2023
+MIR:HMS,MIR,MIR:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2025
+MIR:IAC,MIR,MIR:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2023
+MIR:N2G,MIR,MIR:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2023
+MIR:FWM,MIR,MIR:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2023
+MIR:FLR,MIR,MIR:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2023
+MIR:FKO,MIR,MIR:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2023
+MIR:FWP1,MIR,MIR:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2023
+MIR:FWP2,MIR,MIR:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2023
+MIR:DLG,MIR,MIR:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2023
+MIR:LB1,MIR,MIR:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2023
+MIR:LB2,MIR,MIR:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2023
+MIR:CR1,MIR,MIR:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2023
+MIR:CR2,MIR,MIR:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Halvik HK-40,2023
+MIR:CR3,MIR,MIR:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2023
+MIR:HWR,MIR,MIR:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2023
+MIR:HRL,MIR,MIR:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2023
+MIR:CT,MIR,MIR:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2023
+MIR:BT,MIR,MIR:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2023
+MIR:STK,MIR,MIR:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2024
+MIR:CPP,MIR,MIR:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2023
+MIR:BLP,MIR,MIR:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2023
+RIG:TUR,RIG,RIG:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2016
+RIG:SWV,RIG,RIG:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2021
+RIG:RIS,RIG,RIG:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2016
+RIG:MWN,RIG,RIG:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2016
+RIG:SEP1,RIG,RIG:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2016
+RIG:SEP2,RIG,RIG:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2016
+RIG:HTR,RIG,RIG:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2016
+RIG:CMP1,RIG,RIG:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2016
+RIG:CMP2,RIG,RIG:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2016
+RIG:SCR,RIG,RIG:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2016
+RIG:DEH,RIG,RIG:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2016
+RIG:MEM,RIG,RIG:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,TEG unit T-4,2016
+RIG:WIP1,RIG,RIG:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2016
+RIG:WIP2,RIG,RIG:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2016
+RIG:PWT,RIG,RIG:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2016
+RIG:SRU,RIG,RIG:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Hydrocyclone HC-3,2016
+RIG:CIS,RIG,RIG:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2016
+RIG:MET,RIG,RIG:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2016
+RIG:GTG1,RIG,RIG:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2016
+RIG:GTG2,RIG,RIG:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2016
+RIG:GTG3,RIG,RIG:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2016
+RIG:EDG,RIG,RIG:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2016
+RIG:CMS,RIG,RIG:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2016
+RIG:HMS,RIG,RIG:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2016
+RIG:IAC,RIG,RIG:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2016
+RIG:N2G,RIG,RIG:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2016
+RIG:FWM,RIG,RIG:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2021
+RIG:FLR,RIG,RIG:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2016
+RIG:FKO,RIG,RIG:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2016
+RIG:FWP1,RIG,RIG:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2017
+RIG:FWP2,RIG,RIG:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2016
+RIG:DLG,RIG,RIG:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2016
+RIG:LB1,RIG,RIG:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2016
+RIG:LB2,RIG,RIG:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2016
+RIG:CR1,RIG,RIG:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2016
+RIG:CR2,RIG,RIG:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Halvik HK-40,2016
+RIG:CR3,RIG,RIG:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2016
+RIG:HWR,RIG,RIG:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2016
+RIG:HRL,RIG,RIG:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2016
+RIG:CT,RIG,RIG:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2016
+RIG:BT,RIG,RIG:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2016
+RIG:STK,RIG,RIG:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2016
+RIG:CPP,RIG,RIG:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2016
+RIG:BLP,RIG,RIG:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2016
+DEN:TUR,DEN,DEN:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2018
+DEN:SWV,DEN,DEN:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2018
+DEN:RIS,DEN,DEN:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2018
+DEN:MWN,DEN,DEN:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2018
+DEN:SEP1,DEN,DEN:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2018
+DEN:SEP2,DEN,DEN:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2021
+DEN:HTR,DEN,DEN:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2018
+DEN:CMP1,DEN,DEN:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2018
+DEN:CMP2,DEN,DEN:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2018
+DEN:SCR,DEN,DEN:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2018
+DEN:DEH,DEN,DEN:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2022
+DEN:MEM,DEN,DEN:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2018
+DEN:WIP1,DEN,DEN:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2022
+DEN:WIP2,DEN,DEN:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2019
+DEN:PWT,DEN,DEN:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2018
+DEN:SRU,DEN,DEN:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2018
+DEN:CIS,DEN,DEN:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2018
+DEN:MET,DEN,DEN:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2018
+DEN:GTG1,DEN,DEN:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2018
+DEN:GTG2,DEN,DEN:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2018
+DEN:GTG3,DEN,DEN:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Solenne SGT-30,2018
+DEN:EDG,DEN,DEN:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2021
+DEN:CMS,DEN,DEN:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2021
+DEN:HMS,DEN,DEN:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2018
+DEN:IAC,DEN,DEN:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2018
+DEN:N2G,DEN,DEN:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2018
+DEN:FWM,DEN,DEN:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2018
+DEN:FLR,DEN,DEN:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2018
+DEN:FKO,DEN,DEN:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2018
+DEN:FWP1,DEN,DEN:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2018
+DEN:FWP2,DEN,DEN:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2018
+DEN:DLG,DEN,DEN:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2018
+DEN:LB1,DEN,DEN:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2018
+DEN:LB2,DEN,DEN:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2018
+DEN:CR1,DEN,DEN:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2018
+DEN:CR2,DEN,DEN:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2022
+DEN:CR3,DEN,DEN:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2018
+DEN:HWR,DEN,DEN:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2018
+DEN:HRL,DEN,DEN:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2018
+DEN:CT,DEN,DEN:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2020
+DEN:BT,DEN,DEN:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2023
+DEN:STK,DEN,DEN:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2018
+DEN:CPP,DEN,DEN:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Framnes CP-3,2018
+DEN:BLP,DEN,DEN:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2018
+ALT:TUR,ALT,ALT:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2015
+ALT:SWV,ALT,ALT:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2015
+ALT:RIS,ALT,ALT:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2015
+ALT:MWN,ALT,ALT:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2015
+ALT:SEP1,ALT,ALT:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2015
+ALT:SEP2,ALT,ALT:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2019
+ALT:HTR,ALT,ALT:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2015
+ALT:CMP1,ALT,ALT:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2015
+ALT:CMP2,ALT,ALT:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2016
+ALT:SCR,ALT,ALT:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2015
+ALT:DEH,ALT,ALT:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2020
+ALT:MEM,ALT,ALT:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2015
+ALT:WIP1,ALT,ALT:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2015
+ALT:WIP2,ALT,ALT:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2016
+ALT:PWT,ALT,ALT:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Hydrocyclone HC-3,2015
+ALT:SRU,ALT,ALT:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Hydrocyclone HC-3,2015
+ALT:CIS,ALT,ALT:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2015
+ALT:MET,ALT,ALT:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2015
+ALT:GTG1,ALT,ALT:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2015
+ALT:GTG2,ALT,ALT:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Varga VG-25,2015
+ALT:GTG3,ALT,ALT:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2016
+ALT:EDG,ALT,ALT:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2015
+ALT:CMS,ALT,ALT:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2015
+ALT:HMS,ALT,ALT:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2015
+ALT:IAC,ALT,ALT:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2015
+ALT:N2G,ALT,ALT:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2015
+ALT:FWM,ALT,ALT:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2015
+ALT:FLR,ALT,ALT:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2015
+ALT:FKO,ALT,ALT:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2015
+ALT:FWP1,ALT,ALT:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2015
+ALT:FWP2,ALT,ALT:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2015
+ALT:DLG,ALT,ALT:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2015
+ALT:LB1,ALT,ALT:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2018
+ALT:LB2,ALT,ALT:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2015
+ALT:CR1,ALT,ALT:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Halvik HK-40,2015
+ALT:CR2,ALT,ALT:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2018
+ALT:CR3,ALT,ALT:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2015
+ALT:HWR,ALT,ALT:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2017
+ALT:HRL,ALT,ALT:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2016
+ALT:CT,ALT,ALT:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2015
+ALT:BT,ALT,ALT:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2015
+ALT:STK,ALT,ALT:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2015
+ALT:CPP,ALT,ALT:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2015
+ALT:BLP,ALT,ALT:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2015
+VEG:TUR,VEG,VEG:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2017
+VEG:SWV,VEG,VEG:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2017
+VEG:RIS,VEG,VEG:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2017
+VEG:MWN,VEG,VEG:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2017
+VEG:SEP1,VEG,VEG:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2017
+VEG:SEP2,VEG,VEG:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2017
+VEG:HTR,VEG,VEG:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2017
+VEG:CMP1,VEG,VEG:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2017
+VEG:CMP2,VEG,VEG:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2017
+VEG:SCR,VEG,VEG:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2017
+VEG:DEH,VEG,VEG:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2017
+VEG:MEM,VEG,VEG:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,TEG unit T-4,2017
+VEG:WIP1,VEG,VEG:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2017
+VEG:WIP2,VEG,VEG:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2017
+VEG:PWT,VEG,VEG:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Hydrocyclone HC-3,2017
+VEG:SRU,VEG,VEG:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2020
+VEG:CIS,VEG,VEG:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2018
+VEG:MET,VEG,VEG:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2017
+VEG:GTG1,VEG,VEG:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2017
+VEG:GTG2,VEG,VEG:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2017
+VEG:GTG3,VEG,VEG:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2017
+VEG:EDG,VEG,VEG:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2017
+VEG:CMS,VEG,VEG:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2017
+VEG:HMS,VEG,VEG:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2017
+VEG:IAC,VEG,VEG:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2021
+VEG:N2G,VEG,VEG:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2017
+VEG:FWM,VEG,VEG:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2017
+VEG:FLR,VEG,VEG:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2017
+VEG:FKO,VEG,VEG:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2017
+VEG:FWP1,VEG,VEG:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2017
+VEG:FWP2,VEG,VEG:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2018
+VEG:DLG,VEG,VEG:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2017
+VEG:LB1,VEG,VEG:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2017
+VEG:LB2,VEG,VEG:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2017
+VEG:CR1,VEG,VEG:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2017
+VEG:CR2,VEG,VEG:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2018
+VEG:CR3,VEG,VEG:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2017
+VEG:HWR,VEG,VEG:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2017
+VEG:HRL,VEG,VEG:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2017
+VEG:CT,VEG,VEG:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2017
+VEG:BT,VEG,VEG:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2017
+VEG:STK,VEG,VEG:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2017
+VEG:CPP,VEG,VEG:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2017
+VEG:BLP,VEG,VEG:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2017
+SPI:TUR,SPI,SPI:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2015
+SPI:SWV,SPI,SPI:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2014
+SPI:RIS,SPI,SPI:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2018
+SPI:MWN,SPI,SPI:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2014
+SPI:SEP1,SPI,SPI:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2014
+SPI:SEP2,SPI,SPI:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2014
+SPI:HTR,SPI,SPI:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2014
+SPI:CMP1,SPI,SPI:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2014
+SPI:CMP2,SPI,SPI:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2017
+SPI:SCR,SPI,SPI:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2014
+SPI:DEH,SPI,SPI:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2014
+SPI:MEM,SPI,SPI:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2018
+SPI:WIP1,SPI,SPI:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Brannor WIP-6,2014
+SPI:WIP2,SPI,SPI:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2014
+SPI:PWT,SPI,SPI:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2014
+SPI:SRU,SPI,SPI:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2014
+SPI:CIS,SPI,SPI:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2014
+SPI:MET,SPI,SPI:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2014
+SPI:GTG1,SPI,SPI:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2019
+SPI:GTG2,SPI,SPI:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2014
+SPI:GTG3,SPI,SPI:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2018
+SPI:EDG,SPI,SPI:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2014
+SPI:CMS,SPI,SPI:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2014
+SPI:HMS,SPI,SPI:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2014
+SPI:IAC,SPI,SPI:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2014
+SPI:N2G,SPI,SPI:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2017
+SPI:FWM,SPI,SPI:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2014
+SPI:FLR,SPI,SPI:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2014
+SPI:FKO,SPI,SPI:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2014
+SPI:FWP1,SPI,SPI:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2014
+SPI:FWP2,SPI,SPI:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Fyrst FP-12,2018
+SPI:DLG,SPI,SPI:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2014
+SPI:LB1,SPI,SPI:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2014
+SPI:LB2,SPI,SPI:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2014
+SPI:CR1,SPI,SPI:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2014
+SPI:CR2,SPI,SPI:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2014
+SPI:CR3,SPI,SPI:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2014
+SPI:HWR,SPI,SPI:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2014
+SPI:HRL,SPI,SPI:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2014
+SPI:CT,SPI,SPI:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2014
+SPI:BT,SPI,SPI:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2014
+SPI:STK,SPI,SPI:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2014
+SPI:CPP,SPI,SPI:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Framnes CP-3,2014
+SPI:BLP,SPI,SPI:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2014
+ANT:TUR,ANT,ANT:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2022
+ANT:SWV,ANT,ANT:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2022
+ANT:RIS,ANT,ANT:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2022
+ANT:MWN,ANT,ANT:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2022
+ANT:SEP1,ANT,ANT:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2024
+ANT:SEP2,ANT,ANT:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2022
+ANT:HTR,ANT,ANT:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2027
+ANT:CMP1,ANT,ANT:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2022
+ANT:CMP2,ANT,ANT:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Arden C-310,2022
+ANT:SCR,ANT,ANT:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2026
+ANT:DEH,ANT,ANT:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2022
+ANT:MEM,ANT,ANT:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2022
+ANT:WIP1,ANT,ANT:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Brannor WIP-6,2025
+ANT:WIP2,ANT,ANT:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2022
+ANT:PWT,ANT,ANT:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2027
+ANT:SRU,ANT,ANT:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Hydrocyclone HC-3,2022
+ANT:CIS,ANT,ANT:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2022
+ANT:MET,ANT,ANT:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2022
+ANT:GTG1,ANT,ANT:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2022
+ANT:GTG2,ANT,ANT:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2022
+ANT:GTG3,ANT,ANT:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Solenne SGT-30,2022
+ANT:EDG,ANT,ANT:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2022
+ANT:CMS,ANT,ANT:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2022
+ANT:HMS,ANT,ANT:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2025
+ANT:IAC,ANT,ANT:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2022
+ANT:N2G,ANT,ANT:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2022
+ANT:FWM,ANT,ANT:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2022
+ANT:FLR,ANT,ANT:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2022
+ANT:FKO,ANT,ANT:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2022
+ANT:FWP1,ANT,ANT:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2027
+ANT:FWP2,ANT,ANT:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2022
+ANT:DLG,ANT,ANT:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2022
+ANT:LB1,ANT,ANT:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2022
+ANT:LB2,ANT,ANT:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2022
+ANT:CR1,ANT,ANT:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2022
+ANT:CR2,ANT,ANT:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2022
+ANT:CR3,ANT,ANT:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2022
+ANT:HWR,ANT,ANT:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2022
+ANT:HRL,ANT,ANT:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2022
+ANT:CT,ANT,ANT:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2022
+ANT:BT,ANT,ANT:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2022
+ANT:STK,ANT,ANT:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2022
+ANT:CPP,ANT,ANT:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2022
+ANT:BLP,ANT,ANT:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Framnes CP-3,2022
+POL:TUR,POL,POL:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2028
+POL:SWV,POL,POL:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2025
+POL:RIS,POL,POL:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2025
+POL:MWN,POL,POL:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2025
+POL:SEP1,POL,POL:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2025
+POL:SEP2,POL,POL:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2025
+POL:HTR,POL,POL:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Shell & tube ST,2025
+POL:CMP1,POL,POL:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2025
+POL:CMP2,POL,POL:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Arden C-310,2025
+POL:SCR,POL,POL:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2025
+POL:DEH,POL,POL:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2025
+POL:MEM,POL,POL:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,TEG unit T-4,2025
+POL:WIP1,POL,POL:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2025
+POL:WIP2,POL,POL:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2025
+POL:PWT,POL,POL:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2025
+POL:SRU,POL,POL:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2027
+POL:CIS,POL,POL:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2025
+POL:MET,POL,POL:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2025
+POL:GTG1,POL,POL:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2025
+POL:GTG2,POL,POL:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2025
+POL:GTG3,POL,POL:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Solenne SGT-30,2025
+POL:EDG,POL,POL:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2025
+POL:CMS,POL,POL:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2025
+POL:HMS,POL,POL:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2025
+POL:IAC,POL,POL:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2025
+POL:N2G,POL,POL:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2025
+POL:FWM,POL,POL:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2025
+POL:FLR,POL,POL:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2025
+POL:FKO,POL,POL:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2025
+POL:FWP1,POL,POL:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2025
+POL:FWP2,POL,POL:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2025
+POL:DLG,POL,POL:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2025
+POL:LB1,POL,POL:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2025
+POL:LB2,POL,POL:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2025
+POL:CR1,POL,POL:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2025
+POL:CR2,POL,POL:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2025
+POL:CR3,POL,POL:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2025
+POL:HWR,POL,POL:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2025
+POL:HRL,POL,POL:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2025
+POL:CT,POL,POL:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2025
+POL:BT,POL,POL:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2025
+POL:STK,POL,POL:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2025
+POL:CPP,POL,POL:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2025
+POL:BLP,POL,POL:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2025
+CAS:TUR,CAS,CAS:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2016
+CAS:SWV,CAS,CAS:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Rotara SW-7,2016
+CAS:RIS,CAS,CAS:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2016
+CAS:MWN,CAS,CAS:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2017
+CAS:SEP1,CAS,CAS:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2016
+CAS:SEP2,CAS,CAS:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2016
+CAS:HTR,CAS,CAS:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2020
+CAS:CMP1,CAS,CAS:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2016
+CAS:CMP2,CAS,CAS:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2016
+CAS:SCR,CAS,CAS:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2016
+CAS:DEH,CAS,CAS:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,TEG unit T-4,2016
+CAS:MEM,CAS,CAS:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2016
+CAS:WIP1,CAS,CAS:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Brannor WIP-6,2016
+CAS:WIP2,CAS,CAS:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2016
+CAS:PWT,CAS,CAS:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2016
+CAS:SRU,CAS,CAS:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2016
+CAS:CIS,CAS,CAS:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2016
+CAS:MET,CAS,CAS:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2016
+CAS:GTG1,CAS,CAS:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2016
+CAS:GTG2,CAS,CAS:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Varga VG-25,2016
+CAS:GTG3,CAS,CAS:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2016
+CAS:EDG,CAS,CAS:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2016
+CAS:CMS,CAS,CAS:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2016
+CAS:HMS,CAS,CAS:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2016
+CAS:IAC,CAS,CAS:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2021
+CAS:N2G,CAS,CAS:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2021
+CAS:FWM,CAS,CAS:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2016
+CAS:FLR,CAS,CAS:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2016
+CAS:FKO,CAS,CAS:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2018
+CAS:FWP1,CAS,CAS:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2021
+CAS:FWP2,CAS,CAS:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2016
+CAS:DLG,CAS,CAS:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2020
+CAS:LB1,CAS,CAS:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2016
+CAS:LB2,CAS,CAS:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2016
+CAS:CR1,CAS,CAS:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2016
+CAS:CR2,CAS,CAS:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2016
+CAS:CR3,CAS,CAS:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Halvik HK-40,2016
+CAS:HWR,CAS,CAS:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2019
+CAS:HRL,CAS,CAS:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2016
+CAS:CT,CAS,CAS:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2016
+CAS:BT,CAS,CAS:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2016
+CAS:STK,CAS,CAS:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2020
+CAS:CPP,CAS,CAS:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Framnes CP-3,2016
+CAS:BLP,CAS,CAS:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2016
+ELE:TUR,ELE,ELE:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2020
+ELE:SWV,ELE,ELE:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2020
+ELE:RIS,ELE,ELE:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2024
+ELE:MWN,ELE,ELE:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Ostrand MW-200,2020
+ELE:SEP1,ELE,ELE:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2020
+ELE:SEP2,ELE,ELE:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2020
+ELE:HTR,ELE,ELE:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2020
+ELE:CMP1,ELE,ELE:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2020
+ELE:CMP2,ELE,ELE:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2020
+ELE:SCR,ELE,ELE:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2020
+ELE:DEH,ELE,ELE:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2020
+ELE:MEM,ELE,ELE:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,TEG unit T-4,2020
+ELE:WIP1,ELE,ELE:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2022
+ELE:WIP2,ELE,ELE:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2020
+ELE:PWT,ELE,ELE:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Hydrocyclone HC-3,2020
+ELE:SRU,ELE,ELE:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Hydrocyclone HC-3,2020
+ELE:CIS,ELE,ELE:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2020
+ELE:MET,ELE,ELE:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2020
+ELE:GTG1,ELE,ELE:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2020
+ELE:GTG2,ELE,ELE:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2020
+ELE:GTG3,ELE,ELE:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Solenne SGT-30,2020
+ELE:EDG,ELE,ELE:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2020
+ELE:CMS,ELE,ELE:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2020
+ELE:HMS,ELE,ELE:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2020
+ELE:IAC,ELE,ELE:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2020
+ELE:N2G,ELE,ELE:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2020
+ELE:FWM,ELE,ELE:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2020
+ELE:FLR,ELE,ELE:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2020
+ELE:FKO,ELE,ELE:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2020
+ELE:FWP1,ELE,ELE:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2020
+ELE:FWP2,ELE,ELE:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Aquila DF-10,2020
+ELE:DLG,ELE,ELE:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2020
+ELE:LB1,ELE,ELE:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2020
+ELE:LB2,ELE,ELE:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Nordvik TL-60,2020
+ELE:CR1,ELE,ELE:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2020
+ELE:CR2,ELE,ELE:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Halvik HK-40,2020
+ELE:CR3,ELE,ELE:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2020
+ELE:HWR,ELE,ELE:offloading,HWR,35-WN-001,Hawser winch,WINCH,Ostrand MW-200,2020
+ELE:HRL,ELE,ELE:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2020
+ELE:CT,ELE,ELE:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2020
+ELE:BT,ELE,ELE:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2020
+ELE:STK,ELE,ELE:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2020
+ELE:CPP,ELE,ELE:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2020
+ELE:BLP,ELE,ELE:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Framnes CP-3,2020
+BEL:TUR,BEL,BEL:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2018
+BEL:SWV,BEL,BEL:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2018
+BEL:RIS,BEL,BEL:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2018
+BEL:MWN,BEL,BEL:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2018
+BEL:SEP1,BEL,BEL:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2018
+BEL:SEP2,BEL,BEL:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2018
+BEL:HTR,BEL,BEL:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2018
+BEL:CMP1,BEL,BEL:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Kesvik KC-9,2022
+BEL:CMP2,BEL,BEL:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Arden C-310,2018
+BEL:SCR,BEL,BEL:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2018
+BEL:DEH,BEL,BEL:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2018
+BEL:MEM,BEL,BEL:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2021
+BEL:WIP1,BEL,BEL:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2018
+BEL:WIP2,BEL,BEL:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Oriel HP-800,2018
+BEL:PWT,BEL,BEL:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2018
+BEL:SRU,BEL,BEL:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2023
+BEL:CIS,BEL,BEL:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2018
+BEL:MET,BEL,BEL:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2020
+BEL:GTG1,BEL,BEL:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Varga VG-25,2018
+BEL:GTG2,BEL,BEL:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2018
+BEL:GTG3,BEL,BEL:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Varga VG-25,2018
+BEL:EDG,BEL,BEL:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2021
+BEL:CMS,BEL,BEL:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2018
+BEL:HMS,BEL,BEL:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2019
+BEL:IAC,BEL,BEL:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Atlan IA-90,2018
+BEL:N2G,BEL,BEL:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2019
+BEL:FWM,BEL,BEL:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2018
+BEL:FLR,BEL,BEL:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2018
+BEL:FKO,BEL,BEL:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2018
+BEL:FWP1,BEL,BEL:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Aquila DF-10,2018
+BEL:FWP2,BEL,BEL:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Fyrst FP-12,2018
+BEL:DLG,BEL,BEL:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2018
+BEL:LB1,BEL,BEL:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Nordvik TL-60,2021
+BEL:LB2,BEL,BEL:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2018
+BEL:CR1,BEL,BEL:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Halvik HK-40,2018
+BEL:CR2,BEL,BEL:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2018
+BEL:CR3,BEL,BEL:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2018
+BEL:HWR,BEL,BEL:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2018
+BEL:HRL,BEL,BEL:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2018
+BEL:CT,BEL,BEL:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2018
+BEL:BT,BEL,BEL:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2018
+BEL:STK,BEL,BEL:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2018
+BEL:CPP,BEL,BEL:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2018
+BEL:BLP,BEL,BEL:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2018
+ACR:TUR,ACR,ACR:turret,TUR,11-TB-001,Turret main bearing,TURRET,Rotara TB-12,2021
+ACR:SWV,ACR,ACR:turret,SWV,11-SW-001,Fluid swivel stack,SWIVEL,Helix FS-5,2021
+ACR:RIS,ACR,ACR:turret,RIS,11-RS-001,Production risers,RISER,Flexline FR-8,2022
+ACR:MWN,ACR,ACR:turret,MWN,11-WN-001,Mooring chain winch,WINCH,Kalder HW-150,2021
+ACR:SEP1,ACR,ACR:m_sep,SEP1,20-VA-001,HP production separator,SEPARATOR,"Vessel, ASME VIII",2021
+ACR:SEP2,ACR,ACR:m_sep,SEP2,20-VA-002,LP production separator,SEPARATOR,"Vessel, ASME VIII",2021
+ACR:HTR,ACR,ACR:m_sep,HTR,20-HA-001,Crude oil heater,HEATEX,Plate type PX,2021
+ACR:CMP1,ACR,ACR:m_comp,CMP1,23-KA-001,Gas compressor train A,COMPRESSOR,Arden C-310,2021
+ACR:CMP2,ACR,ACR:m_comp,CMP2,23-KA-002,Gas compressor train B,COMPRESSOR,Kesvik KC-9,2021
+ACR:SCR,ACR,ACR:m_comp,SCR,23-VG-001,Compressor suction scrubber,VESSEL,"Vessel, ASME VIII",2023
+ACR:DEH,ACR,ACR:m_gas,DEH,24-VG-001,TEG contactor,GASTREAT,Membrane M-2,2021
+ACR:MEM,ACR,ACR:m_gas,MEM,24-ME-001,CO2 removal membrane skid,GASTREAT,Membrane M-2,2021
+ACR:WIP1,ACR,ACR:m_water,WIP1,29-PA-001,Water injection pump A,PUMP_HP,Oriel HP-800,2021
+ACR:WIP2,ACR,ACR:m_water,WIP2,29-PA-002,Water injection pump B,PUMP_HP,Brannor WIP-6,2021
+ACR:PWT,ACR,ACR:m_water,PWT,44-CA-001,Produced water hydrocyclones,PWT,Sulphate removal SR-1,2021
+ACR:SRU,ACR,ACR:m_water,SRU,44-SR-001,Sulphate removal unit,PWT,Sulphate removal SR-1,2022
+ACR:CIS,ACR,ACR:m_chem,CIS,42-CI-001,Chemical injection skid,CHEMSKID,Dosa CI-20,2021
+ACR:MET,ACR,ACR:m_chem,MET,21-FM-001,Fiscal oil metering skid,METERING,Metrix FM-4,2021
+ACR:GTG1,ACR,ACR:power,GTG1,80-GT-001,Gas turbine generator A,GTG,Solenne SGT-30,2021
+ACR:GTG2,ACR,ACR:power,GTG2,80-GT-002,Gas turbine generator B,GTG,Solenne SGT-30,2021
+ACR:GTG3,ACR,ACR:power,GTG3,80-GT-003,Gas turbine generator C,GTG,Solenne SGT-30,2021
+ACR:EDG,ACR,ACR:power,EDG,80-ED-001,Emergency diesel generator,EDG,Marlow ED-1500,2021
+ACR:CMS,ACR,ACR:utilities,CMS,40-HE-001,Cooling medium system,UTILITY,Standard package,2021
+ACR:HMS,ACR,ACR:utilities,HMS,41-HE-001,Heating medium system,UTILITY,Standard package,2021
+ACR:IAC,ACR,ACR:utilities,IAC,63-KA-001,Instrument air compressor,AIRCOMP,Kesvik AC-75,2021
+ACR:N2G,ACR,ACR:utilities,N2G,64-NG-001,Nitrogen generator,UTILITY,Standard package,2021
+ACR:FWM,ACR,ACR:utilities,FWM,53-FW-001,Fresh water maker,UTILITY,Standard package,2021
+ACR:FLR,ACR,ACR:flare,FLR,43-FT-001,Flare tower and tip,FLARE,Pyron FT-2,2021
+ACR:FKO,ACR,ACR:flare,FKO,43-VA-001,Flare knock-out drum,VESSEL,"Vessel, ASME VIII",2021
+ACR:FWP1,ACR,ACR:firewater,FWP1,71-PA-001,Fire water pump A,FWPUMP,Fyrst FP-12,2021
+ACR:FWP2,ACR,ACR:firewater,FWP2,71-PA-002,Fire water pump B,FWPUMP,Fyrst FP-12,2021
+ACR:DLG,ACR,ACR:firewater,DLG,71-DV-001,Deluge valve skid,DELUGE,Delta DV-6,2021
+ACR:LB1,ACR,ACR:lifesaving,LB1,79-LB-001,Lifeboat 1 (port),LIFEBOAT,Seacell L-50,2021
+ACR:LB2,ACR,ACR:lifesaving,LB2,79-LB-002,Lifeboat 2 (starboard),LIFEBOAT,Seacell L-50,2021
+ACR:CR1,ACR,ACR:cranes,CR1,73-CR-001,"Pedestal crane, port",CRANE,Moreno MPC-35,2021
+ACR:CR2,ACR,ACR:cranes,CR2,73-CR-002,"Pedestal crane, starboard",CRANE,Moreno MPC-35,2021
+ACR:CR3,ACR,ACR:cranes,CR3,73-CR-003,"Pedestal crane, aft",CRANE,Moreno MPC-35,2021
+ACR:HWR,ACR,ACR:offloading,HWR,35-WN-001,Hawser winch,WINCH,Kalder HW-150,2021
+ACR:HRL,ACR,ACR:offloading,HRL,35-HR-001,Offloading hose reel,HOSEREEL,Trelmar HR-20,2021
+ACR:CT,ACR,ACR:hull,CT,30-TK-000,Cargo tanks,HULL,VLCC conversion hull,2024
+ACR:BT,ACR,ACR:hull,BT,31-TK-000,Ballast tanks,HULL,VLCC conversion hull,2021
+ACR:STK,ACR,ACR:hull,STK,30-TK-090,Slop tanks,HULL,VLCC conversion hull,2021
+ACR:CPP,ACR,ACR:pumproom,CPP,33-PA-001,Cargo pump,PUMP,Shinko-type DP-2,2021
+ACR:BLP,ACR,ACR:pumproom,BLP,31-PA-001,Ballast pump,PUMP,Shinko-type DP-2,2021

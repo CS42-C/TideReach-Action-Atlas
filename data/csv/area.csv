@@ -1,0 +1,384 @@
+area_id,site_id,area_key,name,area_kind,floor,department
+HQ-OSL:hse,HQ-OSL,hse,Group HSE,room,0,Group HSE
+HQ-OSL:eng,HQ-OSL,eng,Engineering Standards,room,0,Engineering Standards
+HQ-OSL:opx,HQ-OSL,opx,Operations Excellence,room,0,Operations Excellence
+HQ-OSL:b_ams,HQ-OSL,b_ams,Basin Management · Americas South,room,1,Basin Management
+HQ-OSL:b_atl,HQ-OSL,b_atl,Basin Management · Atlantic,room,1,Basin Management
+HQ-OSL:b_apac,HQ-OSL,b_apac,Basin Management · Asia Pacific,room,1,Basin Management
+HQ-OSL:exec,HQ-OSL,exec,Executive Office,room,2,Executive Office
+HQ-OSL:legal,HQ-OSL,legal,Legal & Compliance,room,2,Legal & Compliance
+HQ-OSL:audit,HQ-OSL,audit,Internal Audit,room,2,Internal Audit
+GBS-KRK:it,GBS-KRK,it,IT Services,room,0,IT Services
+GBS-KRK:doc,GBS-KRK,doc,Document Control,room,0,Document Control
+GBS-KRK:train,GBS-KRK,train,Training & Competence,room,0,Training & Competence
+GBS-KRK:finance,GBS-KRK,finance,Finance,room,1,Finance
+GBS-KRK:proc,GBS-KRK,proc,Procurement,room,1,Procurement
+GBS-KRK:hr,GBS-KRK,hr,HR Services,room,1,HR Services
+GBS-BOG:it,GBS-BOG,it,IT Services,room,0,IT Services
+GBS-BOG:doc,GBS-BOG,doc,Document Control,room,0,Document Control
+GBS-BOG:train,GBS-BOG,train,Training & Competence,room,0,Training & Competence
+GBS-BOG:finance,GBS-BOG,finance,Finance,room,1,Finance
+GBS-BOG:proc,GBS-BOG,proc,Procurement,room,1,Procurement
+GBS-BOG:hr,GBS-BOG,hr,HR Services,room,1,HR Services
+GBS-KUL:it,GBS-KUL,it,IT Services,room,0,IT Services
+GBS-KUL:doc,GBS-KUL,doc,Document Control,room,0,Document Control
+GBS-KUL:train,GBS-KUL,train,Training & Competence,room,0,Training & Competence
+GBS-KUL:finance,GBS-KUL,finance,Finance,room,1,Finance
+GBS-KUL:proc,GBS-KUL,proc,Procurement,room,1,Procurement
+GBS-KUL:hr,GBS-KUL,hr,HR Services,room,1,HR Services
+GBS-CPT:it,GBS-CPT,it,IT Services,room,0,IT Services
+GBS-CPT:doc,GBS-CPT,doc,Document Control,room,0,Document Control
+GBS-CPT:train,GBS-CPT,train,Training & Competence,room,0,Training & Competence
+GBS-CPT:finance,GBS-CPT,finance,Finance,room,1,Finance
+GBS-CPT:proc,GBS-CPT,proc,Procurement,room,1,Procurement
+GBS-CPT:hr,GBS-CPT,hr,HR Services,room,1,HR Services
+ALD:turret,ALD,turret,Turret & mooring,zone,,Marine
+ALD:m_sep,ALD,m_sep,Module 1 · Separation,zone,,Operations
+ALD:m_comp,ALD,m_comp,Module 2 · Gas compression,zone,,Operations
+ALD:m_gas,ALD,m_gas,Module 3 · Gas treatment,zone,,Operations
+ALD:m_water,ALD,m_water,Module 4 · Water treatment & injection,zone,,Operations
+ALD:m_chem,ALD,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+ALD:power,ALD,power,Power generation,zone,,Maintenance
+ALD:utilities,ALD,utilities,Utilities,zone,,Maintenance
+ALD:flare,ALD,flare,Flare system,zone,,Operations
+ALD:firewater,ALD,firewater,Fire water & deluge,zone,,HSE
+ALD:lifesaving,ALD,lifesaving,Lifeboats & muster stations,zone,,HSE
+ALD:cranes,ALD,cranes,Cranes & laydown,zone,,Logistics
+ALD:offloading,ALD,offloading,Offloading station,zone,,Marine
+ALD:hull,ALD,hull,Hull & cargo tanks,zone,,Integrity
+ALD:pumproom,ALD,pumproom,Pump room,zone,,Marine
+ALD:acc_ccr,ALD,acc_ccr,Central control room,zone,,Operations
+ALD:acc_ops,ALD,acc_ops,Operations office,zone,,Operations
+ALD:acc_mnt,ALD,acc_mnt,Maintenance workshop,zone,,Maintenance
+ALD:acc_hse,ALD,acc_hse,HSE office,zone,,HSE
+ALD:acc_mar,ALD,acc_mar,Marine office,zone,,Marine
+ALD:acc_int,ALD,acc_int,Integrity office,zone,,Integrity
+ALD:acc_log,ALD,acc_log,Logistics & stores,zone,,Logistics
+ALD:acc_med,ALD,acc_med,Medical bay,zone,,HSE
+ALD:acc_gal,ALD,acc_gal,Galley & mess,zone,,Logistics
+ALD:acc_heli,ALD,acc_heli,Helideck,zone,,Logistics
+CAP:turret,CAP,turret,Turret & mooring,zone,,Marine
+CAP:m_sep,CAP,m_sep,Module 1 · Separation,zone,,Operations
+CAP:m_comp,CAP,m_comp,Module 2 · Gas compression,zone,,Operations
+CAP:m_gas,CAP,m_gas,Module 3 · Gas treatment,zone,,Operations
+CAP:m_water,CAP,m_water,Module 4 · Water treatment & injection,zone,,Operations
+CAP:m_chem,CAP,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+CAP:power,CAP,power,Power generation,zone,,Maintenance
+CAP:utilities,CAP,utilities,Utilities,zone,,Maintenance
+CAP:flare,CAP,flare,Flare system,zone,,Operations
+CAP:firewater,CAP,firewater,Fire water & deluge,zone,,HSE
+CAP:lifesaving,CAP,lifesaving,Lifeboats & muster stations,zone,,HSE
+CAP:cranes,CAP,cranes,Cranes & laydown,zone,,Logistics
+CAP:offloading,CAP,offloading,Offloading station,zone,,Marine
+CAP:hull,CAP,hull,Hull & cargo tanks,zone,,Integrity
+CAP:pumproom,CAP,pumproom,Pump room,zone,,Marine
+CAP:acc_ccr,CAP,acc_ccr,Central control room,zone,,Operations
+CAP:acc_ops,CAP,acc_ops,Operations office,zone,,Operations
+CAP:acc_mnt,CAP,acc_mnt,Maintenance workshop,zone,,Maintenance
+CAP:acc_hse,CAP,acc_hse,HSE office,zone,,HSE
+CAP:acc_mar,CAP,acc_mar,Marine office,zone,,Marine
+CAP:acc_int,CAP,acc_int,Integrity office,zone,,Integrity
+CAP:acc_log,CAP,acc_log,Logistics & stores,zone,,Logistics
+CAP:acc_med,CAP,acc_med,Medical bay,zone,,HSE
+CAP:acc_gal,CAP,acc_gal,Galley & mess,zone,,Logistics
+CAP:acc_heli,CAP,acc_heli,Helideck,zone,,Logistics
+MIR:turret,MIR,turret,Turret & mooring,zone,,Marine
+MIR:m_sep,MIR,m_sep,Module 1 · Separation,zone,,Operations
+MIR:m_comp,MIR,m_comp,Module 2 · Gas compression,zone,,Operations
+MIR:m_gas,MIR,m_gas,Module 3 · Gas treatment,zone,,Operations
+MIR:m_water,MIR,m_water,Module 4 · Water treatment & injection,zone,,Operations
+MIR:m_chem,MIR,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+MIR:power,MIR,power,Power generation,zone,,Maintenance
+MIR:utilities,MIR,utilities,Utilities,zone,,Maintenance
+MIR:flare,MIR,flare,Flare system,zone,,Operations
+MIR:firewater,MIR,firewater,Fire water & deluge,zone,,HSE
+MIR:lifesaving,MIR,lifesaving,Lifeboats & muster stations,zone,,HSE
+MIR:cranes,MIR,cranes,Cranes & laydown,zone,,Logistics
+MIR:offloading,MIR,offloading,Offloading station,zone,,Marine
+MIR:hull,MIR,hull,Hull & cargo tanks,zone,,Integrity
+MIR:pumproom,MIR,pumproom,Pump room,zone,,Marine
+MIR:acc_ccr,MIR,acc_ccr,Central control room,zone,,Operations
+MIR:acc_ops,MIR,acc_ops,Operations office,zone,,Operations
+MIR:acc_mnt,MIR,acc_mnt,Maintenance workshop,zone,,Maintenance
+MIR:acc_hse,MIR,acc_hse,HSE office,zone,,HSE
+MIR:acc_mar,MIR,acc_mar,Marine office,zone,,Marine
+MIR:acc_int,MIR,acc_int,Integrity office,zone,,Integrity
+MIR:acc_log,MIR,acc_log,Logistics & stores,zone,,Logistics
+MIR:acc_med,MIR,acc_med,Medical bay,zone,,HSE
+MIR:acc_gal,MIR,acc_gal,Galley & mess,zone,,Logistics
+MIR:acc_heli,MIR,acc_heli,Helideck,zone,,Logistics
+RIG:turret,RIG,turret,Turret & mooring,zone,,Marine
+RIG:m_sep,RIG,m_sep,Module 1 · Separation,zone,,Operations
+RIG:m_comp,RIG,m_comp,Module 2 · Gas compression,zone,,Operations
+RIG:m_gas,RIG,m_gas,Module 3 · Gas treatment,zone,,Operations
+RIG:m_water,RIG,m_water,Module 4 · Water treatment & injection,zone,,Operations
+RIG:m_chem,RIG,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+RIG:power,RIG,power,Power generation,zone,,Maintenance
+RIG:utilities,RIG,utilities,Utilities,zone,,Maintenance
+RIG:flare,RIG,flare,Flare system,zone,,Operations
+RIG:firewater,RIG,firewater,Fire water & deluge,zone,,HSE
+RIG:lifesaving,RIG,lifesaving,Lifeboats & muster stations,zone,,HSE
+RIG:cranes,RIG,cranes,Cranes & laydown,zone,,Logistics
+RIG:offloading,RIG,offloading,Offloading station,zone,,Marine
+RIG:hull,RIG,hull,Hull & cargo tanks,zone,,Integrity
+RIG:pumproom,RIG,pumproom,Pump room,zone,,Marine
+RIG:acc_ccr,RIG,acc_ccr,Central control room,zone,,Operations
+RIG:acc_ops,RIG,acc_ops,Operations office,zone,,Operations
+RIG:acc_mnt,RIG,acc_mnt,Maintenance workshop,zone,,Maintenance
+RIG:acc_hse,RIG,acc_hse,HSE office,zone,,HSE
+RIG:acc_mar,RIG,acc_mar,Marine office,zone,,Marine
+RIG:acc_int,RIG,acc_int,Integrity office,zone,,Integrity
+RIG:acc_log,RIG,acc_log,Logistics & stores,zone,,Logistics
+RIG:acc_med,RIG,acc_med,Medical bay,zone,,HSE
+RIG:acc_gal,RIG,acc_gal,Galley & mess,zone,,Logistics
+RIG:acc_heli,RIG,acc_heli,Helideck,zone,,Logistics
+DEN:turret,DEN,turret,Turret & mooring,zone,,Marine
+DEN:m_sep,DEN,m_sep,Module 1 · Separation,zone,,Operations
+DEN:m_comp,DEN,m_comp,Module 2 · Gas compression,zone,,Operations
+DEN:m_gas,DEN,m_gas,Module 3 · Gas treatment,zone,,Operations
+DEN:m_water,DEN,m_water,Module 4 · Water treatment & injection,zone,,Operations
+DEN:m_chem,DEN,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+DEN:power,DEN,power,Power generation,zone,,Maintenance
+DEN:utilities,DEN,utilities,Utilities,zone,,Maintenance
+DEN:flare,DEN,flare,Flare system,zone,,Operations
+DEN:firewater,DEN,firewater,Fire water & deluge,zone,,HSE
+DEN:lifesaving,DEN,lifesaving,Lifeboats & muster stations,zone,,HSE
+DEN:cranes,DEN,cranes,Cranes & laydown,zone,,Logistics
+DEN:offloading,DEN,offloading,Offloading station,zone,,Marine
+DEN:hull,DEN,hull,Hull & cargo tanks,zone,,Integrity
+DEN:pumproom,DEN,pumproom,Pump room,zone,,Marine
+DEN:acc_ccr,DEN,acc_ccr,Central control room,zone,,Operations
+DEN:acc_ops,DEN,acc_ops,Operations office,zone,,Operations
+DEN:acc_mnt,DEN,acc_mnt,Maintenance workshop,zone,,Maintenance
+DEN:acc_hse,DEN,acc_hse,HSE office,zone,,HSE
+DEN:acc_mar,DEN,acc_mar,Marine office,zone,,Marine
+DEN:acc_int,DEN,acc_int,Integrity office,zone,,Integrity
+DEN:acc_log,DEN,acc_log,Logistics & stores,zone,,Logistics
+DEN:acc_med,DEN,acc_med,Medical bay,zone,,HSE
+DEN:acc_gal,DEN,acc_gal,Galley & mess,zone,,Logistics
+DEN:acc_heli,DEN,acc_heli,Helideck,zone,,Logistics
+ALT:turret,ALT,turret,Turret & mooring,zone,,Marine
+ALT:m_sep,ALT,m_sep,Module 1 · Separation,zone,,Operations
+ALT:m_comp,ALT,m_comp,Module 2 · Gas compression,zone,,Operations
+ALT:m_gas,ALT,m_gas,Module 3 · Gas treatment,zone,,Operations
+ALT:m_water,ALT,m_water,Module 4 · Water treatment & injection,zone,,Operations
+ALT:m_chem,ALT,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+ALT:power,ALT,power,Power generation,zone,,Maintenance
+ALT:utilities,ALT,utilities,Utilities,zone,,Maintenance
+ALT:flare,ALT,flare,Flare system,zone,,Operations
+ALT:firewater,ALT,firewater,Fire water & deluge,zone,,HSE
+ALT:lifesaving,ALT,lifesaving,Lifeboats & muster stations,zone,,HSE
+ALT:cranes,ALT,cranes,Cranes & laydown,zone,,Logistics
+ALT:offloading,ALT,offloading,Offloading station,zone,,Marine
+ALT:hull,ALT,hull,Hull & cargo tanks,zone,,Integrity
+ALT:pumproom,ALT,pumproom,Pump room,zone,,Marine
+ALT:acc_ccr,ALT,acc_ccr,Central control room,zone,,Operations
+ALT:acc_ops,ALT,acc_ops,Operations office,zone,,Operations
+ALT:acc_mnt,ALT,acc_mnt,Maintenance workshop,zone,,Maintenance
+ALT:acc_hse,ALT,acc_hse,HSE office,zone,,HSE
+ALT:acc_mar,ALT,acc_mar,Marine office,zone,,Marine
+ALT:acc_int,ALT,acc_int,Integrity office,zone,,Integrity
+ALT:acc_log,ALT,acc_log,Logistics & stores,zone,,Logistics
+ALT:acc_med,ALT,acc_med,Medical bay,zone,,HSE
+ALT:acc_gal,ALT,acc_gal,Galley & mess,zone,,Logistics
+ALT:acc_heli,ALT,acc_heli,Helideck,zone,,Logistics
+VEG:turret,VEG,turret,Turret & mooring,zone,,Marine
+VEG:m_sep,VEG,m_sep,Module 1 · Separation,zone,,Operations
+VEG:m_comp,VEG,m_comp,Module 2 · Gas compression,zone,,Operations
+VEG:m_gas,VEG,m_gas,Module 3 · Gas treatment,zone,,Operations
+VEG:m_water,VEG,m_water,Module 4 · Water treatment & injection,zone,,Operations
+VEG:m_chem,VEG,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+VEG:power,VEG,power,Power generation,zone,,Maintenance
+VEG:utilities,VEG,utilities,Utilities,zone,,Maintenance
+VEG:flare,VEG,flare,Flare system,zone,,Operations
+VEG:firewater,VEG,firewater,Fire water & deluge,zone,,HSE
+VEG:lifesaving,VEG,lifesaving,Lifeboats & muster stations,zone,,HSE
+VEG:cranes,VEG,cranes,Cranes & laydown,zone,,Logistics
+VEG:offloading,VEG,offloading,Offloading station,zone,,Marine
+VEG:hull,VEG,hull,Hull & cargo tanks,zone,,Integrity
+VEG:pumproom,VEG,pumproom,Pump room,zone,,Marine
+VEG:acc_ccr,VEG,acc_ccr,Central control room,zone,,Operations
+VEG:acc_ops,VEG,acc_ops,Operations office,zone,,Operations
+VEG:acc_mnt,VEG,acc_mnt,Maintenance workshop,zone,,Maintenance
+VEG:acc_hse,VEG,acc_hse,HSE office,zone,,HSE
+VEG:acc_mar,VEG,acc_mar,Marine office,zone,,Marine
+VEG:acc_int,VEG,acc_int,Integrity office,zone,,Integrity
+VEG:acc_log,VEG,acc_log,Logistics & stores,zone,,Logistics
+VEG:acc_med,VEG,acc_med,Medical bay,zone,,HSE
+VEG:acc_gal,VEG,acc_gal,Galley & mess,zone,,Logistics
+VEG:acc_heli,VEG,acc_heli,Helideck,zone,,Logistics
+SPI:turret,SPI,turret,Turret & mooring,zone,,Marine
+SPI:m_sep,SPI,m_sep,Module 1 · Separation,zone,,Operations
+SPI:m_comp,SPI,m_comp,Module 2 · Gas compression,zone,,Operations
+SPI:m_gas,SPI,m_gas,Module 3 · Gas treatment,zone,,Operations
+SPI:m_water,SPI,m_water,Module 4 · Water treatment & injection,zone,,Operations
+SPI:m_chem,SPI,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+SPI:power,SPI,power,Power generation,zone,,Maintenance
+SPI:utilities,SPI,utilities,Utilities,zone,,Maintenance
+SPI:flare,SPI,flare,Flare system,zone,,Operations
+SPI:firewater,SPI,firewater,Fire water & deluge,zone,,HSE
+SPI:lifesaving,SPI,lifesaving,Lifeboats & muster stations,zone,,HSE
+SPI:cranes,SPI,cranes,Cranes & laydown,zone,,Logistics
+SPI:offloading,SPI,offloading,Offloading station,zone,,Marine
+SPI:hull,SPI,hull,Hull & cargo tanks,zone,,Integrity
+SPI:pumproom,SPI,pumproom,Pump room,zone,,Marine
+SPI:acc_ccr,SPI,acc_ccr,Central control room,zone,,Operations
+SPI:acc_ops,SPI,acc_ops,Operations office,zone,,Operations
+SPI:acc_mnt,SPI,acc_mnt,Maintenance workshop,zone,,Maintenance
+SPI:acc_hse,SPI,acc_hse,HSE office,zone,,HSE
+SPI:acc_mar,SPI,acc_mar,Marine office,zone,,Marine
+SPI:acc_int,SPI,acc_int,Integrity office,zone,,Integrity
+SPI:acc_log,SPI,acc_log,Logistics & stores,zone,,Logistics
+SPI:acc_med,SPI,acc_med,Medical bay,zone,,HSE
+SPI:acc_gal,SPI,acc_gal,Galley & mess,zone,,Logistics
+SPI:acc_heli,SPI,acc_heli,Helideck,zone,,Logistics
+ANT:turret,ANT,turret,Turret & mooring,zone,,Marine
+ANT:m_sep,ANT,m_sep,Module 1 · Separation,zone,,Operations
+ANT:m_comp,ANT,m_comp,Module 2 · Gas compression,zone,,Operations
+ANT:m_gas,ANT,m_gas,Module 3 · Gas treatment,zone,,Operations
+ANT:m_water,ANT,m_water,Module 4 · Water treatment & injection,zone,,Operations
+ANT:m_chem,ANT,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+ANT:power,ANT,power,Power generation,zone,,Maintenance
+ANT:utilities,ANT,utilities,Utilities,zone,,Maintenance
+ANT:flare,ANT,flare,Flare system,zone,,Operations
+ANT:firewater,ANT,firewater,Fire water & deluge,zone,,HSE
+ANT:lifesaving,ANT,lifesaving,Lifeboats & muster stations,zone,,HSE
+ANT:cranes,ANT,cranes,Cranes & laydown,zone,,Logistics
+ANT:offloading,ANT,offloading,Offloading station,zone,,Marine
+ANT:hull,ANT,hull,Hull & cargo tanks,zone,,Integrity
+ANT:pumproom,ANT,pumproom,Pump room,zone,,Marine
+ANT:acc_ccr,ANT,acc_ccr,Central control room,zone,,Operations
+ANT:acc_ops,ANT,acc_ops,Operations office,zone,,Operations
+ANT:acc_mnt,ANT,acc_mnt,Maintenance workshop,zone,,Maintenance
+ANT:acc_hse,ANT,acc_hse,HSE office,zone,,HSE
+ANT:acc_mar,ANT,acc_mar,Marine office,zone,,Marine
+ANT:acc_int,ANT,acc_int,Integrity office,zone,,Integrity
+ANT:acc_log,ANT,acc_log,Logistics & stores,zone,,Logistics
+ANT:acc_med,ANT,acc_med,Medical bay,zone,,HSE
+ANT:acc_gal,ANT,acc_gal,Galley & mess,zone,,Logistics
+ANT:acc_heli,ANT,acc_heli,Helideck,zone,,Logistics
+POL:turret,POL,turret,Turret & mooring,zone,,Marine
+POL:m_sep,POL,m_sep,Module 1 · Separation,zone,,Operations
+POL:m_comp,POL,m_comp,Module 2 · Gas compression,zone,,Operations
+POL:m_gas,POL,m_gas,Module 3 · Gas treatment,zone,,Operations
+POL:m_water,POL,m_water,Module 4 · Water treatment & injection,zone,,Operations
+POL:m_chem,POL,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+POL:power,POL,power,Power generation,zone,,Maintenance
+POL:utilities,POL,utilities,Utilities,zone,,Maintenance
+POL:flare,POL,flare,Flare system,zone,,Operations
+POL:firewater,POL,firewater,Fire water & deluge,zone,,HSE
+POL:lifesaving,POL,lifesaving,Lifeboats & muster stations,zone,,HSE
+POL:cranes,POL,cranes,Cranes & laydown,zone,,Logistics
+POL:offloading,POL,offloading,Offloading station,zone,,Marine
+POL:hull,POL,hull,Hull & cargo tanks,zone,,Integrity
+POL:pumproom,POL,pumproom,Pump room,zone,,Marine
+POL:acc_ccr,POL,acc_ccr,Central control room,zone,,Operations
+POL:acc_ops,POL,acc_ops,Operations office,zone,,Operations
+POL:acc_mnt,POL,acc_mnt,Maintenance workshop,zone,,Maintenance
+POL:acc_hse,POL,acc_hse,HSE office,zone,,HSE
+POL:acc_mar,POL,acc_mar,Marine office,zone,,Marine
+POL:acc_int,POL,acc_int,Integrity office,zone,,Integrity
+POL:acc_log,POL,acc_log,Logistics & stores,zone,,Logistics
+POL:acc_med,POL,acc_med,Medical bay,zone,,HSE
+POL:acc_gal,POL,acc_gal,Galley & mess,zone,,Logistics
+POL:acc_heli,POL,acc_heli,Helideck,zone,,Logistics
+CAS:turret,CAS,turret,Turret & mooring,zone,,Marine
+CAS:m_sep,CAS,m_sep,Module 1 · Separation,zone,,Operations
+CAS:m_comp,CAS,m_comp,Module 2 · Gas compression,zone,,Operations
+CAS:m_gas,CAS,m_gas,Module 3 · Gas treatment,zone,,Operations
+CAS:m_water,CAS,m_water,Module 4 · Water treatment & injection,zone,,Operations
+CAS:m_chem,CAS,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+CAS:power,CAS,power,Power generation,zone,,Maintenance
+CAS:utilities,CAS,utilities,Utilities,zone,,Maintenance
+CAS:flare,CAS,flare,Flare system,zone,,Operations
+CAS:firewater,CAS,firewater,Fire water & deluge,zone,,HSE
+CAS:lifesaving,CAS,lifesaving,Lifeboats & muster stations,zone,,HSE
+CAS:cranes,CAS,cranes,Cranes & laydown,zone,,Logistics
+CAS:offloading,CAS,offloading,Offloading station,zone,,Marine
+CAS:hull,CAS,hull,Hull & cargo tanks,zone,,Integrity
+CAS:pumproom,CAS,pumproom,Pump room,zone,,Marine
+CAS:acc_ccr,CAS,acc_ccr,Central control room,zone,,Operations
+CAS:acc_ops,CAS,acc_ops,Operations office,zone,,Operations
+CAS:acc_mnt,CAS,acc_mnt,Maintenance workshop,zone,,Maintenance
+CAS:acc_hse,CAS,acc_hse,HSE office,zone,,HSE
+CAS:acc_mar,CAS,acc_mar,Marine office,zone,,Marine
+CAS:acc_int,CAS,acc_int,Integrity office,zone,,Integrity
+CAS:acc_log,CAS,acc_log,Logistics & stores,zone,,Logistics
+CAS:acc_med,CAS,acc_med,Medical bay,zone,,HSE
+CAS:acc_gal,CAS,acc_gal,Galley & mess,zone,,Logistics
+CAS:acc_heli,CAS,acc_heli,Helideck,zone,,Logistics
+ELE:turret,ELE,turret,Turret & mooring,zone,,Marine
+ELE:m_sep,ELE,m_sep,Module 1 · Separation,zone,,Operations
+ELE:m_comp,ELE,m_comp,Module 2 · Gas compression,zone,,Operations
+ELE:m_gas,ELE,m_gas,Module 3 · Gas treatment,zone,,Operations
+ELE:m_water,ELE,m_water,Module 4 · Water treatment & injection,zone,,Operations
+ELE:m_chem,ELE,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+ELE:power,ELE,power,Power generation,zone,,Maintenance
+ELE:utilities,ELE,utilities,Utilities,zone,,Maintenance
+ELE:flare,ELE,flare,Flare system,zone,,Operations
+ELE:firewater,ELE,firewater,Fire water & deluge,zone,,HSE
+ELE:lifesaving,ELE,lifesaving,Lifeboats & muster stations,zone,,HSE
+ELE:cranes,ELE,cranes,Cranes & laydown,zone,,Logistics
+ELE:offloading,ELE,offloading,Offloading station,zone,,Marine
+ELE:hull,ELE,hull,Hull & cargo tanks,zone,,Integrity
+ELE:pumproom,ELE,pumproom,Pump room,zone,,Marine
+ELE:acc_ccr,ELE,acc_ccr,Central control room,zone,,Operations
+ELE:acc_ops,ELE,acc_ops,Operations office,zone,,Operations
+ELE:acc_mnt,ELE,acc_mnt,Maintenance workshop,zone,,Maintenance
+ELE:acc_hse,ELE,acc_hse,HSE office,zone,,HSE
+ELE:acc_mar,ELE,acc_mar,Marine office,zone,,Marine
+ELE:acc_int,ELE,acc_int,Integrity office,zone,,Integrity
+ELE:acc_log,ELE,acc_log,Logistics & stores,zone,,Logistics
+ELE:acc_med,ELE,acc_med,Medical bay,zone,,HSE
+ELE:acc_gal,ELE,acc_gal,Galley & mess,zone,,Logistics
+ELE:acc_heli,ELE,acc_heli,Helideck,zone,,Logistics
+BEL:turret,BEL,turret,Turret & mooring,zone,,Marine
+BEL:m_sep,BEL,m_sep,Module 1 · Separation,zone,,Operations
+BEL:m_comp,BEL,m_comp,Module 2 · Gas compression,zone,,Operations
+BEL:m_gas,BEL,m_gas,Module 3 · Gas treatment,zone,,Operations
+BEL:m_water,BEL,m_water,Module 4 · Water treatment & injection,zone,,Operations
+BEL:m_chem,BEL,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+BEL:power,BEL,power,Power generation,zone,,Maintenance
+BEL:utilities,BEL,utilities,Utilities,zone,,Maintenance
+BEL:flare,BEL,flare,Flare system,zone,,Operations
+BEL:firewater,BEL,firewater,Fire water & deluge,zone,,HSE
+BEL:lifesaving,BEL,lifesaving,Lifeboats & muster stations,zone,,HSE
+BEL:cranes,BEL,cranes,Cranes & laydown,zone,,Logistics
+BEL:offloading,BEL,offloading,Offloading station,zone,,Marine
+BEL:hull,BEL,hull,Hull & cargo tanks,zone,,Integrity
+BEL:pumproom,BEL,pumproom,Pump room,zone,,Marine
+BEL:acc_ccr,BEL,acc_ccr,Central control room,zone,,Operations
+BEL:acc_ops,BEL,acc_ops,Operations office,zone,,Operations
+BEL:acc_mnt,BEL,acc_mnt,Maintenance workshop,zone,,Maintenance
+BEL:acc_hse,BEL,acc_hse,HSE office,zone,,HSE
+BEL:acc_mar,BEL,acc_mar,Marine office,zone,,Marine
+BEL:acc_int,BEL,acc_int,Integrity office,zone,,Integrity
+BEL:acc_log,BEL,acc_log,Logistics & stores,zone,,Logistics
+BEL:acc_med,BEL,acc_med,Medical bay,zone,,HSE
+BEL:acc_gal,BEL,acc_gal,Galley & mess,zone,,Logistics
+BEL:acc_heli,BEL,acc_heli,Helideck,zone,,Logistics
+ACR:turret,ACR,turret,Turret & mooring,zone,,Marine
+ACR:m_sep,ACR,m_sep,Module 1 · Separation,zone,,Operations
+ACR:m_comp,ACR,m_comp,Module 2 · Gas compression,zone,,Operations
+ACR:m_gas,ACR,m_gas,Module 3 · Gas treatment,zone,,Operations
+ACR:m_water,ACR,m_water,Module 4 · Water treatment & injection,zone,,Operations
+ACR:m_chem,ACR,m_chem,Module 5 · Chemical injection & metering,zone,,Operations
+ACR:power,ACR,power,Power generation,zone,,Maintenance
+ACR:utilities,ACR,utilities,Utilities,zone,,Maintenance
+ACR:flare,ACR,flare,Flare system,zone,,Operations
+ACR:firewater,ACR,firewater,Fire water & deluge,zone,,HSE
+ACR:lifesaving,ACR,lifesaving,Lifeboats & muster stations,zone,,HSE
+ACR:cranes,ACR,cranes,Cranes & laydown,zone,,Logistics
+ACR:offloading,ACR,offloading,Offloading station,zone,,Marine
+ACR:hull,ACR,hull,Hull & cargo tanks,zone,,Integrity
+ACR:pumproom,ACR,pumproom,Pump room,zone,,Marine
+ACR:acc_ccr,ACR,acc_ccr,Central control room,zone,,Operations
+ACR:acc_ops,ACR,acc_ops,Operations office,zone,,Operations
+ACR:acc_mnt,ACR,acc_mnt,Maintenance workshop,zone,,Maintenance
+ACR:acc_hse,ACR,acc_hse,HSE office,zone,,HSE
+ACR:acc_mar,ACR,acc_mar,Marine office,zone,,Marine
+ACR:acc_int,ACR,acc_int,Integrity office,zone,,Integrity
+ACR:acc_log,ACR,acc_log,Logistics & stores,zone,,Logistics
+ACR:acc_med,ACR,acc_med,Medical bay,zone,,HSE
+ACR:acc_gal,ACR,acc_gal,Galley & mess,zone,,Logistics
+ACR:acc_heli,ACR,acc_heli,Helideck,zone,,Logistics

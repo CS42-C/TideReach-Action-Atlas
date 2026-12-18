@@ -1,0 +1,1749 @@
+alert_id,site_id,equipment_id,due_on,result,assessed_on,justification
+FLASH-2024-001,CAP,CAP:FWP2,2024-03-12,Not applicable,2024-02-16,"Inspection completed, condition not present. Records attached."
+FLASH-2024-001,MIR,MIR:FWP2,2024-03-12,Applicable,2024-02-29,
+FLASH-2024-001,RIG,RIG:FWP1,2024-03-12,Applicable,2024-02-29,
+FLASH-2024-001,DEN,DEN:FWP2,2024-03-12,Not applicable,2024-03-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-001,ALT,ALT:FWP2,2024-03-12,Not applicable,2024-02-22,Modification already implemented during previous campaign.
+FLASH-2024-001,VEG,VEG:FWP2,2024-03-12,Not applicable,2024-03-08,"Inspection completed, condition not present. Records attached."
+FLASH-2024-001,SPI,SPI:FWP1,2024-03-12,Not applicable,2024-03-07,"Inspection completed, condition not present. Records attached."
+FLASH-2024-001,ANT,ANT:FWP2,2024-03-12,Applicable,2024-03-17,
+FLASH-2024-001,CAS,CAS:FWP1,2024-03-12,Applicable,2024-02-21,
+FLASH-2024-001,ELE,ELE:FWP2,2024-03-12,Not applicable,2024-02-25,"Inspection completed, condition not present. Records attached."
+FLASH-2024-001,BEL,BEL:FWP1,2024-03-12,Applicable,2024-02-23,
+FLASH-2024-002,CAP,CAP:GTG1,2024-04-24,Applicable,2024-04-12,
+FLASH-2024-002,MIR,MIR:GTG1,2024-04-24,Applicable,2024-04-16,
+FLASH-2024-002,RIG,RIG:GTG1,2024-04-24,Applicable,2024-04-15,
+FLASH-2024-002,ALT,ALT:GTG1,2024-04-24,Applicable,2024-04-02,
+FLASH-2024-002,VEG,VEG:GTG3,2024-04-24,Applicable,2024-05-09,
+FLASH-2024-002,SPI,SPI:GTG3,2024-04-24,Not applicable,2024-05-13,Modification already implemented during previous campaign.
+FLASH-2024-002,CAS,CAS:GTG3,2024-04-24,Applicable,2024-05-01,
+FLASH-2024-002,BEL,BEL:GTG1,2024-04-24,Not applicable,2024-04-05,Modification already implemented during previous campaign.
+FLASH-2024-003,CAP,,2024-06-04,Not applicable,2024-05-10,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,MIR,,2024-06-04,Not applicable,2024-05-23,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,RIG,,2024-06-04,Not applicable,2024-06-06,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,DEN,,2024-06-04,Not applicable,2024-05-26,Task is not performed on this installation.
+FLASH-2024-003,ALT,,2024-06-04,Not applicable,2024-05-30,Task is not performed on this installation.
+FLASH-2024-003,VEG,,2024-06-04,Applicable,2024-05-17,
+FLASH-2024-003,SPI,,2024-06-04,Not applicable,2024-06-10,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,ANT,,2024-06-04,Applicable,2024-05-20,
+FLASH-2024-003,CAS,,2024-06-04,Not applicable,2024-05-20,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,ELE,,2024-06-04,Not applicable,2024-05-17,Procedure on board already contains the control described in the alert.
+FLASH-2024-003,BEL,,2024-06-04,Applicable,2024-05-25,
+FLASH-2024-003,ACR,,2024-06-04,Not applicable,2024-05-19,Procedure on board already contains the control described in the alert.
+FLASH-2024-004,MIR,MIR:LB1,2024-06-14,Not applicable,2024-05-29,Modification already implemented during previous campaign.
+FLASH-2024-004,DEN,DEN:LB2,2024-06-14,Applicable,2024-06-21,
+FLASH-2024-004,ALT,ALT:LB2,2024-06-14,Applicable,2024-06-13,
+FLASH-2024-004,VEG,VEG:LB1,2024-06-14,Applicable,2024-06-05,
+FLASH-2024-004,SPI,SPI:LB2,2024-06-14,Not applicable,2024-06-03,"Inspection completed, condition not present. Records attached."
+FLASH-2024-004,ANT,ANT:LB1,2024-06-14,Not applicable,2024-06-05,"Inspection completed, condition not present. Records attached."
+FLASH-2024-004,ELE,ELE:LB1,2024-06-14,Not applicable,2024-06-29,"Inspection completed, condition not present. Records attached."
+FLASH-2024-004,BEL,BEL:LB1,2024-06-14,Not applicable,2024-06-15,"Inspection completed, condition not present. Records attached."
+FLASH-2024-005,CAP,CAP:CR2,2024-07-02,Not applicable,2024-06-12,Modification already implemented during previous campaign.
+FLASH-2024-005,MIR,MIR:CR2,2024-07-02,Applicable,2024-06-27,
+FLASH-2024-005,RIG,RIG:CR2,2024-07-02,Not applicable,2024-07-09,"Inspection completed, condition not present. Records attached."
+FLASH-2024-005,DEN,DEN:CR3,2024-07-02,Not applicable,2024-06-29,Modification already implemented during previous campaign.
+FLASH-2024-005,ALT,ALT:CR1,2024-07-02,Not applicable,2024-06-11,"Inspection completed, condition not present. Records attached."
+FLASH-2024-005,SPI,SPI:CR3,2024-07-02,Not applicable,2024-06-26,Modification already implemented during previous campaign.
+FLASH-2024-005,ANT,ANT:CR3,2024-07-02,Not applicable,2024-06-28,"Inspection completed, condition not present. Records attached."
+FLASH-2024-005,CAS,CAS:CR3,2024-07-02,Applicable,2024-06-15,
+FLASH-2024-005,ELE,ELE:CR2,2024-07-02,Applicable,2024-07-01,
+FLASH-2024-005,BEL,BEL:CR1,2024-07-02,Not applicable,2024-07-11,Modification already implemented during previous campaign.
+FLASH-2024-006,MIR,MIR:GTG2,2024-07-14,Applicable,2024-07-30,
+FLASH-2024-006,RIG,RIG:GTG2,2024-07-14,Not applicable,2024-07-06,"Inspection completed, condition not present. Records attached."
+FLASH-2024-006,DEN,DEN:GTG2,2024-07-14,Applicable,2024-07-21,
+FLASH-2024-006,VEG,VEG:GTG1,2024-07-14,Applicable,2024-06-28,
+FLASH-2024-006,SPI,SPI:GTG2,2024-07-14,Not applicable,2024-06-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-006,ANT,ANT:GTG2,2024-07-14,Not applicable,2024-07-15,Modification already implemented during previous campaign.
+FLASH-2024-006,CAS,CAS:GTG1,2024-07-14,Applicable,2024-07-14,
+FLASH-2024-006,ELE,ELE:GTG1,2024-07-14,Not applicable,2024-06-29,"Inspection completed, condition not present. Records attached."
+FLASH-2024-006,BEL,BEL:GTG2,2024-07-14,Applicable,2024-07-23,
+FLASH-2024-006,ACR,ACR:GTG2,2024-07-14,Applicable,2024-06-19,
+FLASH-2024-007,CAP,CAP:BT,2024-09-30,Applicable,2024-09-30,
+FLASH-2024-007,MIR,MIR:BT,2024-09-30,Applicable,2024-09-13,
+FLASH-2024-007,RIG,RIG:CT,2024-09-30,Applicable,2024-09-05,
+FLASH-2024-007,DEN,DEN:BT,2024-09-30,Applicable,2024-09-11,
+FLASH-2024-007,ALT,ALT:STK,2024-09-30,Applicable,2024-09-14,
+FLASH-2024-007,VEG,VEG:BT,2024-09-30,Not applicable,2024-09-17,Modification already implemented during previous campaign.
+FLASH-2024-007,SPI,SPI:STK,2024-09-30,Not applicable,2024-09-28,Modification already implemented during previous campaign.
+FLASH-2024-007,ANT,ANT:CT,2024-09-30,Applicable,2024-09-10,
+FLASH-2024-007,CAS,CAS:CT,2024-09-30,Not applicable,2024-09-16,"Inspection completed, condition not present. Records attached."
+FLASH-2024-007,ELE,ELE:CT,2024-09-30,Not applicable,2024-09-11,Modification already implemented during previous campaign.
+FLASH-2024-007,BEL,BEL:CT,2024-09-30,Applicable,2024-10-19,
+FLASH-2024-007,ACR,ACR:STK,2024-09-30,Not applicable,2024-09-30,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-008,CAP,CAP:SEP2,2025-01-13,Not applicable,2025-01-29,Modification already implemented during previous campaign.
+FLASH-2024-008,MIR,MIR:SEP2,2025-01-13,Not applicable,2025-01-19,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-008,RIG,RIG:SEP1,2025-01-13,Not applicable,2025-01-21,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-008,DEN,DEN:SEP2,2025-01-13,Not applicable,2025-01-19,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-008,ALT,ALT:SEP2,2025-01-13,Applicable,2025-01-11,
+FLASH-2024-008,VEG,VEG:SEP2,2025-01-13,Not applicable,2025-01-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-008,SPI,SPI:SEP2,2025-01-13,Not applicable,2025-01-13,"Inspection completed, condition not present. Records attached."
+FLASH-2024-008,ANT,ANT:SEP2,2025-01-13,Applicable,2025-01-02,
+FLASH-2024-008,CAS,CAS:SEP1,2025-01-13,Applicable,2025-01-28,
+FLASH-2024-008,ELE,ELE:SEP1,2025-01-13,Not applicable,2024-12-20,"Inspection completed, condition not present. Records attached."
+FLASH-2024-008,BEL,BEL:SEP1,2025-01-13,Applicable,2025-01-30,
+FLASH-2024-008,ACR,ACR:SEP1,2025-01-13,Not applicable,2025-01-10,Modification already implemented during previous campaign.
+FLASH-2025-001,CAP,CAP:CPP,2025-02-08,Applicable,2025-02-09,
+FLASH-2025-001,DEN,DEN:CPP,2025-02-08,Applicable,2025-01-29,
+FLASH-2025-001,SPI,SPI:CPP,2025-02-08,Applicable,2025-02-26,
+FLASH-2025-001,ANT,ANT:BLP,2025-02-08,Not applicable,2025-02-02,Modification already implemented during previous campaign.
+FLASH-2025-001,CAS,CAS:CPP,2025-02-08,Applicable,2025-02-06,
+FLASH-2025-001,ELE,ELE:BLP,2025-02-08,Applicable,2025-01-31,
+FLASH-2025-002,CAP,CAP:SEP1,2025-05-17,Applicable,2025-04-27,
+FLASH-2025-002,MIR,MIR:SEP1,2025-05-17,Not applicable,2025-05-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-002,RIG,RIG:SEP1,2025-05-17,Not applicable,2025-05-16,Modification already implemented during previous campaign.
+FLASH-2025-002,DEN,DEN:SEP1,2025-05-17,Not applicable,2025-04-25,Modification already implemented during previous campaign.
+FLASH-2025-002,ALT,ALT:SEP1,2025-05-17,Applicable,2025-05-13,
+FLASH-2025-002,VEG,VEG:SEP1,2025-05-17,Not applicable,2025-04-24,Modification already implemented during previous campaign.
+FLASH-2025-002,SPI,SPI:SEP2,2025-05-17,Not applicable,2025-05-10,Modification already implemented during previous campaign.
+FLASH-2025-002,ANT,ANT:SEP1,2025-05-17,Not applicable,2025-05-18,Modification already implemented during previous campaign.
+FLASH-2025-002,POL,POL:SEP1,2025-05-17,Not applicable,2025-05-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-002,CAS,CAS:SEP1,2025-05-17,Not applicable,2025-04-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-002,ELE,ELE:SEP2,2025-05-17,Not applicable,2025-06-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-002,BEL,BEL:SEP2,2025-05-17,Not applicable,2025-05-17,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-002,ACR,ACR:SEP2,2025-05-17,Not applicable,2025-04-24,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-003,CAP,CAP:DLG,2025-09-17,Not applicable,2025-08-25,Modification already implemented during previous campaign.
+FLASH-2025-003,MIR,MIR:DLG,2025-09-17,Not applicable,2025-09-18,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-003,RIG,RIG:DLG,2025-09-17,Not applicable,2025-08-27,Modification already implemented during previous campaign.
+FLASH-2025-003,DEN,DEN:DLG,2025-09-17,Applicable,2025-09-16,
+FLASH-2025-003,ALT,ALT:DLG,2025-09-17,Not applicable,2025-08-29,Modification already implemented during previous campaign.
+FLASH-2025-003,VEG,VEG:DLG,2025-09-17,Not applicable,2025-09-13,"Inspection completed, condition not present. Records attached."
+FLASH-2025-003,SPI,SPI:DLG,2025-09-17,Not applicable,2025-09-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-003,ANT,ANT:DLG,2025-09-17,Applicable,2025-08-24,
+FLASH-2025-003,POL,POL:DLG,2025-09-17,Applicable,2025-10-06,
+FLASH-2025-003,CAS,CAS:DLG,2025-09-17,Not applicable,2025-09-18,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-003,ELE,ELE:DLG,2025-09-17,Not applicable,2025-08-30,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-003,BEL,BEL:DLG,2025-09-17,Not applicable,2025-09-19,Modification already implemented during previous campaign.
+FLASH-2025-003,ACR,ACR:DLG,2025-09-17,Not applicable,2025-09-22,Modification already implemented during previous campaign.
+FLASH-2025-004,CAP,CAP:TUR,2025-11-15,Applicable,2025-11-14,
+FLASH-2025-004,MIR,MIR:TUR,2025-11-15,Not applicable,2025-11-13,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-004,RIG,RIG:TUR,2025-11-15,Not applicable,2025-11-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-004,DEN,DEN:TUR,2025-11-15,Not applicable,2025-11-08,"Inspection completed, condition not present. Records attached."
+FLASH-2025-004,ALT,ALT:TUR,2025-11-15,Not applicable,2025-11-11,"Inspection completed, condition not present. Records attached."
+FLASH-2025-004,VEG,VEG:TUR,2025-11-15,Not applicable,2025-11-13,"Inspection completed, condition not present. Records attached."
+FLASH-2025-004,SPI,SPI:TUR,2025-11-15,Not applicable,2025-10-30,"Inspection completed, condition not present. Records attached."
+FLASH-2025-004,ANT,ANT:TUR,2025-11-15,Applicable,2025-11-15,
+FLASH-2025-004,POL,POL:TUR,2025-11-15,Applicable,2025-11-17,
+FLASH-2025-004,CAS,CAS:TUR,2025-11-15,Applicable,2025-11-05,
+FLASH-2025-004,ELE,ELE:TUR,2025-11-15,Not applicable,2025-11-24,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-004,BEL,BEL:TUR,2025-11-15,Applicable,2025-11-02,
+FLASH-2025-004,ACR,ACR:TUR,2025-11-15,Applicable,2025-11-03,
+FLASH-2025-005,CAP,CAP:DLG,2025-11-30,Not applicable,2025-11-26,"Inspection completed, condition not present. Records attached."
+FLASH-2025-005,MIR,MIR:DLG,2025-11-30,Not applicable,2025-11-05,Modification already implemented during previous campaign.
+FLASH-2025-005,RIG,RIG:DLG,2025-11-30,Not applicable,2025-11-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-005,DEN,DEN:DLG,2025-11-30,Not applicable,2025-11-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-005,ALT,ALT:DLG,2025-11-30,Applicable,2025-11-22,
+FLASH-2025-005,VEG,VEG:DLG,2025-11-30,Applicable,2025-11-08,
+FLASH-2025-005,SPI,SPI:DLG,2025-11-30,Not applicable,2025-12-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-005,ANT,ANT:DLG,2025-11-30,Applicable,2025-11-29,
+FLASH-2025-005,POL,POL:DLG,2025-11-30,Not applicable,2025-12-01,Modification already implemented during previous campaign.
+FLASH-2025-005,CAS,CAS:DLG,2025-11-30,Not applicable,2025-11-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-005,ELE,ELE:DLG,2025-11-30,Not applicable,2025-11-08,"Inspection completed, condition not present. Records attached."
+FLASH-2025-005,BEL,BEL:DLG,2025-11-30,Applicable,2025-12-18,
+FLASH-2025-005,ACR,ACR:DLG,2025-11-30,Not applicable,2025-11-18,Modification already implemented during previous campaign.
+FLASH-2026-001,CAP,CAP:IAC,2026-10-30,Not applicable,2026-11-15,Modification already implemented during previous campaign.
+FLASH-2026-001,MIR,MIR:IAC,2026-10-30,Applicable,2026-10-06,
+FLASH-2026-001,RIG,RIG:IAC,2026-10-30,Applicable,2026-11-17,
+FLASH-2026-001,DEN,DEN:IAC,2026-10-30,Not applicable,2026-10-11,Modification already implemented during previous campaign.
+FLASH-2026-001,ALT,ALT:IAC,2026-10-30,Applicable,2026-10-28,
+FLASH-2026-001,VEG,VEG:IAC,2026-10-30,Not applicable,2026-10-16,Modification already implemented during previous campaign.
+FLASH-2026-001,SPI,SPI:IAC,2026-10-30,Not applicable,2026-10-28,Modification already implemented during previous campaign.
+FLASH-2026-001,ANT,ANT:IAC,2026-10-30,Applicable,2026-10-13,
+FLASH-2026-001,POL,POL:IAC,2026-10-30,Not applicable,2026-10-28,Modification already implemented during previous campaign.
+FLASH-2026-001,CAS,CAS:IAC,2026-10-30,Not applicable,2026-10-17,"Inspection completed, condition not present. Records attached."
+FLASH-2026-001,ELE,ELE:IAC,2026-10-30,Not applicable,2026-11-17,"Inspection completed, condition not present. Records attached."
+FLASH-2026-001,BEL,BEL:IAC,2026-10-30,Not applicable,2026-11-04,"Inspection completed, condition not present. Records attached."
+FLASH-2026-001,ACR,ACR:IAC,2026-10-30,Applicable,2026-11-07,
+FLASH-2024-009,ALD,ALD:CT,2024-12-29,Not applicable,2024-12-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-009,MIR,MIR:BT,2024-12-29,Applicable,2024-12-28,
+FLASH-2024-009,RIG,RIG:BT,2024-12-29,Applicable,2024-12-27,
+FLASH-2024-009,DEN,DEN:BT,2024-12-29,Applicable,2024-12-19,
+FLASH-2024-009,ALT,ALT:CT,2024-12-29,Not applicable,2024-12-07,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-009,VEG,VEG:BT,2024-12-29,Applicable,2024-12-22,
+FLASH-2024-009,SPI,SPI:STK,2024-12-29,Not applicable,2025-01-04,Modification already implemented during previous campaign.
+FLASH-2024-009,ANT,ANT:STK,2024-12-29,Applicable,2024-12-30,
+FLASH-2024-009,CAS,CAS:CT,2024-12-29,Applicable,2024-12-11,
+FLASH-2024-009,ELE,ELE:BT,2024-12-29,Applicable,2024-12-19,
+FLASH-2024-009,BEL,BEL:CT,2024-12-29,Not applicable,2024-12-05,Modification already implemented during previous campaign.
+FLASH-2024-009,ACR,ACR:STK,2024-12-29,Not applicable,2024-12-23,Modification already implemented during previous campaign.
+FLASH-2025-006,ALD,ALD:DLG,2025-02-13,Not applicable,2025-03-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-006,MIR,MIR:DLG,2025-02-13,Not applicable,2025-01-21,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-006,RIG,RIG:DLG,2025-02-13,Not applicable,2025-01-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-006,DEN,DEN:DLG,2025-02-13,Not applicable,2025-02-11,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,ALT,ALT:DLG,2025-02-13,Not applicable,2025-02-13,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,VEG,VEG:DLG,2025-02-13,Not applicable,2025-02-05,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,SPI,SPI:DLG,2025-02-13,Not applicable,2025-02-13,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-006,ANT,ANT:DLG,2025-02-13,Applicable,2025-02-19,
+FLASH-2025-006,POL,POL:DLG,2025-02-13,Not applicable,2025-02-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,CAS,CAS:DLG,2025-02-13,Not applicable,2025-02-11,Modification already implemented during previous campaign.
+FLASH-2025-006,ELE,ELE:DLG,2025-02-13,Not applicable,2025-03-01,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,BEL,BEL:DLG,2025-02-13,Not applicable,2025-02-14,"Inspection completed, condition not present. Records attached."
+FLASH-2025-006,ACR,ACR:DLG,2025-02-13,Not applicable,2025-02-20,Modification already implemented during previous campaign.
+FLASH-2025-007,ALD,ALD:CR2,2025-04-18,Not applicable,2025-04-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-007,MIR,MIR:CR2,2025-04-18,Not applicable,2025-04-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-007,RIG,RIG:CR2,2025-04-18,Not applicable,2025-03-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-007,DEN,DEN:CR3,2025-04-18,Not applicable,2025-04-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-007,ALT,ALT:CR1,2025-04-18,Not applicable,2025-04-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-007,VEG,VEG:CR3,2025-04-18,Not applicable,2025-03-26,Modification already implemented during previous campaign.
+FLASH-2025-007,SPI,SPI:CR1,2025-04-18,Not applicable,2025-04-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-007,ANT,ANT:CR3,2025-04-18,Applicable,2025-04-03,
+FLASH-2025-007,POL,POL:CR3,2025-04-18,Not applicable,2025-04-23,Modification already implemented during previous campaign.
+FLASH-2025-007,CAS,CAS:CR2,2025-04-18,Not applicable,2025-04-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-007,ELE,ELE:CR1,2025-04-18,Not applicable,2025-03-29,Modification already implemented during previous campaign.
+FLASH-2025-007,BEL,BEL:CR3,2025-04-18,Not applicable,2025-04-08,Modification already implemented during previous campaign.
+FLASH-2025-007,ACR,ACR:CR2,2025-04-18,Not applicable,2025-04-13,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-002,ALD,ALD:CMP2,2026-03-27,Applicable,2026-04-14,
+FLASH-2026-002,ALT,ALT:CMP1,2026-03-27,Not applicable,2026-03-07,"Inspection completed, condition not present. Records attached."
+FLASH-2026-002,SPI,SPI:CMP1,2026-03-27,Not applicable,2026-03-06,"Inspection completed, condition not present. Records attached."
+FLASH-2026-002,ANT,ANT:CMP2,2026-03-27,Not applicable,2026-03-10,"Inspection completed, condition not present. Records attached."
+FLASH-2026-002,POL,POL:CMP2,2026-03-27,Applicable,2026-04-02,
+FLASH-2026-002,CAS,CAS:CMP1,2026-03-27,Not applicable,2026-03-04,Modification already implemented during previous campaign.
+FLASH-2026-002,ELE,ELE:CMP1,2026-03-27,Not applicable,2026-03-24,Modification already implemented during previous campaign.
+FLASH-2026-002,BEL,BEL:CMP2,2026-03-27,Applicable,2026-03-05,
+FLASH-2026-002,ACR,ACR:CMP1,2026-03-27,Not applicable,2026-03-21,"Inspection completed, condition not present. Records attached."
+FLASH-2026-003,ALD,,2026-04-23,Not applicable,2026-04-22,Procedure on board already contains the control described in the alert.
+FLASH-2026-003,MIR,,2026-04-23,Applicable,2026-04-01,
+FLASH-2026-003,RIG,,2026-04-23,Not applicable,2026-04-24,Task is not performed on this installation.
+FLASH-2026-003,DEN,,2026-04-23,Not applicable,2026-04-12,Task is not performed on this installation.
+FLASH-2026-003,ALT,,2026-04-23,Applicable,2026-04-17,
+FLASH-2026-003,VEG,,2026-04-23,Not applicable,2026-04-13,Task is not performed on this installation.
+FLASH-2026-003,SPI,,2026-04-23,Not applicable,2026-04-20,Task is not performed on this installation.
+FLASH-2026-003,ANT,,2026-04-23,Not applicable,2026-04-25,Procedure on board already contains the control described in the alert.
+FLASH-2026-003,POL,,2026-04-23,Not applicable,2026-05-11,Procedure on board already contains the control described in the alert.
+FLASH-2026-003,CAS,,2026-04-23,Applicable,2026-04-15,
+FLASH-2026-003,ELE,,2026-04-23,Not applicable,2026-04-07,Task is not performed on this installation.
+FLASH-2026-003,BEL,,2026-04-23,Not applicable,2026-04-23,Task is not performed on this installation.
+FLASH-2026-003,ACR,,2026-04-23,Not applicable,2026-05-09,Procedure on board already contains the control described in the alert.
+FLASH-2026-004,MIR,MIR:HTR,2026-05-09,Applicable,2026-05-04,
+FLASH-2026-004,DEN,DEN:HTR,2026-05-09,Not applicable,2026-05-07,"Inspection completed, condition not present. Records attached."
+FLASH-2026-004,ALT,ALT:HTR,2026-05-09,Applicable,2026-05-01,
+FLASH-2026-004,ANT,ANT:HTR,2026-05-09,Not applicable,2026-04-27,"Inspection completed, condition not present. Records attached."
+FLASH-2026-004,POL,POL:HTR,2026-05-09,Applicable,2026-04-17,
+FLASH-2026-005,ALD,ALD:FWM,2026-08-14,Not applicable,2026-07-22,"Inspection completed, condition not present. Records attached."
+FLASH-2026-005,MIR,MIR:FWM,2026-08-14,Not applicable,2026-08-09,"Inspection completed, condition not present. Records attached."
+FLASH-2026-005,RIG,RIG:HMS,2026-08-14,Not applicable,2026-08-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-005,DEN,DEN:HMS,2026-08-14,Not applicable,2026-08-01,Modification already implemented during previous campaign.
+FLASH-2026-005,ALT,ALT:N2G,2026-08-14,Applicable,2026-08-30,
+FLASH-2026-005,VEG,VEG:HMS,2026-08-14,Not applicable,2026-08-04,"Inspection completed, condition not present. Records attached."
+FLASH-2026-005,SPI,SPI:FWM,2026-08-14,Not applicable,2026-08-13,Modification already implemented during previous campaign.
+FLASH-2026-005,ANT,ANT:HMS,2026-08-14,Not applicable,2026-07-26,"Inspection completed, condition not present. Records attached."
+FLASH-2026-005,POL,POL:FWM,2026-08-14,Not applicable,2026-07-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-005,CAS,CAS:CMS,2026-08-14,Not applicable,2026-07-28,Modification already implemented during previous campaign.
+FLASH-2026-005,ELE,ELE:CMS,2026-08-14,Applicable,2026-08-01,
+FLASH-2026-005,BEL,BEL:HMS,2026-08-14,Not applicable,2026-08-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-005,ACR,ACR:CMS,2026-08-14,Applicable,2026-07-20,
+FLASH-2026-006,ALD,ALD:RIS,2026-11-06,Not applicable,2026-10-14,"Inspection completed, condition not present. Records attached."
+FLASH-2026-006,MIR,MIR:RIS,2026-11-06,Not applicable,2026-11-13,"Inspection completed, condition not present. Records attached."
+FLASH-2026-006,RIG,RIG:RIS,2026-11-06,Applicable,2026-10-24,
+FLASH-2026-006,DEN,DEN:RIS,2026-11-06,Not applicable,2026-10-18,Modification already implemented during previous campaign.
+FLASH-2026-006,ALT,ALT:RIS,2026-11-06,Not applicable,2026-10-21,Modification already implemented during previous campaign.
+FLASH-2026-006,VEG,VEG:RIS,2026-11-06,Applicable,2026-11-23,
+FLASH-2026-006,SPI,SPI:RIS,2026-11-06,Applicable,2026-11-25,
+FLASH-2026-006,ANT,ANT:RIS,2026-11-06,Not applicable,2026-11-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-006,POL,POL:RIS,2026-11-06,Not applicable,2026-10-28,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-006,CAS,CAS:RIS,2026-11-06,Applicable,2026-10-20,
+FLASH-2026-006,ELE,ELE:RIS,2026-11-06,Applicable,2026-11-13,
+FLASH-2026-006,BEL,BEL:RIS,2026-11-06,Not applicable,2026-11-22,Modification already implemented during previous campaign.
+FLASH-2026-006,ACR,ACR:RIS,2026-11-06,Not applicable,2026-10-22,"Inspection completed, condition not present. Records attached."
+FLASH-2024-010,ALD,ALD:GTG2,2024-03-17,Not applicable,2024-03-07,Modification already implemented during previous campaign.
+FLASH-2024-010,CAP,CAP:GTG1,2024-03-17,Applicable,2024-02-25,
+FLASH-2024-010,RIG,RIG:GTG3,2024-03-17,Not applicable,2024-03-19,Modification already implemented during previous campaign.
+FLASH-2024-010,ALT,ALT:GTG3,2024-03-17,Not applicable,2024-03-07,"Inspection completed, condition not present. Records attached."
+FLASH-2024-010,VEG,VEG:GTG3,2024-03-17,Applicable,2024-03-13,
+FLASH-2024-010,SPI,SPI:GTG1,2024-03-17,Applicable,2024-03-08,
+FLASH-2024-010,CAS,CAS:GTG3,2024-03-17,Applicable,2024-03-25,
+FLASH-2024-010,BEL,BEL:GTG3,2024-03-17,Not applicable,2024-03-02,Modification already implemented during previous campaign.
+FLASH-2024-011,ALD,,2024-05-29,Not applicable,2024-05-15,Procedure on board already contains the control described in the alert.
+FLASH-2024-011,CAP,,2024-05-29,Applicable,2024-05-10,
+FLASH-2024-011,RIG,,2024-05-29,Not applicable,2024-06-16,Task is not performed on this installation.
+FLASH-2024-011,DEN,,2024-05-29,Applicable,2024-05-12,
+FLASH-2024-011,ALT,,2024-05-29,Not applicable,2024-05-29,Task is not performed on this installation.
+FLASH-2024-011,VEG,,2024-05-29,Not applicable,2024-06-03,Task is not performed on this installation.
+FLASH-2024-011,SPI,,2024-05-29,Applicable,2024-06-14,
+FLASH-2024-011,ANT,,2024-05-29,Applicable,2024-06-13,
+FLASH-2024-011,CAS,,2024-05-29,Not applicable,2024-05-07,Procedure on board already contains the control described in the alert.
+FLASH-2024-011,ELE,,2024-05-29,Not applicable,2024-06-03,Procedure on board already contains the control described in the alert.
+FLASH-2024-011,BEL,,2024-05-29,Not applicable,2024-05-13,Procedure on board already contains the control described in the alert.
+FLASH-2024-011,ACR,,2024-05-29,Not applicable,2024-05-30,Procedure on board already contains the control described in the alert.
+FLASH-2024-012,ALD,,2025-01-02,Not applicable,2024-12-08,Task is not performed on this installation.
+FLASH-2024-012,CAP,,2025-01-02,Not applicable,2024-12-30,Task is not performed on this installation.
+FLASH-2024-012,RIG,,2025-01-02,Applicable,2025-01-08,
+FLASH-2024-012,DEN,,2025-01-02,Not applicable,2025-01-18,Procedure on board already contains the control described in the alert.
+FLASH-2024-012,ALT,,2025-01-02,Not applicable,2025-01-01,Task is not performed on this installation.
+FLASH-2024-012,VEG,,2025-01-02,Not applicable,2024-12-31,Task is not performed on this installation.
+FLASH-2024-012,SPI,,2025-01-02,Applicable,2024-12-21,
+FLASH-2024-012,ANT,,2025-01-02,Not applicable,2024-12-16,Procedure on board already contains the control described in the alert.
+FLASH-2024-012,CAS,,2025-01-02,Not applicable,2025-01-18,Task is not performed on this installation.
+FLASH-2024-012,ELE,,2025-01-02,Not applicable,2024-12-31,Procedure on board already contains the control described in the alert.
+FLASH-2024-012,BEL,,2025-01-02,Not applicable,2024-12-20,Procedure on board already contains the control described in the alert.
+FLASH-2024-012,ACR,,2025-01-02,Not applicable,2024-12-16,Task is not performed on this installation.
+FLASH-2025-008,ALD,,2025-08-05,Not applicable,2025-07-26,Task is not performed on this installation.
+FLASH-2025-008,CAP,,2025-08-05,Not applicable,2025-07-28,Procedure on board already contains the control described in the alert.
+FLASH-2025-008,RIG,,2025-08-05,Not applicable,2025-07-28,Procedure on board already contains the control described in the alert.
+FLASH-2025-008,DEN,,2025-08-05,Applicable,2025-07-12,
+FLASH-2025-008,ALT,,2025-08-05,Not applicable,2025-08-12,Task is not performed on this installation.
+FLASH-2025-008,VEG,,2025-08-05,Not applicable,2025-08-22,Procedure on board already contains the control described in the alert.
+FLASH-2025-008,SPI,,2025-08-05,Applicable,2025-07-14,
+FLASH-2025-008,ANT,,2025-08-05,Not applicable,2025-07-20,Task is not performed on this installation.
+FLASH-2025-008,POL,,2025-08-05,Not applicable,2025-07-25,Procedure on board already contains the control described in the alert.
+FLASH-2025-008,CAS,,2025-08-05,Applicable,2025-08-20,
+FLASH-2025-008,ELE,,2025-08-05,Not applicable,2025-07-27,Task is not performed on this installation.
+FLASH-2025-008,BEL,,2025-08-05,Not applicable,2025-07-12,Procedure on board already contains the control described in the alert.
+FLASH-2025-008,ACR,,2025-08-05,Not applicable,2025-07-23,Task is not performed on this installation.
+FLASH-2026-007,ALD,ALD:LB2,2026-06-19,Not applicable,2026-06-28,Modification already implemented during previous campaign.
+FLASH-2026-007,DEN,DEN:LB2,2026-06-19,Applicable,2026-07-04,
+FLASH-2026-007,ALT,ALT:LB2,2026-06-19,Applicable,2026-06-13,
+FLASH-2026-007,VEG,VEG:LB2,2026-06-19,Not applicable,2026-06-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-007,SPI,SPI:LB2,2026-06-19,Applicable,2026-06-03,
+FLASH-2026-007,ANT,ANT:LB1,2026-06-19,Applicable,2026-06-24,
+FLASH-2026-007,POL,POL:LB2,2026-06-19,Not applicable,2026-05-29,Modification already implemented during previous campaign.
+FLASH-2026-007,ELE,ELE:LB1,2026-06-19,Applicable,2026-06-27,
+FLASH-2026-007,BEL,BEL:LB1,2026-06-19,Applicable,2026-05-30,
+FLASH-2026-008,ALD,ALD:GTG3,2026-07-20,Not applicable,2026-07-19,Modification already implemented during previous campaign.
+FLASH-2026-008,CAP,CAP:GTG2,2026-07-20,Not applicable,2026-08-07,"Inspection completed, condition not present. Records attached."
+FLASH-2026-008,RIG,RIG:GTG3,2026-07-20,Not applicable,2026-07-18,Modification already implemented during previous campaign.
+FLASH-2026-008,ALT,ALT:GTG3,2026-07-20,Not applicable,2026-07-02,Modification already implemented during previous campaign.
+FLASH-2026-008,VEG,VEG:GTG3,2026-07-20,Not applicable,2026-07-12,Modification already implemented during previous campaign.
+FLASH-2026-008,SPI,SPI:GTG1,2026-07-20,Not applicable,2026-07-12,"Inspection completed, condition not present. Records attached."
+FLASH-2026-008,POL,POL:GTG1,2026-07-20,Applicable,2026-07-27,
+FLASH-2026-008,CAS,CAS:GTG2,2026-07-20,Not applicable,2026-08-08,"Inspection completed, condition not present. Records attached."
+FLASH-2026-008,BEL,BEL:GTG3,2026-07-20,Not applicable,2026-07-11,Modification already implemented during previous campaign.
+FLASH-2026-009,ALD,ALD:CIS,2026-07-31,Not applicable,2026-07-21,Modification already implemented during previous campaign.
+FLASH-2026-009,CAP,CAP:CIS,2026-07-31,Not applicable,2026-07-06,Modification already implemented during previous campaign.
+FLASH-2026-009,RIG,RIG:CIS,2026-07-31,Applicable,2026-07-29,
+FLASH-2026-009,DEN,DEN:CIS,2026-07-31,Applicable,2026-07-07,
+FLASH-2026-009,ALT,ALT:CIS,2026-07-31,Applicable,2026-07-22,
+FLASH-2026-009,VEG,VEG:CIS,2026-07-31,Not applicable,2026-07-09,"Inspection completed, condition not present. Records attached."
+FLASH-2026-009,SPI,SPI:CIS,2026-07-31,Applicable,2026-07-23,
+FLASH-2026-009,ANT,ANT:CIS,2026-07-31,Not applicable,2026-07-27,"Inspection completed, condition not present. Records attached."
+FLASH-2026-009,POL,POL:CIS,2026-07-31,Not applicable,2026-07-21,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-009,CAS,CAS:CIS,2026-07-31,Not applicable,2026-07-31,"Inspection completed, condition not present. Records attached."
+FLASH-2026-009,ELE,ELE:CIS,2026-07-31,Applicable,2026-08-18,
+FLASH-2026-009,BEL,BEL:CIS,2026-07-31,Not applicable,2026-07-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-009,ACR,ACR:CIS,2026-07-31,Not applicable,2026-07-16,Modification already implemented during previous campaign.
+FLASH-2026-010,RIG,RIG:WIP2,2026-11-20,Applicable,2026-11-19,
+FLASH-2026-010,DEN,DEN:WIP2,2026-11-20,Not applicable,2026-11-20,Modification already implemented during previous campaign.
+FLASH-2026-010,ALT,ALT:WIP2,2026-11-20,Not applicable,2026-11-25,Modification already implemented during previous campaign.
+FLASH-2026-010,VEG,VEG:WIP1,2026-11-20,Applicable,2026-12-05,
+FLASH-2026-010,POL,POL:WIP1,2026-11-20,Not applicable,2026-12-06,Modification already implemented during previous campaign.
+FLASH-2026-010,CAS,CAS:WIP2,2026-11-20,Not applicable,2026-11-05,"Inspection completed, condition not present. Records attached."
+FLASH-2026-010,ELE,ELE:WIP1,2026-11-20,Applicable,2026-11-25,
+FLASH-2026-010,BEL,BEL:WIP2,2026-11-20,Applicable,2026-11-18,
+FLASH-2026-010,ACR,ACR:WIP1,2026-11-20,Applicable,2026-12-05,
+FLASH-2024-013,ALD,ALD:FWP1,2024-03-22,Not applicable,2024-02-27,Modification already implemented during previous campaign.
+FLASH-2024-013,CAP,CAP:FWP2,2024-03-22,Applicable,2024-03-07,
+FLASH-2024-013,MIR,MIR:FWP1,2024-03-22,Not applicable,2024-03-03,Modification already implemented during previous campaign.
+FLASH-2024-013,DEN,DEN:FWP1,2024-03-22,Not applicable,2024-03-10,"Inspection completed, condition not present. Records attached."
+FLASH-2024-013,ALT,ALT:FWP2,2024-03-22,Not applicable,2024-02-28,Modification already implemented during previous campaign.
+FLASH-2024-013,VEG,VEG:FWP2,2024-03-22,Applicable,2024-02-29,
+FLASH-2024-013,SPI,SPI:FWP1,2024-03-22,Applicable,2024-03-20,
+FLASH-2024-013,ANT,ANT:FWP2,2024-03-22,Applicable,2024-03-31,
+FLASH-2024-013,CAS,CAS:FWP1,2024-03-22,Applicable,2024-03-06,
+FLASH-2024-013,ELE,ELE:FWP1,2024-03-22,Not applicable,2024-03-21,"Inspection completed, condition not present. Records attached."
+FLASH-2024-013,BEL,BEL:FWP1,2024-03-22,Not applicable,2024-03-21,"Inspection completed, condition not present. Records attached."
+FLASH-2024-014,ALD,ALD:IAC,2024-04-14,Not applicable,2024-04-05,"Inspection completed, condition not present. Records attached."
+FLASH-2024-014,DEN,DEN:IAC,2024-04-14,Applicable,2024-04-03,
+FLASH-2024-014,VEG,VEG:IAC,2024-04-14,Applicable,2024-03-20,
+FLASH-2024-014,SPI,SPI:IAC,2024-04-14,Not applicable,2024-03-21,Modification already implemented during previous campaign.
+FLASH-2024-014,ANT,ANT:IAC,2024-04-14,Not applicable,2024-03-29,Modification already implemented during previous campaign.
+FLASH-2024-014,BEL,BEL:IAC,2024-04-14,Not applicable,2024-03-30,"Inspection completed, condition not present. Records attached."
+FLASH-2024-015,ALD,ALD:WIP1,2024-08-02,Not applicable,2024-07-12,"Inspection completed, condition not present. Records attached."
+FLASH-2024-015,CAP,CAP:WIP1,2024-08-02,Not applicable,2024-07-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-015,MIR,MIR:WIP2,2024-08-02,Not applicable,2024-07-15,"Inspection completed, condition not present. Records attached."
+FLASH-2024-015,DEN,DEN:WIP2,2024-08-02,Not applicable,2024-07-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-015,ALT,ALT:WIP2,2024-08-02,Not applicable,2024-07-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-015,VEG,VEG:WIP2,2024-08-02,Applicable,2024-07-23,
+FLASH-2024-015,SPI,SPI:WIP1,2024-08-02,Not applicable,2024-07-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-015,ANT,ANT:WIP2,2024-08-02,Not applicable,2024-07-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-015,CAS,CAS:WIP2,2024-08-02,Not applicable,2024-07-11,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-015,ELE,ELE:WIP1,2024-08-02,Not applicable,2024-08-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-015,BEL,BEL:WIP2,2024-08-02,Applicable,2024-07-25,
+FLASH-2024-015,ACR,ACR:WIP2,2024-08-02,Not applicable,2024-08-07,Modification already implemented during previous campaign.
+FLASH-2024-016,ALD,ALD:WIP2,2024-08-10,Not applicable,2024-08-07,Modification already implemented during previous campaign.
+FLASH-2024-016,CAP,CAP:WIP1,2024-08-10,Applicable,2024-08-08,
+FLASH-2024-016,MIR,MIR:WIP2,2024-08-10,Not applicable,2024-07-24,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-016,DEN,DEN:WIP1,2024-08-10,Not applicable,2024-08-28,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-016,ALT,ALT:WIP1,2024-08-10,Not applicable,2024-07-21,Modification already implemented during previous campaign.
+FLASH-2024-016,VEG,VEG:WIP1,2024-08-10,Not applicable,2024-08-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-016,SPI,SPI:WIP1,2024-08-10,Not applicable,2024-08-02,"Inspection completed, condition not present. Records attached."
+FLASH-2024-016,ANT,ANT:WIP1,2024-08-10,Not applicable,2024-08-11,Modification already implemented during previous campaign.
+FLASH-2024-016,CAS,CAS:WIP2,2024-08-10,Not applicable,2024-08-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-016,ELE,ELE:WIP1,2024-08-10,Applicable,2024-07-25,
+FLASH-2024-016,BEL,BEL:WIP1,2024-08-10,Applicable,2024-08-18,
+FLASH-2024-016,ACR,ACR:WIP1,2024-08-10,Not applicable,2024-08-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-009,ALD,ALD:N2G,2025-05-16,Not applicable,2025-05-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-009,CAP,CAP:CMS,2025-05-16,Applicable,2025-05-01,
+FLASH-2025-009,MIR,MIR:CMS,2025-05-16,Not applicable,2025-05-31,Modification already implemented during previous campaign.
+FLASH-2025-009,DEN,DEN:CMS,2025-05-16,Applicable,2025-05-22,
+FLASH-2025-009,ALT,ALT:FWM,2025-05-16,Not applicable,2025-06-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-009,VEG,VEG:CMS,2025-05-16,Not applicable,2025-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-009,SPI,SPI:N2G,2025-05-16,Not applicable,2025-05-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-009,ANT,ANT:N2G,2025-05-16,Applicable,2025-05-31,
+FLASH-2025-009,POL,POL:FWM,2025-05-16,Not applicable,2025-05-04,Modification already implemented during previous campaign.
+FLASH-2025-009,CAS,CAS:CMS,2025-05-16,Not applicable,2025-04-28,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-009,ELE,ELE:CMS,2025-05-16,Not applicable,2025-04-28,"Inspection completed, condition not present. Records attached."
+FLASH-2025-009,BEL,BEL:CMS,2025-05-16,Applicable,2025-05-10,
+FLASH-2025-009,ACR,ACR:FWM,2025-05-16,Not applicable,2025-05-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-010,ALD,ALD:STK,2025-05-21,Not applicable,2025-05-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-010,CAP,CAP:STK,2025-05-21,Applicable,2025-06-05,
+FLASH-2025-010,MIR,MIR:CT,2025-05-21,Not applicable,2025-05-16,Modification already implemented during previous campaign.
+FLASH-2025-010,DEN,DEN:CT,2025-05-21,Not applicable,2025-05-13,Modification already implemented during previous campaign.
+FLASH-2025-010,ALT,ALT:STK,2025-05-21,Not applicable,2025-06-06,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-010,VEG,VEG:BT,2025-05-21,Not applicable,2025-04-30,Modification already implemented during previous campaign.
+FLASH-2025-010,SPI,SPI:BT,2025-05-21,Not applicable,2025-04-26,"Inspection completed, condition not present. Records attached."
+FLASH-2025-010,ANT,ANT:BT,2025-05-21,Applicable,2025-05-20,
+FLASH-2025-010,POL,POL:BT,2025-05-21,Not applicable,2025-05-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-010,CAS,CAS:STK,2025-05-21,Not applicable,2025-05-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-010,ELE,ELE:STK,2025-05-21,Not applicable,2025-05-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-010,BEL,BEL:STK,2025-05-21,Not applicable,2025-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-010,ACR,ACR:STK,2025-05-21,Not applicable,2025-05-09,"Inspection completed, condition not present. Records attached."
+FLASH-2025-011,ALD,,2025-07-14,Not applicable,2025-07-31,Procedure on board already contains the control described in the alert.
+FLASH-2025-011,CAP,,2025-07-14,Not applicable,2025-07-09,Procedure on board already contains the control described in the alert.
+FLASH-2025-011,MIR,,2025-07-14,Applicable,2025-07-12,
+FLASH-2025-011,DEN,,2025-07-14,Applicable,2025-07-12,
+FLASH-2025-011,ALT,,2025-07-14,Not applicable,2025-07-07,Task is not performed on this installation.
+FLASH-2025-011,VEG,,2025-07-14,Not applicable,2025-06-28,Procedure on board already contains the control described in the alert.
+FLASH-2025-011,SPI,,2025-07-14,Applicable,2025-07-16,
+FLASH-2025-011,ANT,,2025-07-14,Applicable,2025-07-10,
+FLASH-2025-011,POL,,2025-07-14,Not applicable,2025-07-16,Procedure on board already contains the control described in the alert.
+FLASH-2025-011,CAS,,2025-07-14,Not applicable,2025-07-11,Task is not performed on this installation.
+FLASH-2025-011,ELE,,2025-07-14,Applicable,2025-06-22,
+FLASH-2025-011,BEL,,2025-07-14,Applicable,2025-06-30,
+FLASH-2025-011,ACR,,2025-07-14,Not applicable,2025-07-01,Procedure on board already contains the control described in the alert.
+FLASH-2025-012,ALD,,2025-08-10,Not applicable,2025-08-19,Procedure on board already contains the control described in the alert.
+FLASH-2025-012,CAP,,2025-08-10,Applicable,2025-07-30,
+FLASH-2025-012,MIR,,2025-08-10,Applicable,2025-07-28,
+FLASH-2025-012,DEN,,2025-08-10,Not applicable,2025-08-25,Task is not performed on this installation.
+FLASH-2025-012,ALT,,2025-08-10,Not applicable,2025-08-01,Task is not performed on this installation.
+FLASH-2025-012,VEG,,2025-08-10,Applicable,2025-08-01,
+FLASH-2025-012,SPI,,2025-08-10,Not applicable,2025-08-18,Task is not performed on this installation.
+FLASH-2025-012,ANT,,2025-08-10,Not applicable,2025-07-16,Procedure on board already contains the control described in the alert.
+FLASH-2025-012,POL,,2025-08-10,Applicable,2025-08-15,
+FLASH-2025-012,CAS,,2025-08-10,Not applicable,2025-08-09,Task is not performed on this installation.
+FLASH-2025-012,ELE,,2025-08-10,Applicable,2025-07-19,
+FLASH-2025-012,BEL,,2025-08-10,Not applicable,2025-08-18,Procedure on board already contains the control described in the alert.
+FLASH-2025-012,ACR,,2025-08-10,Not applicable,2025-07-16,Procedure on board already contains the control described in the alert.
+FLASH-2025-013,ALD,ALD:CMS,2025-08-16,Not applicable,2025-08-14,Modification already implemented during previous campaign.
+FLASH-2025-013,CAP,CAP:FWM,2025-08-16,Not applicable,2025-08-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-013,MIR,MIR:FWM,2025-08-16,Not applicable,2025-08-21,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-013,DEN,DEN:HMS,2025-08-16,Applicable,2025-07-22,
+FLASH-2025-013,ALT,ALT:HMS,2025-08-16,Not applicable,2025-07-30,Modification already implemented during previous campaign.
+FLASH-2025-013,VEG,VEG:N2G,2025-08-16,Not applicable,2025-07-30,"Inspection completed, condition not present. Records attached."
+FLASH-2025-013,SPI,SPI:CMS,2025-08-16,Applicable,2025-08-04,
+FLASH-2025-013,ANT,ANT:HMS,2025-08-16,Applicable,2025-08-23,
+FLASH-2025-013,POL,POL:N2G,2025-08-16,Applicable,2025-08-12,
+FLASH-2025-013,CAS,CAS:HMS,2025-08-16,Not applicable,2025-08-17,Modification already implemented during previous campaign.
+FLASH-2025-013,ELE,ELE:CMS,2025-08-16,Not applicable,2025-07-22,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-013,BEL,BEL:N2G,2025-08-16,Not applicable,2025-08-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-013,ACR,ACR:HMS,2025-08-16,Applicable,2025-08-07,
+FLASH-2025-014,ALD,ALD:GTG3,2025-09-26,Not applicable,2025-09-21,Modification already implemented during previous campaign.
+FLASH-2025-014,CAP,CAP:GTG1,2025-09-26,Not applicable,2025-10-12,Modification already implemented during previous campaign.
+FLASH-2025-014,MIR,MIR:GTG1,2025-09-26,Not applicable,2025-09-28,"Inspection completed, condition not present. Records attached."
+FLASH-2025-014,ALT,ALT:GTG1,2025-09-26,Applicable,2025-09-06,
+FLASH-2025-014,VEG,VEG:GTG3,2025-09-26,Not applicable,2025-09-11,Modification already implemented during previous campaign.
+FLASH-2025-014,SPI,SPI:GTG1,2025-09-26,Applicable,2025-09-21,
+FLASH-2025-014,POL,POL:GTG1,2025-09-26,Not applicable,2025-09-25,Modification already implemented during previous campaign.
+FLASH-2025-014,CAS,CAS:GTG2,2025-09-26,Applicable,2025-09-03,
+FLASH-2025-014,BEL,BEL:GTG1,2025-09-26,Applicable,2025-09-10,
+FLASH-2025-015,ALD,ALD:HRL,2026-01-21,Applicable,2026-01-04,
+FLASH-2025-015,CAP,CAP:HRL,2026-01-21,Applicable,2026-01-20,
+FLASH-2025-015,MIR,MIR:HRL,2026-01-21,Applicable,2026-01-02,
+FLASH-2025-015,DEN,DEN:HRL,2026-01-21,Applicable,2026-01-21,
+FLASH-2025-015,ALT,ALT:HRL,2026-01-21,Not applicable,2026-01-09,Modification already implemented during previous campaign.
+FLASH-2025-015,VEG,VEG:HRL,2026-01-21,Not applicable,2026-01-18,Modification already implemented during previous campaign.
+FLASH-2025-015,SPI,SPI:HRL,2026-01-21,Not applicable,2025-12-27,Modification already implemented during previous campaign.
+FLASH-2025-015,ANT,ANT:HRL,2026-01-21,Not applicable,2025-12-31,"Inspection completed, condition not present. Records attached."
+FLASH-2025-015,POL,POL:HRL,2026-01-21,Not applicable,2026-01-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-015,CAS,CAS:HRL,2026-01-21,Not applicable,2026-01-28,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-015,ELE,ELE:HRL,2026-01-21,Applicable,2025-12-27,
+FLASH-2025-015,BEL,BEL:HRL,2026-01-21,Not applicable,2026-01-21,Modification already implemented during previous campaign.
+FLASH-2025-015,ACR,ACR:HRL,2026-01-21,Not applicable,2025-12-27,"Inspection completed, condition not present. Records attached."
+FLASH-2026-011,ALD,,2026-05-21,Not applicable,2026-05-20,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,CAP,,2026-05-21,Applicable,2026-05-13,
+FLASH-2026-011,MIR,,2026-05-21,Not applicable,2026-05-23,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,DEN,,2026-05-21,Applicable,2026-05-29,
+FLASH-2026-011,ALT,,2026-05-21,Not applicable,2026-05-17,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,VEG,,2026-05-21,Applicable,2026-05-28,
+FLASH-2026-011,SPI,,2026-05-21,Applicable,2026-05-16,
+FLASH-2026-011,ANT,,2026-05-21,Not applicable,2026-06-05,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,POL,,2026-05-21,Applicable,2026-05-20,
+FLASH-2026-011,CAS,,2026-05-21,Applicable,2026-05-15,
+FLASH-2026-011,ELE,,2026-05-21,Not applicable,2026-05-23,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,BEL,,2026-05-21,Not applicable,2026-05-13,Procedure on board already contains the control described in the alert.
+FLASH-2026-011,ACR,,2026-05-21,Not applicable,2026-04-30,Task is not performed on this installation.
+FLASH-2026-012,ALD,ALD:CMS,2026-06-23,Not applicable,2026-06-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-012,CAP,CAP:CMS,2026-06-23,Applicable,2026-06-14,
+FLASH-2026-012,MIR,MIR:FWM,2026-06-23,Not applicable,2026-06-29,Modification already implemented during previous campaign.
+FLASH-2026-012,DEN,DEN:N2G,2026-06-23,Not applicable,2026-06-22,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-012,ALT,ALT:HMS,2026-06-23,Applicable,2026-06-20,
+FLASH-2026-012,VEG,VEG:HMS,2026-06-23,Applicable,2026-06-19,
+FLASH-2026-012,SPI,SPI:N2G,2026-06-23,Applicable,2026-05-31,
+FLASH-2026-012,ANT,ANT:N2G,2026-06-23,Not applicable,2026-06-01,Modification already implemented during previous campaign.
+FLASH-2026-012,POL,POL:HMS,2026-06-23,Not applicable,2026-07-09,"Inspection completed, condition not present. Records attached."
+FLASH-2026-012,CAS,CAS:HMS,2026-06-23,Not applicable,2026-06-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-012,ELE,ELE:HMS,2026-06-23,Not applicable,2026-06-10,Modification already implemented during previous campaign.
+FLASH-2026-012,BEL,BEL:N2G,2026-06-23,Not applicable,2026-07-01,"Inspection completed, condition not present. Records attached."
+FLASH-2026-012,ACR,ACR:N2G,2026-06-23,Not applicable,2026-06-09,Modification already implemented during previous campaign.
+FLASH-2024-017,ALD,ALD:HRL,2024-02-21,Not applicable,2024-01-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-017,CAP,CAP:HRL,2024-02-21,Applicable,2024-02-09,
+FLASH-2024-017,MIR,MIR:HRL,2024-02-21,Applicable,2024-02-02,
+FLASH-2024-017,RIG,RIG:HRL,2024-02-21,Not applicable,2024-01-28,"Inspection completed, condition not present. Records attached."
+FLASH-2024-017,ALT,ALT:HRL,2024-02-21,Applicable,2024-01-27,
+FLASH-2024-017,VEG,VEG:HRL,2024-02-21,Not applicable,2024-01-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-017,SPI,SPI:HRL,2024-02-21,Not applicable,2024-02-14,Modification already implemented during previous campaign.
+FLASH-2024-017,ANT,ANT:HRL,2024-02-21,Not applicable,2024-02-29,Modification already implemented during previous campaign.
+FLASH-2024-017,CAS,CAS:HRL,2024-02-21,Not applicable,2024-01-27,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-017,ELE,ELE:HRL,2024-02-21,Applicable,2024-01-27,
+FLASH-2024-017,BEL,BEL:HRL,2024-02-21,Not applicable,2024-02-18,Modification already implemented during previous campaign.
+FLASH-2024-017,ACR,ACR:HRL,2024-02-21,Not applicable,2024-02-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-018,ALD,,2024-09-24,Not applicable,2024-09-29,Procedure on board already contains the control described in the alert.
+FLASH-2024-018,CAP,,2024-09-24,Applicable,2024-09-22,
+FLASH-2024-018,MIR,,2024-09-24,Not applicable,2024-10-11,Task is not performed on this installation.
+FLASH-2024-018,RIG,,2024-09-24,Not applicable,2024-09-07,Task is not performed on this installation.
+FLASH-2024-018,ALT,,2024-09-24,Not applicable,2024-10-03,Task is not performed on this installation.
+FLASH-2024-018,VEG,,2024-09-24,Not applicable,2024-10-03,Task is not performed on this installation.
+FLASH-2024-018,SPI,,2024-09-24,Not applicable,2024-09-16,Procedure on board already contains the control described in the alert.
+FLASH-2024-018,ANT,,2024-09-24,Not applicable,2024-09-23,Procedure on board already contains the control described in the alert.
+FLASH-2024-018,CAS,,2024-09-24,Applicable,2024-09-03,
+FLASH-2024-018,ELE,,2024-09-24,Not applicable,2024-09-17,Task is not performed on this installation.
+FLASH-2024-018,BEL,,2024-09-24,Not applicable,2024-09-01,Task is not performed on this installation.
+FLASH-2024-018,ACR,,2024-09-24,Applicable,2024-09-15,
+FLASH-2024-019,ALD,,2024-10-26,Not applicable,2024-10-11,Procedure on board already contains the control described in the alert.
+FLASH-2024-019,CAP,,2024-10-26,Not applicable,2024-10-25,Procedure on board already contains the control described in the alert.
+FLASH-2024-019,MIR,,2024-10-26,Applicable,2024-10-13,
+FLASH-2024-019,RIG,,2024-10-26,Applicable,2024-10-14,
+FLASH-2024-019,ALT,,2024-10-26,Not applicable,2024-11-02,Task is not performed on this installation.
+FLASH-2024-019,VEG,,2024-10-26,Not applicable,2024-10-24,Task is not performed on this installation.
+FLASH-2024-019,SPI,,2024-10-26,Applicable,2024-10-11,
+FLASH-2024-019,ANT,,2024-10-26,Not applicable,2024-10-02,Task is not performed on this installation.
+FLASH-2024-019,CAS,,2024-10-26,Not applicable,2024-10-31,Task is not performed on this installation.
+FLASH-2024-019,ELE,,2024-10-26,Not applicable,2024-10-11,Task is not performed on this installation.
+FLASH-2024-019,BEL,,2024-10-26,Not applicable,2024-10-10,Task is not performed on this installation.
+FLASH-2024-019,ACR,,2024-10-26,Not applicable,2024-10-06,Task is not performed on this installation.
+FLASH-2025-016,ALD,ALD:CR3,2025-03-22,Applicable,2025-03-17,
+FLASH-2025-016,CAP,CAP:CR2,2025-03-22,Applicable,2025-02-26,
+FLASH-2025-016,MIR,MIR:CR2,2025-03-22,Applicable,2025-03-08,
+FLASH-2025-016,RIG,RIG:CR3,2025-03-22,Applicable,2025-03-20,
+FLASH-2025-016,ALT,ALT:CR1,2025-03-22,Not applicable,2025-03-07,"Inspection completed, condition not present. Records attached."
+FLASH-2025-016,SPI,SPI:CR3,2025-03-22,Applicable,2025-03-12,
+FLASH-2025-016,ANT,ANT:CR3,2025-03-22,Applicable,2025-03-28,
+FLASH-2025-016,CAS,CAS:CR3,2025-03-22,Applicable,2025-03-06,
+FLASH-2025-016,ELE,ELE:CR2,2025-03-22,Applicable,2025-03-20,
+FLASH-2025-016,BEL,BEL:CR1,2025-03-22,Applicable,2025-03-09,
+FLASH-2025-017,ALD,ALD:DLG,2025-07-20,Not applicable,2025-06-29,Modification already implemented during previous campaign.
+FLASH-2025-017,CAP,CAP:DLG,2025-07-20,Not applicable,2025-07-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-017,MIR,MIR:DLG,2025-07-20,Not applicable,2025-07-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-017,RIG,RIG:DLG,2025-07-20,Not applicable,2025-06-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-017,ALT,ALT:DLG,2025-07-20,Not applicable,2025-07-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-017,VEG,VEG:DLG,2025-07-20,Not applicable,2025-08-07,"Inspection completed, condition not present. Records attached."
+FLASH-2025-017,SPI,SPI:DLG,2025-07-20,Not applicable,2025-08-08,Modification already implemented during previous campaign.
+FLASH-2025-017,ANT,ANT:DLG,2025-07-20,Not applicable,2025-07-16,"Inspection completed, condition not present. Records attached."
+FLASH-2025-017,POL,POL:DLG,2025-07-20,Not applicable,2025-07-04,Modification already implemented during previous campaign.
+FLASH-2025-017,CAS,CAS:DLG,2025-07-20,Not applicable,2025-07-27,"Inspection completed, condition not present. Records attached."
+FLASH-2025-017,ELE,ELE:DLG,2025-07-20,Not applicable,2025-07-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-017,BEL,BEL:DLG,2025-07-20,Not applicable,2025-07-15,Modification already implemented during previous campaign.
+FLASH-2025-017,ACR,ACR:DLG,2025-07-20,Not applicable,2025-06-26,Modification already implemented during previous campaign.
+FLASH-2025-018,ALD,,2025-09-23,Not applicable,2025-09-10,Procedure on board already contains the control described in the alert.
+FLASH-2025-018,CAP,,2025-09-23,Not applicable,2025-08-29,Procedure on board already contains the control described in the alert.
+FLASH-2025-018,MIR,,2025-09-23,Not applicable,2025-09-11,Task is not performed on this installation.
+FLASH-2025-018,RIG,,2025-09-23,Not applicable,2025-09-06,Procedure on board already contains the control described in the alert.
+FLASH-2025-018,ALT,,2025-09-23,Not applicable,2025-09-07,Procedure on board already contains the control described in the alert.
+FLASH-2025-018,VEG,,2025-09-23,Not applicable,2025-09-04,Procedure on board already contains the control described in the alert.
+FLASH-2025-018,SPI,,2025-09-23,Applicable,2025-09-29,
+FLASH-2025-018,ANT,,2025-09-23,Applicable,2025-09-15,
+FLASH-2025-018,POL,,2025-09-23,Applicable,2025-08-29,
+FLASH-2025-018,CAS,,2025-09-23,Applicable,2025-09-22,
+FLASH-2025-018,ELE,,2025-09-23,Not applicable,2025-09-19,Task is not performed on this installation.
+FLASH-2025-018,BEL,,2025-09-23,Not applicable,2025-09-18,Task is not performed on this installation.
+FLASH-2025-018,ACR,,2025-09-23,Not applicable,2025-09-30,Task is not performed on this installation.
+FLASH-2025-019,ALD,,2025-10-06,Not applicable,2025-10-05,Task is not performed on this installation.
+FLASH-2025-019,CAP,,2025-10-06,Not applicable,2025-10-05,Task is not performed on this installation.
+FLASH-2025-019,MIR,,2025-10-06,Not applicable,2025-09-17,Procedure on board already contains the control described in the alert.
+FLASH-2025-019,RIG,,2025-10-06,Applicable,2025-09-11,
+FLASH-2025-019,ALT,,2025-10-06,Not applicable,2025-09-13,Task is not performed on this installation.
+FLASH-2025-019,VEG,,2025-10-06,Applicable,2025-09-28,
+FLASH-2025-019,SPI,,2025-10-06,Not applicable,2025-10-02,Task is not performed on this installation.
+FLASH-2025-019,ANT,,2025-10-06,Not applicable,2025-10-01,Task is not performed on this installation.
+FLASH-2025-019,POL,,2025-10-06,Applicable,2025-09-15,
+FLASH-2025-019,CAS,,2025-10-06,Not applicable,2025-10-05,Procedure on board already contains the control described in the alert.
+FLASH-2025-019,ELE,,2025-10-06,Not applicable,2025-09-25,Task is not performed on this installation.
+FLASH-2025-019,BEL,,2025-10-06,Not applicable,2025-10-07,Task is not performed on this installation.
+FLASH-2025-019,ACR,,2025-10-06,Not applicable,2025-09-19,Task is not performed on this installation.
+FLASH-2025-020,ALD,ALD:BLP,2025-11-27,Not applicable,2025-11-28,Modification already implemented during previous campaign.
+FLASH-2025-020,CAP,CAP:BLP,2025-11-27,Not applicable,2025-11-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-020,MIR,MIR:BLP,2025-11-27,Applicable,2025-11-05,
+FLASH-2025-020,RIG,RIG:CPP,2025-11-27,Not applicable,2025-12-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-020,ALT,ALT:CPP,2025-11-27,Applicable,2025-11-21,
+FLASH-2025-020,VEG,VEG:CPP,2025-11-27,Not applicable,2025-11-20,Modification already implemented during previous campaign.
+FLASH-2025-020,SPI,SPI:BLP,2025-11-27,Not applicable,2025-11-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-020,ANT,ANT:CPP,2025-11-27,Not applicable,2025-11-02,Modification already implemented during previous campaign.
+FLASH-2025-020,POL,POL:CPP,2025-11-27,Applicable,2025-11-15,
+FLASH-2025-020,CAS,CAS:BLP,2025-11-27,Applicable,2025-11-11,
+FLASH-2025-020,ELE,ELE:CPP,2025-11-27,Not applicable,2025-12-03,Modification already implemented during previous campaign.
+FLASH-2025-020,BEL,BEL:CPP,2025-11-27,Not applicable,2025-11-10,"Inspection completed, condition not present. Records attached."
+FLASH-2025-020,ACR,ACR:BLP,2025-11-27,Applicable,2025-12-05,
+FLASH-2026-013,ALD,ALD:FWP1,2026-05-27,Not applicable,2026-06-12,"Inspection completed, condition not present. Records attached."
+FLASH-2026-013,CAP,CAP:FWP2,2026-05-27,Applicable,2026-05-09,
+FLASH-2026-013,MIR,MIR:FWP1,2026-05-27,Applicable,2026-05-24,
+FLASH-2026-013,RIG,RIG:FWP1,2026-05-27,Not applicable,2026-05-13,Modification already implemented during previous campaign.
+FLASH-2026-013,ALT,ALT:FWP2,2026-05-27,Not applicable,2026-05-20,Modification already implemented during previous campaign.
+FLASH-2026-013,VEG,VEG:FWP2,2026-05-27,Not applicable,2026-05-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-013,SPI,SPI:FWP1,2026-05-27,Not applicable,2026-06-14,"Inspection completed, condition not present. Records attached."
+FLASH-2026-013,ANT,ANT:FWP2,2026-05-27,Not applicable,2026-05-19,Modification already implemented during previous campaign.
+FLASH-2026-013,POL,POL:FWP2,2026-05-27,Applicable,2026-06-05,
+FLASH-2026-013,CAS,CAS:FWP2,2026-05-27,Applicable,2026-05-22,
+FLASH-2026-013,ELE,ELE:FWP1,2026-05-27,Not applicable,2026-05-29,Modification already implemented during previous campaign.
+FLASH-2026-013,BEL,BEL:FWP1,2026-05-27,Not applicable,2026-05-16,"Inspection completed, condition not present. Records attached."
+FLASH-2026-014,ALD,,2026-11-17,Not applicable,2026-11-16,Task is not performed on this installation.
+FLASH-2026-014,CAP,,2026-11-17,Not applicable,2026-10-29,Procedure on board already contains the control described in the alert.
+FLASH-2026-014,MIR,,2026-11-17,Not applicable,2026-11-16,Procedure on board already contains the control described in the alert.
+FLASH-2026-014,RIG,,2026-11-17,Not applicable,2026-12-02,Task is not performed on this installation.
+FLASH-2026-014,ALT,,2026-11-17,Applicable,2026-11-09,
+FLASH-2026-014,VEG,,2026-11-17,Not applicable,2026-11-11,Task is not performed on this installation.
+FLASH-2026-014,SPI,,2026-11-17,Applicable,2026-10-29,
+FLASH-2026-014,ANT,,2026-11-17,Not applicable,2026-11-16,Procedure on board already contains the control described in the alert.
+FLASH-2026-014,POL,,2026-11-17,Not applicable,2026-10-27,Procedure on board already contains the control described in the alert.
+FLASH-2026-014,CAS,,2026-11-17,Not applicable,2026-10-28,Procedure on board already contains the control described in the alert.
+FLASH-2026-014,ELE,,2026-11-17,Applicable,2026-12-06,
+FLASH-2026-014,BEL,,2026-11-17,Not applicable,2026-10-23,Task is not performed on this installation.
+FLASH-2026-014,ACR,,2026-11-17,Not applicable,2026-10-24,Procedure on board already contains the control described in the alert.
+FLASH-2024-020,ALD,,2024-02-22,Not applicable,2024-02-23,Task is not performed on this installation.
+FLASH-2024-020,CAP,,2024-02-22,Not applicable,2024-02-15,Task is not performed on this installation.
+FLASH-2024-020,MIR,,2024-02-22,Applicable,2024-02-07,
+FLASH-2024-020,RIG,,2024-02-22,Not applicable,2024-02-18,Task is not performed on this installation.
+FLASH-2024-020,DEN,,2024-02-22,Not applicable,2024-03-02,Task is not performed on this installation.
+FLASH-2024-020,VEG,,2024-02-22,Not applicable,2024-02-19,Procedure on board already contains the control described in the alert.
+FLASH-2024-020,SPI,,2024-02-22,Applicable,2024-01-31,
+FLASH-2024-020,ANT,,2024-02-22,Not applicable,2024-02-05,Procedure on board already contains the control described in the alert.
+FLASH-2024-020,CAS,,2024-02-22,Not applicable,2024-02-27,Procedure on board already contains the control described in the alert.
+FLASH-2024-020,ELE,,2024-02-22,Not applicable,2024-02-04,Task is not performed on this installation.
+FLASH-2024-020,BEL,,2024-02-22,Applicable,2024-02-09,
+FLASH-2024-020,ACR,,2024-02-22,Not applicable,2024-02-19,Procedure on board already contains the control described in the alert.
+FLASH-2024-021,CAP,CAP:PWT,2024-06-08,Not applicable,2024-06-07,"Inspection completed, condition not present. Records attached."
+FLASH-2024-021,MIR,MIR:SRU,2024-06-08,Not applicable,2024-05-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-021,RIG,RIG:SRU,2024-06-08,Not applicable,2024-06-07,Modification already implemented during previous campaign.
+FLASH-2024-021,VEG,VEG:PWT,2024-06-08,Applicable,2024-05-27,
+FLASH-2024-021,ANT,ANT:SRU,2024-06-08,Applicable,2024-06-26,
+FLASH-2024-021,ELE,ELE:PWT,2024-06-08,Applicable,2024-05-16,
+FLASH-2024-022,ALD,ALD:CMP1,2024-06-07,Applicable,2024-05-29,
+FLASH-2024-022,MIR,MIR:CMP2,2024-06-07,Applicable,2024-05-28,
+FLASH-2024-022,RIG,RIG:CMP2,2024-06-07,Applicable,2024-05-17,
+FLASH-2024-022,DEN,DEN:CMP1,2024-06-07,Not applicable,2024-05-17,Modification already implemented during previous campaign.
+FLASH-2024-022,VEG,VEG:CMP2,2024-06-07,Not applicable,2024-05-13,"Inspection completed, condition not present. Records attached."
+FLASH-2024-022,SPI,SPI:CMP2,2024-06-07,Not applicable,2024-06-05,"Inspection completed, condition not present. Records attached."
+FLASH-2024-022,ANT,ANT:CMP1,2024-06-07,Applicable,2024-05-13,
+FLASH-2024-022,CAS,CAS:CMP2,2024-06-07,Not applicable,2024-06-04,"Inspection completed, condition not present. Records attached."
+FLASH-2024-022,ELE,ELE:CMP2,2024-06-07,Applicable,2024-05-15,
+FLASH-2024-022,BEL,BEL:CMP1,2024-06-07,Not applicable,2024-06-06,Modification already implemented during previous campaign.
+FLASH-2024-022,ACR,ACR:CMP2,2024-06-07,Applicable,2024-06-24,
+FLASH-2024-023,ALD,ALD:SEP2,2024-07-30,Applicable,2024-07-21,
+FLASH-2024-023,CAP,CAP:SEP2,2024-07-30,Not applicable,2024-07-23,Modification already implemented during previous campaign.
+FLASH-2024-023,MIR,MIR:SEP1,2024-07-30,Not applicable,2024-07-15,"Inspection completed, condition not present. Records attached."
+FLASH-2024-023,RIG,RIG:SEP1,2024-07-30,Applicable,2024-07-08,
+FLASH-2024-023,DEN,DEN:SEP1,2024-07-30,Applicable,2024-08-04,
+FLASH-2024-023,VEG,VEG:SEP2,2024-07-30,Not applicable,2024-07-21,Modification already implemented during previous campaign.
+FLASH-2024-023,SPI,SPI:SEP1,2024-07-30,Not applicable,2024-07-31,Modification already implemented during previous campaign.
+FLASH-2024-023,ANT,ANT:SEP1,2024-07-30,Not applicable,2024-07-12,"Inspection completed, condition not present. Records attached."
+FLASH-2024-023,CAS,CAS:SEP1,2024-07-30,Applicable,2024-07-28,
+FLASH-2024-023,ELE,ELE:SEP1,2024-07-30,Not applicable,2024-07-28,"Inspection completed, condition not present. Records attached."
+FLASH-2024-023,BEL,BEL:SEP1,2024-07-30,Applicable,2024-08-15,
+FLASH-2024-023,ACR,ACR:SEP2,2024-07-30,Not applicable,2024-08-04,Modification already implemented during previous campaign.
+FLASH-2024-024,CAP,CAP:PWT,2024-08-24,Not applicable,2024-08-17,"Inspection completed, condition not present. Records attached."
+FLASH-2024-024,MIR,MIR:SRU,2024-08-24,Applicable,2024-08-23,
+FLASH-2024-024,RIG,RIG:SRU,2024-08-24,Applicable,2024-08-31,
+FLASH-2024-024,VEG,VEG:PWT,2024-08-24,Not applicable,2024-08-05,Modification already implemented during previous campaign.
+FLASH-2024-024,ANT,ANT:SRU,2024-08-24,Not applicable,2024-08-22,Modification already implemented during previous campaign.
+FLASH-2024-024,ELE,ELE:PWT,2024-08-24,Not applicable,2024-08-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-021,ALD,ALD:SCR,2025-06-12,Not applicable,2025-05-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-021,CAP,CAP:FKO,2025-06-12,Applicable,2025-06-14,
+FLASH-2025-021,MIR,MIR:SCR,2025-06-12,Not applicable,2025-05-27,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-021,RIG,RIG:SCR,2025-06-12,Applicable,2025-06-04,
+FLASH-2025-021,DEN,DEN:SCR,2025-06-12,Applicable,2025-06-29,
+FLASH-2025-021,VEG,VEG:FKO,2025-06-12,Not applicable,2025-06-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-021,SPI,SPI:FKO,2025-06-12,Not applicable,2025-06-01,Modification already implemented during previous campaign.
+FLASH-2025-021,ANT,ANT:FKO,2025-06-12,Not applicable,2025-06-10,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-021,POL,POL:SCR,2025-06-12,Not applicable,2025-06-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-021,CAS,CAS:FKO,2025-06-12,Not applicable,2025-06-11,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-021,ELE,ELE:FKO,2025-06-12,Applicable,2025-06-19,
+FLASH-2025-021,BEL,BEL:FKO,2025-06-12,Not applicable,2025-06-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-021,ACR,ACR:FKO,2025-06-12,Not applicable,2025-07-01,Modification already implemented during previous campaign.
+FLASH-2025-022,ALD,ALD:CR1,2025-09-02,Not applicable,2025-08-10,Modification already implemented during previous campaign.
+FLASH-2025-022,CAP,CAP:CR3,2025-09-02,Not applicable,2025-09-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-022,MIR,MIR:CR1,2025-09-02,Not applicable,2025-08-29,"Inspection completed, condition not present. Records attached."
+FLASH-2025-022,RIG,RIG:CR1,2025-09-02,Not applicable,2025-08-22,Modification already implemented during previous campaign.
+FLASH-2025-022,DEN,DEN:CR2,2025-09-02,Applicable,2025-08-28,
+FLASH-2025-022,VEG,VEG:CR2,2025-09-02,Applicable,2025-09-01,
+FLASH-2025-022,SPI,SPI:CR1,2025-09-02,Not applicable,2025-08-19,Modification already implemented during previous campaign.
+FLASH-2025-022,ANT,ANT:CR1,2025-09-02,Not applicable,2025-08-31,Modification already implemented during previous campaign.
+FLASH-2025-022,POL,POL:CR2,2025-09-02,Applicable,2025-08-31,
+FLASH-2025-022,CAS,CAS:CR2,2025-09-02,Applicable,2025-09-01,
+FLASH-2025-022,ELE,ELE:CR3,2025-09-02,Not applicable,2025-08-14,Modification already implemented during previous campaign.
+FLASH-2025-022,BEL,BEL:CR3,2025-09-02,Not applicable,2025-09-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-022,ACR,ACR:CR2,2025-09-02,Not applicable,2025-09-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-023,MIR,MIR:WIP1,2025-09-07,Not applicable,2025-08-17,Modification already implemented during previous campaign.
+FLASH-2025-023,RIG,RIG:WIP2,2025-09-07,Applicable,2025-09-04,
+FLASH-2025-023,DEN,DEN:WIP1,2025-09-07,Not applicable,2025-09-16,Modification already implemented during previous campaign.
+FLASH-2025-023,VEG,VEG:WIP1,2025-09-07,Applicable,2025-08-23,
+FLASH-2025-023,POL,POL:WIP1,2025-09-07,Not applicable,2025-08-21,Modification already implemented during previous campaign.
+FLASH-2025-023,CAS,CAS:WIP2,2025-09-07,Not applicable,2025-08-23,Modification already implemented during previous campaign.
+FLASH-2025-023,ELE,ELE:WIP1,2025-09-07,Not applicable,2025-09-13,Modification already implemented during previous campaign.
+FLASH-2025-023,BEL,BEL:WIP2,2025-09-07,Not applicable,2025-08-23,Modification already implemented during previous campaign.
+FLASH-2025-023,ACR,ACR:WIP1,2025-09-07,Applicable,2025-08-18,
+FLASH-2025-024,ALD,ALD:SCR,2025-09-13,Applicable,2025-08-30,
+FLASH-2025-024,CAP,CAP:FKO,2025-09-13,Applicable,2025-08-23,
+FLASH-2025-024,MIR,MIR:FKO,2025-09-13,Not applicable,2025-09-20,Modification already implemented during previous campaign.
+FLASH-2025-024,RIG,RIG:SCR,2025-09-13,Not applicable,2025-08-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-024,DEN,DEN:FKO,2025-09-13,Not applicable,2025-08-30,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-024,VEG,VEG:SCR,2025-09-13,Not applicable,2025-08-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-024,SPI,SPI:FKO,2025-09-13,Applicable,2025-10-02,
+FLASH-2025-024,ANT,ANT:FKO,2025-09-13,Not applicable,2025-09-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-024,POL,POL:FKO,2025-09-13,Not applicable,2025-10-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-024,CAS,CAS:SCR,2025-09-13,Applicable,2025-09-11,
+FLASH-2025-024,ELE,ELE:FKO,2025-09-13,Not applicable,2025-09-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-024,BEL,BEL:FKO,2025-09-13,Applicable,2025-08-23,
+FLASH-2025-024,ACR,ACR:SCR,2025-09-13,Not applicable,2025-09-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-015,ALD,ALD:CMP1,2026-09-28,Applicable,2026-09-05,
+FLASH-2026-015,MIR,MIR:CMP1,2026-09-28,Applicable,2026-09-11,
+FLASH-2026-015,RIG,RIG:CMP2,2026-09-28,Not applicable,2026-10-04,Modification already implemented during previous campaign.
+FLASH-2026-015,DEN,DEN:CMP1,2026-09-28,Applicable,2026-09-10,
+FLASH-2026-015,VEG,VEG:CMP2,2026-09-28,Not applicable,2026-09-14,"Inspection completed, condition not present. Records attached."
+FLASH-2026-015,SPI,SPI:CMP2,2026-09-28,Applicable,2026-09-06,
+FLASH-2026-015,ANT,ANT:CMP1,2026-09-28,Not applicable,2026-09-30,Modification already implemented during previous campaign.
+FLASH-2026-015,POL,POL:CMP1,2026-09-28,Applicable,2026-09-10,
+FLASH-2026-015,CAS,CAS:CMP2,2026-09-28,Applicable,2026-09-13,
+FLASH-2026-015,ELE,ELE:CMP2,2026-09-28,Applicable,2026-10-17,
+FLASH-2026-015,BEL,BEL:CMP1,2026-09-28,Not applicable,2026-09-10,"Inspection completed, condition not present. Records attached."
+FLASH-2026-015,ACR,ACR:CMP2,2026-09-28,Applicable,2026-09-29,
+FLASH-2024-025,ALD,,2024-10-06,Not applicable,2024-09-22,Task is not performed on this installation.
+FLASH-2024-025,CAP,,2024-10-06,Not applicable,2024-09-27,Task is not performed on this installation.
+FLASH-2024-025,MIR,,2024-10-06,Not applicable,2024-09-24,Task is not performed on this installation.
+FLASH-2024-025,RIG,,2024-10-06,Not applicable,2024-09-24,Task is not performed on this installation.
+FLASH-2024-025,DEN,,2024-10-06,Applicable,2024-10-25,
+FLASH-2024-025,ALT,,2024-10-06,Applicable,2024-10-15,
+FLASH-2024-025,SPI,,2024-10-06,Not applicable,2024-10-12,Procedure on board already contains the control described in the alert.
+FLASH-2024-025,ANT,,2024-10-06,Not applicable,2024-09-12,Task is not performed on this installation.
+FLASH-2024-025,CAS,,2024-10-06,Not applicable,2024-09-21,Procedure on board already contains the control described in the alert.
+FLASH-2024-025,ELE,,2024-10-06,Not applicable,2024-10-12,Task is not performed on this installation.
+FLASH-2024-025,BEL,,2024-10-06,Not applicable,2024-10-12,Procedure on board already contains the control described in the alert.
+FLASH-2024-025,ACR,,2024-10-06,Applicable,2024-10-11,
+FLASH-2025-025,ALD,ALD:SWV,2025-04-11,Not applicable,2025-04-12,"Inspection completed, condition not present. Records attached."
+FLASH-2025-025,CAP,CAP:SWV,2025-04-11,Not applicable,2025-04-01,Modification already implemented during previous campaign.
+FLASH-2025-025,MIR,MIR:SWV,2025-04-11,Not applicable,2025-04-18,Modification already implemented during previous campaign.
+FLASH-2025-025,RIG,RIG:SWV,2025-04-11,Not applicable,2025-03-23,Modification already implemented during previous campaign.
+FLASH-2025-025,DEN,DEN:SWV,2025-04-11,Not applicable,2025-03-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-025,ALT,ALT:SWV,2025-04-11,Not applicable,2025-04-10,Modification already implemented during previous campaign.
+FLASH-2025-025,SPI,SPI:SWV,2025-04-11,Not applicable,2025-03-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-025,ANT,ANT:SWV,2025-04-11,Applicable,2025-04-10,
+FLASH-2025-025,POL,POL:SWV,2025-04-11,Not applicable,2025-03-27,Modification already implemented during previous campaign.
+FLASH-2025-025,CAS,CAS:SWV,2025-04-11,Not applicable,2025-03-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-025,ELE,ELE:SWV,2025-04-11,Not applicable,2025-04-02,Modification already implemented during previous campaign.
+FLASH-2025-025,BEL,BEL:SWV,2025-04-11,Not applicable,2025-04-30,Modification already implemented during previous campaign.
+FLASH-2025-025,ACR,ACR:SWV,2025-04-11,Applicable,2025-04-09,
+FLASH-2025-026,ALD,ALD:EDG,2025-05-04,Not applicable,2025-05-03,Modification already implemented during previous campaign.
+FLASH-2025-026,CAP,CAP:EDG,2025-05-04,Applicable,2025-04-14,
+FLASH-2025-026,MIR,MIR:EDG,2025-05-04,Not applicable,2025-04-24,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,RIG,RIG:EDG,2025-05-04,Applicable,2025-05-03,
+FLASH-2025-026,DEN,DEN:EDG,2025-05-04,Not applicable,2025-04-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,ALT,ALT:EDG,2025-05-04,Not applicable,2025-05-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,SPI,SPI:EDG,2025-05-04,Applicable,2025-05-02,
+FLASH-2025-026,ANT,ANT:EDG,2025-05-04,Not applicable,2025-04-16,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,POL,POL:EDG,2025-05-04,Not applicable,2025-05-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,CAS,CAS:EDG,2025-05-04,Not applicable,2025-04-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-026,ELE,ELE:EDG,2025-05-04,Not applicable,2025-05-22,Modification already implemented during previous campaign.
+FLASH-2025-026,BEL,BEL:EDG,2025-05-04,Not applicable,2025-05-22,"Inspection completed, condition not present. Records attached."
+FLASH-2025-026,ACR,ACR:EDG,2025-05-04,Not applicable,2025-05-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,ALD,ALD:CT,2025-05-12,Not applicable,2025-04-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,CAP,CAP:STK,2025-05-12,Not applicable,2025-04-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,MIR,MIR:STK,2025-05-12,Not applicable,2025-05-31,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,RIG,RIG:BT,2025-05-12,Not applicable,2025-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-027,DEN,DEN:BT,2025-05-12,Not applicable,2025-05-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,ALT,ALT:BT,2025-05-12,Not applicable,2025-05-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-027,SPI,SPI:CT,2025-05-12,Not applicable,2025-04-18,Modification already implemented during previous campaign.
+FLASH-2025-027,ANT,ANT:STK,2025-05-12,Applicable,2025-04-29,
+FLASH-2025-027,POL,POL:STK,2025-05-12,Not applicable,2025-05-27,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-027,CAS,CAS:CT,2025-05-12,Applicable,2025-04-27,
+FLASH-2025-027,ELE,ELE:BT,2025-05-12,Not applicable,2025-05-18,Modification already implemented during previous campaign.
+FLASH-2025-027,BEL,BEL:STK,2025-05-12,Not applicable,2025-05-11,Modification already implemented during previous campaign.
+FLASH-2025-027,ACR,ACR:BT,2025-05-12,Not applicable,2025-05-17,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-028,ALD,ALD:DEH,2025-08-10,Not applicable,2025-08-28,"Inspection completed, condition not present. Records attached."
+FLASH-2025-028,CAP,CAP:DEH,2025-08-10,Applicable,2025-08-26,
+FLASH-2025-028,MIR,MIR:DEH,2025-08-10,Not applicable,2025-08-09,"Inspection completed, condition not present. Records attached."
+FLASH-2025-028,RIG,RIG:MEM,2025-08-10,Not applicable,2025-07-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-028,ALT,ALT:DEH,2025-08-10,Not applicable,2025-08-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-028,SPI,SPI:DEH,2025-08-10,Applicable,2025-07-25,
+FLASH-2025-028,POL,POL:MEM,2025-08-10,Applicable,2025-08-18,
+FLASH-2025-028,CAS,CAS:DEH,2025-08-10,Not applicable,2025-07-26,"Inspection completed, condition not present. Records attached."
+FLASH-2025-028,ELE,ELE:MEM,2025-08-10,Applicable,2025-08-09,
+FLASH-2025-029,ALD,ALD:DLG,2025-08-12,Not applicable,2025-07-25,Modification already implemented during previous campaign.
+FLASH-2025-029,CAP,CAP:DLG,2025-08-12,Applicable,2025-08-03,
+FLASH-2025-029,MIR,MIR:DLG,2025-08-12,Not applicable,2025-07-29,Modification already implemented during previous campaign.
+FLASH-2025-029,RIG,RIG:DLG,2025-08-12,Applicable,2025-08-28,
+FLASH-2025-029,DEN,DEN:DLG,2025-08-12,Not applicable,2025-08-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-029,ALT,ALT:DLG,2025-08-12,Not applicable,2025-08-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-029,SPI,SPI:DLG,2025-08-12,Not applicable,2025-08-05,Modification already implemented during previous campaign.
+FLASH-2025-029,ANT,ANT:DLG,2025-08-12,Not applicable,2025-07-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-029,POL,POL:DLG,2025-08-12,Applicable,2025-08-05,
+FLASH-2025-029,CAS,CAS:DLG,2025-08-12,Not applicable,2025-08-18,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-029,ELE,ELE:DLG,2025-08-12,Applicable,2025-07-21,
+FLASH-2025-029,BEL,BEL:DLG,2025-08-12,Not applicable,2025-08-07,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-029,ACR,ACR:DLG,2025-08-12,Not applicable,2025-08-07,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-030,ALD,ALD:CMP1,2025-11-12,Applicable,2025-10-31,
+FLASH-2025-030,MIR,MIR:CMP2,2025-11-12,Applicable,2025-10-26,
+FLASH-2025-030,RIG,RIG:CMP1,2025-11-12,Not applicable,2025-11-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-030,DEN,DEN:CMP1,2025-11-12,Not applicable,2025-10-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-030,ALT,ALT:CMP2,2025-11-12,Applicable,2025-11-11,
+FLASH-2025-030,SPI,SPI:CMP2,2025-11-12,Not applicable,2025-10-21,Modification already implemented during previous campaign.
+FLASH-2025-030,ANT,ANT:CMP1,2025-11-12,Applicable,2025-11-19,
+FLASH-2025-030,POL,POL:CMP1,2025-11-12,Applicable,2025-12-01,
+FLASH-2025-030,CAS,CAS:CMP2,2025-11-12,Not applicable,2025-10-31,Modification already implemented during previous campaign.
+FLASH-2025-030,ELE,ELE:CMP2,2025-11-12,Applicable,2025-10-19,
+FLASH-2025-030,BEL,BEL:CMP1,2025-11-12,Applicable,2025-11-10,
+FLASH-2025-030,ACR,ACR:CMP2,2025-11-12,Not applicable,2025-11-05,Modification already implemented during previous campaign.
+FLASH-2026-016,ALD,ALD:GTG1,2026-03-16,Applicable,2026-03-07,
+FLASH-2026-016,MIR,MIR:GTG2,2026-03-16,Not applicable,2026-02-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-016,RIG,RIG:GTG2,2026-03-16,Not applicable,2026-03-03,Modification already implemented during previous campaign.
+FLASH-2026-016,DEN,DEN:GTG1,2026-03-16,Not applicable,2026-02-26,Modification already implemented during previous campaign.
+FLASH-2026-016,SPI,SPI:GTG2,2026-03-16,Not applicable,2026-03-15,"Inspection completed, condition not present. Records attached."
+FLASH-2026-016,ANT,ANT:GTG1,2026-03-16,Applicable,2026-03-23,
+FLASH-2026-016,POL,POL:GTG3,2026-03-16,Applicable,2026-02-27,
+FLASH-2026-016,CAS,CAS:GTG1,2026-03-16,Not applicable,2026-03-31,"Inspection completed, condition not present. Records attached."
+FLASH-2026-016,ELE,ELE:GTG1,2026-03-16,Not applicable,2026-03-07,"Inspection completed, condition not present. Records attached."
+FLASH-2026-016,BEL,BEL:GTG2,2026-03-16,Applicable,2026-03-15,
+FLASH-2026-016,ACR,ACR:GTG2,2026-03-16,Applicable,2026-03-04,
+FLASH-2026-017,ALD,ALD:CMP1,2026-05-26,Applicable,2026-05-03,
+FLASH-2026-017,CAP,CAP:CMP2,2026-05-26,Not applicable,2026-06-13,"Inspection completed, condition not present. Records attached."
+FLASH-2026-017,MIR,MIR:CMP2,2026-05-26,Applicable,2026-05-05,
+FLASH-2026-017,RIG,RIG:CMP2,2026-05-26,Not applicable,2026-05-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-017,DEN,DEN:CMP2,2026-05-26,Applicable,2026-05-28,
+FLASH-2026-017,ALT,ALT:CMP2,2026-05-26,Applicable,2026-05-22,
+FLASH-2026-017,SPI,SPI:CMP2,2026-05-26,Not applicable,2026-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2026-017,ANT,ANT:CMP2,2026-05-26,Not applicable,2026-05-15,Modification already implemented during previous campaign.
+FLASH-2026-017,POL,POL:CMP2,2026-05-26,Applicable,2026-05-01,
+FLASH-2026-017,CAS,CAS:CMP2,2026-05-26,Not applicable,2026-05-28,Modification already implemented during previous campaign.
+FLASH-2026-017,ELE,ELE:CMP1,2026-05-26,Not applicable,2026-05-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-017,BEL,BEL:CMP1,2026-05-26,Not applicable,2026-05-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-017,ACR,ACR:CMP2,2026-05-26,Not applicable,2026-05-22,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-018,ALD,ALD:CMP1,2026-10-18,Applicable,2026-10-12,
+FLASH-2026-018,MIR,MIR:CMP2,2026-10-18,Not applicable,2026-11-06,Modification already implemented during previous campaign.
+FLASH-2026-018,RIG,RIG:CMP1,2026-10-18,Applicable,2026-10-17,
+FLASH-2026-018,DEN,DEN:CMP1,2026-10-18,Applicable,2026-10-07,
+FLASH-2026-018,ALT,ALT:CMP2,2026-10-18,Not applicable,2026-11-05,Modification already implemented during previous campaign.
+FLASH-2026-018,SPI,SPI:CMP2,2026-10-18,Not applicable,2026-10-20,"Inspection completed, condition not present. Records attached."
+FLASH-2026-018,ANT,ANT:CMP1,2026-10-18,Not applicable,2026-09-28,Modification already implemented during previous campaign.
+FLASH-2026-018,POL,POL:CMP1,2026-10-18,Not applicable,2026-09-28,Modification already implemented during previous campaign.
+FLASH-2026-018,CAS,CAS:CMP2,2026-10-18,Not applicable,2026-11-02,"Inspection completed, condition not present. Records attached."
+FLASH-2026-018,ELE,ELE:CMP2,2026-10-18,Not applicable,2026-11-06,"Inspection completed, condition not present. Records attached."
+FLASH-2026-018,BEL,BEL:CMP1,2026-10-18,Not applicable,2026-10-10,Modification already implemented during previous campaign.
+FLASH-2026-018,ACR,ACR:CMP2,2026-10-18,Not applicable,2026-10-11,Modification already implemented during previous campaign.
+FLASH-2026-019,ALD,,2026-10-21,Applicable,2026-09-26,
+FLASH-2026-019,CAP,,2026-10-21,Not applicable,2026-10-06,Task is not performed on this installation.
+FLASH-2026-019,MIR,,2026-10-21,Applicable,2026-09-30,
+FLASH-2026-019,RIG,,2026-10-21,Not applicable,2026-10-20,Task is not performed on this installation.
+FLASH-2026-019,DEN,,2026-10-21,Not applicable,2026-10-19,Procedure on board already contains the control described in the alert.
+FLASH-2026-019,ALT,,2026-10-21,Not applicable,2026-10-07,Task is not performed on this installation.
+FLASH-2026-019,SPI,,2026-10-21,Not applicable,2026-10-28,Procedure on board already contains the control described in the alert.
+FLASH-2026-019,ANT,,2026-10-21,Not applicable,2026-10-05,Procedure on board already contains the control described in the alert.
+FLASH-2026-019,POL,,2026-10-21,Not applicable,2026-10-22,Task is not performed on this installation.
+FLASH-2026-019,CAS,,2026-10-21,Not applicable,2026-10-21,Task is not performed on this installation.
+FLASH-2026-019,ELE,,2026-10-21,Applicable,2026-09-30,
+FLASH-2026-019,BEL,,2026-10-21,Not applicable,2026-10-03,Task is not performed on this installation.
+FLASH-2026-019,ACR,,2026-10-21,Not applicable,2026-10-18,Procedure on board already contains the control described in the alert.
+FLASH-2026-020,ALD,ALD:GTG1,2026-10-30,Not applicable,2026-11-15,Modification already implemented during previous campaign.
+FLASH-2026-020,MIR,MIR:GTG2,2026-10-30,Not applicable,2026-10-20,Modification already implemented during previous campaign.
+FLASH-2026-020,RIG,RIG:GTG2,2026-10-30,Applicable,2026-10-22,
+FLASH-2026-020,DEN,DEN:GTG1,2026-10-30,Not applicable,2026-10-31,Modification already implemented during previous campaign.
+FLASH-2026-020,SPI,SPI:GTG2,2026-10-30,Not applicable,2026-10-09,Modification already implemented during previous campaign.
+FLASH-2026-020,ANT,ANT:GTG1,2026-10-30,Applicable,2026-10-29,
+FLASH-2026-020,POL,POL:GTG3,2026-10-30,Not applicable,2026-10-15,Modification already implemented during previous campaign.
+FLASH-2026-020,CAS,CAS:GTG1,2026-10-30,Not applicable,2026-10-23,"Inspection completed, condition not present. Records attached."
+FLASH-2026-020,ELE,ELE:GTG3,2026-10-30,Not applicable,2026-10-20,Modification already implemented during previous campaign.
+FLASH-2026-020,BEL,BEL:GTG2,2026-10-30,Not applicable,2026-10-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-020,ACR,ACR:GTG2,2026-10-30,Applicable,2026-11-01,
+FLASH-2024-026,ALD,ALD:HRL,2024-02-13,Not applicable,2024-02-22,"Inspection completed, condition not present. Records attached."
+FLASH-2024-026,CAP,CAP:HRL,2024-02-13,Not applicable,2024-02-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-026,MIR,MIR:HRL,2024-02-13,Applicable,2024-01-28,
+FLASH-2024-026,RIG,RIG:HRL,2024-02-13,Applicable,2024-01-21,
+FLASH-2024-026,DEN,DEN:HRL,2024-02-13,Applicable,2024-01-28,
+FLASH-2024-026,ALT,ALT:HRL,2024-02-13,Applicable,2024-01-28,
+FLASH-2024-026,VEG,VEG:HRL,2024-02-13,Not applicable,2024-02-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-026,ANT,ANT:HRL,2024-02-13,Not applicable,2024-01-21,"Inspection completed, condition not present. Records attached."
+FLASH-2024-026,CAS,CAS:HRL,2024-02-13,Not applicable,2024-02-06,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-026,ELE,ELE:HRL,2024-02-13,Not applicable,2024-02-08,"Inspection completed, condition not present. Records attached."
+FLASH-2024-026,BEL,BEL:HRL,2024-02-13,Applicable,2024-03-02,
+FLASH-2024-026,ACR,ACR:HRL,2024-02-13,Not applicable,2024-02-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-027,ALD,ALD:SRU,2024-02-29,Not applicable,2024-03-09,Modification already implemented during previous campaign.
+FLASH-2024-027,CAP,CAP:SRU,2024-02-29,Applicable,2024-02-07,
+FLASH-2024-027,MIR,MIR:PWT,2024-02-29,Applicable,2024-02-21,
+FLASH-2024-027,RIG,RIG:PWT,2024-02-29,Applicable,2024-02-14,
+FLASH-2024-027,DEN,DEN:PWT,2024-02-29,Applicable,2024-02-21,
+FLASH-2024-027,VEG,VEG:SRU,2024-02-29,Not applicable,2024-02-27,"Inspection completed, condition not present. Records attached."
+FLASH-2024-027,ANT,ANT:PWT,2024-02-29,Applicable,2024-03-08,
+FLASH-2024-027,CAS,CAS:PWT,2024-02-29,Not applicable,2024-02-10,Modification already implemented during previous campaign.
+FLASH-2024-027,BEL,BEL:PWT,2024-02-29,Not applicable,2024-02-06,"Inspection completed, condition not present. Records attached."
+FLASH-2024-027,ACR,ACR:SRU,2024-02-29,Applicable,2024-02-28,
+FLASH-2024-028,ALD,ALD:HTR,2024-10-21,Applicable,2024-10-20,
+FLASH-2024-028,RIG,RIG:HTR,2024-10-21,Applicable,2024-10-29,
+FLASH-2024-028,VEG,VEG:HTR,2024-10-21,Not applicable,2024-11-05,"Inspection completed, condition not present. Records attached."
+FLASH-2024-028,CAS,CAS:HTR,2024-10-21,Not applicable,2024-10-26,Modification already implemented during previous campaign.
+FLASH-2024-028,ELE,ELE:HTR,2024-10-21,Applicable,2024-09-28,
+FLASH-2024-028,BEL,BEL:HTR,2024-10-21,Not applicable,2024-10-20,Modification already implemented during previous campaign.
+FLASH-2024-028,ACR,ACR:HTR,2024-10-21,Not applicable,2024-10-01,Modification already implemented during previous campaign.
+FLASH-2024-029,ALD,ALD:HWR,2024-12-27,Not applicable,2024-12-15,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,CAP,CAP:MWN,2024-12-27,Not applicable,2024-12-14,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,MIR,MIR:HWR,2024-12-27,Not applicable,2024-12-20,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,RIG,RIG:HWR,2024-12-27,Applicable,2025-01-01,
+FLASH-2024-029,DEN,DEN:HWR,2024-12-27,Not applicable,2024-12-03,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,ALT,ALT:MWN,2024-12-27,Not applicable,2024-12-05,Modification already implemented during previous campaign.
+FLASH-2024-029,VEG,VEG:MWN,2024-12-27,Not applicable,2024-12-26,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,ANT,ANT:HWR,2024-12-27,Applicable,2025-01-04,
+FLASH-2024-029,CAS,CAS:HWR,2024-12-27,Not applicable,2024-12-18,"Inspection completed, condition not present. Records attached."
+FLASH-2024-029,ELE,ELE:HWR,2024-12-27,Not applicable,2024-12-12,Modification already implemented during previous campaign.
+FLASH-2024-030,ALD,,2025-01-23,Applicable,2025-01-21,
+FLASH-2024-030,CAP,,2025-01-23,Not applicable,2025-01-20,Procedure on board already contains the control described in the alert.
+FLASH-2024-030,MIR,,2025-01-23,Applicable,2025-01-29,
+FLASH-2024-030,RIG,,2025-01-23,Not applicable,2025-02-01,Procedure on board already contains the control described in the alert.
+FLASH-2024-030,DEN,,2025-01-23,Applicable,2025-01-24,
+FLASH-2024-030,ALT,,2025-01-23,Not applicable,2025-01-18,Task is not performed on this installation.
+FLASH-2024-030,VEG,,2025-01-23,Not applicable,2025-02-11,Procedure on board already contains the control described in the alert.
+FLASH-2024-030,ANT,,2025-01-23,Not applicable,2025-01-16,Task is not performed on this installation.
+FLASH-2024-030,CAS,,2025-01-23,Not applicable,2025-01-10,Task is not performed on this installation.
+FLASH-2024-030,ELE,,2025-01-23,Not applicable,2025-01-30,Task is not performed on this installation.
+FLASH-2024-030,BEL,,2025-01-23,Not applicable,2025-01-19,Procedure on board already contains the control described in the alert.
+FLASH-2024-030,ACR,,2025-01-23,Not applicable,2024-12-31,Procedure on board already contains the control described in the alert.
+FLASH-2025-031,ALD,ALD:CMP2,2025-04-14,Not applicable,2025-04-05,Modification already implemented during previous campaign.
+FLASH-2025-031,CAP,CAP:CMP2,2025-04-14,Applicable,2025-04-21,
+FLASH-2025-031,MIR,MIR:CMP2,2025-04-14,Not applicable,2025-04-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-031,RIG,RIG:CMP2,2025-04-14,Not applicable,2025-04-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-031,DEN,DEN:CMP1,2025-04-14,Not applicable,2025-05-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-031,ALT,ALT:CMP2,2025-04-14,Not applicable,2025-03-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-031,VEG,VEG:CMP1,2025-04-14,Not applicable,2025-04-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-031,ANT,ANT:CMP2,2025-04-14,Applicable,2025-03-30,
+FLASH-2025-031,POL,POL:CMP1,2025-04-14,Applicable,2025-03-30,
+FLASH-2025-031,CAS,CAS:CMP2,2025-04-14,Applicable,2025-04-01,
+FLASH-2025-031,ELE,ELE:CMP1,2025-04-14,Not applicable,2025-03-21,Modification already implemented during previous campaign.
+FLASH-2025-031,BEL,BEL:CMP2,2025-04-14,Applicable,2025-04-06,
+FLASH-2025-031,ACR,ACR:CMP1,2025-04-14,Applicable,2025-04-29,
+FLASH-2025-032,ALD,ALD:STK,2025-04-30,Applicable,2025-04-16,
+FLASH-2025-032,CAP,CAP:STK,2025-04-30,Applicable,2025-05-09,
+FLASH-2025-032,MIR,MIR:STK,2025-04-30,Applicable,2025-04-22,
+FLASH-2025-032,RIG,RIG:CT,2025-04-30,Applicable,2025-04-05,
+FLASH-2025-032,DEN,DEN:BT,2025-04-30,Not applicable,2025-04-30,Modification already implemented during previous campaign.
+FLASH-2025-032,ALT,ALT:BT,2025-04-30,Applicable,2025-04-13,
+FLASH-2025-032,VEG,VEG:CT,2025-04-30,Not applicable,2025-04-30,Modification already implemented during previous campaign.
+FLASH-2025-032,ANT,ANT:CT,2025-04-30,Not applicable,2025-04-28,"Inspection completed, condition not present. Records attached."
+FLASH-2025-032,POL,POL:CT,2025-04-30,Not applicable,2025-04-28,Modification already implemented during previous campaign.
+FLASH-2025-032,CAS,CAS:BT,2025-04-30,Not applicable,2025-04-13,Modification already implemented during previous campaign.
+FLASH-2025-032,ELE,ELE:BT,2025-04-30,Not applicable,2025-05-02,Modification already implemented during previous campaign.
+FLASH-2025-032,BEL,BEL:BT,2025-04-30,Applicable,2025-05-01,
+FLASH-2025-032,ACR,ACR:BT,2025-04-30,Not applicable,2025-04-30,Modification already implemented during previous campaign.
+FLASH-2025-033,ALD,ALD:HTR,2025-08-07,Not applicable,2025-07-25,Modification already implemented during previous campaign.
+FLASH-2025-033,CAP,CAP:HTR,2025-08-07,Applicable,2025-07-25,
+FLASH-2025-033,MIR,MIR:HTR,2025-08-07,Not applicable,2025-07-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-033,RIG,RIG:HTR,2025-08-07,Not applicable,2025-07-21,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-033,DEN,DEN:HTR,2025-08-07,Not applicable,2025-08-15,Modification already implemented during previous campaign.
+FLASH-2025-033,ALT,ALT:HTR,2025-08-07,Applicable,2025-07-27,
+FLASH-2025-033,VEG,VEG:HTR,2025-08-07,Not applicable,2025-07-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-033,ANT,ANT:HTR,2025-08-07,Applicable,2025-08-24,
+FLASH-2025-033,POL,POL:HTR,2025-08-07,Not applicable,2025-08-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-033,CAS,CAS:HTR,2025-08-07,Applicable,2025-08-22,
+FLASH-2025-033,ELE,ELE:HTR,2025-08-07,Applicable,2025-08-25,
+FLASH-2025-033,BEL,BEL:HTR,2025-08-07,Not applicable,2025-08-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-033,ACR,ACR:HTR,2025-08-07,Not applicable,2025-07-29,Modification already implemented during previous campaign.
+FLASH-2026-021,ALD,ALD:HWR,2026-10-17,Not applicable,2026-09-23,"Inspection completed, condition not present. Records attached."
+FLASH-2026-021,CAP,CAP:MWN,2026-10-17,Not applicable,2026-11-04,Modification already implemented during previous campaign.
+FLASH-2026-021,MIR,MIR:HWR,2026-10-17,Not applicable,2026-09-25,Modification already implemented during previous campaign.
+FLASH-2026-021,RIG,RIG:HWR,2026-10-17,Applicable,2026-10-09,
+FLASH-2026-021,DEN,DEN:MWN,2026-10-17,Applicable,2026-10-10,
+FLASH-2026-021,ALT,ALT:MWN,2026-10-17,Not applicable,2026-09-30,"Inspection completed, condition not present. Records attached."
+FLASH-2026-021,VEG,VEG:MWN,2026-10-17,Applicable,2026-11-04,
+FLASH-2026-021,ANT,ANT:MWN,2026-10-17,Not applicable,2026-11-03,Modification already implemented during previous campaign.
+FLASH-2026-021,POL,POL:MWN,2026-10-17,Not applicable,2026-10-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-021,CAS,CAS:HWR,2026-10-17,Applicable,2026-09-23,
+FLASH-2026-021,ELE,ELE:HWR,2026-10-17,Not applicable,2026-10-17,Modification already implemented during previous campaign.
+FLASH-2026-022,ALD,ALD:EDG,2026-12-13,Pending,,
+FLASH-2026-022,CAP,CAP:EDG,2026-12-13,Not applicable,2026-12-13,"Inspection completed, condition not present. Records attached."
+FLASH-2026-022,MIR,MIR:EDG,2026-12-13,Pending,,
+FLASH-2026-022,RIG,RIG:EDG,2026-12-13,Not applicable,2026-12-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-022,DEN,DEN:EDG,2026-12-13,Not applicable,2026-12-08,Modification already implemented during previous campaign.
+FLASH-2026-022,ALT,ALT:EDG,2026-12-13,Not applicable,2026-12-04,Modification already implemented during previous campaign.
+FLASH-2026-022,VEG,VEG:EDG,2026-12-13,Pending,,
+FLASH-2026-022,ANT,ANT:EDG,2026-12-13,Applicable,2026-12-07,
+FLASH-2026-022,POL,POL:EDG,2026-12-13,Pending,,
+FLASH-2026-022,CAS,CAS:EDG,2026-12-13,Not applicable,2026-12-13,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-022,ELE,ELE:EDG,2026-12-13,Pending,,
+FLASH-2026-022,BEL,BEL:EDG,2026-12-13,Applicable,2026-12-14,
+FLASH-2026-022,ACR,ACR:EDG,2026-12-13,Pending,,
+FLASH-2026-023,ALD,,2026-12-30,Pending,,
+FLASH-2026-023,CAP,,2026-12-30,Not applicable,2026-12-08,Procedure on board already contains the control described in the alert.
+FLASH-2026-023,MIR,,2026-12-30,Applicable,2026-12-05,
+FLASH-2026-023,RIG,,2026-12-30,Pending,,
+FLASH-2026-023,DEN,,2026-12-30,Not applicable,2026-12-13,Task is not performed on this installation.
+FLASH-2026-023,ALT,,2026-12-30,Pending,,
+FLASH-2026-023,VEG,,2026-12-30,Not applicable,2026-12-10,Procedure on board already contains the control described in the alert.
+FLASH-2026-023,ANT,,2026-12-30,Pending,,
+FLASH-2026-023,POL,,2026-12-30,Pending,,
+FLASH-2026-023,CAS,,2026-12-30,Not applicable,2026-12-15,Task is not performed on this installation.
+FLASH-2026-023,ELE,,2026-12-30,Applicable,2026-12-17,
+FLASH-2026-023,BEL,,2026-12-30,Not applicable,2026-12-08,Procedure on board already contains the control described in the alert.
+FLASH-2026-023,ACR,,2026-12-30,Applicable,2026-12-06,
+FLASH-2026-024,ALD,ALD:LB1,2027-01-10,Pending,,
+FLASH-2026-024,CAP,CAP:LB2,2027-01-10,Pending,,
+FLASH-2026-024,MIR,MIR:LB2,2027-01-10,Not applicable,2026-12-18,"Inspection completed, condition not present. Records attached."
+FLASH-2026-024,RIG,RIG:LB1,2027-01-10,Pending,,
+FLASH-2026-024,DEN,DEN:LB1,2027-01-10,Pending,,
+FLASH-2026-024,ALT,ALT:LB2,2027-01-10,Pending,,
+FLASH-2026-024,VEG,VEG:LB1,2027-01-10,Pending,,
+FLASH-2026-024,ANT,ANT:LB1,2027-01-10,Pending,,
+FLASH-2026-024,POL,POL:LB2,2027-01-10,Pending,,
+FLASH-2026-024,CAS,CAS:LB1,2027-01-10,Pending,,
+FLASH-2026-024,ELE,ELE:LB2,2027-01-10,Pending,,
+FLASH-2026-024,BEL,BEL:LB1,2027-01-10,Pending,,
+FLASH-2026-024,ACR,ACR:LB2,2027-01-10,Pending,,
+FLASH-2024-031,ALD,ALD:SEP1,2024-06-25,Not applicable,2024-07-14,"Inspection completed, condition not present. Records attached."
+FLASH-2024-031,CAP,CAP:SEP2,2024-06-25,Applicable,2024-06-09,
+FLASH-2024-031,MIR,MIR:SEP2,2024-06-25,Applicable,2024-06-10,
+FLASH-2024-031,RIG,RIG:SEP2,2024-06-25,Not applicable,2024-06-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-031,DEN,DEN:SEP2,2024-06-25,Not applicable,2024-07-10,Modification already implemented during previous campaign.
+FLASH-2024-031,ALT,ALT:SEP1,2024-06-25,Applicable,2024-05-31,
+FLASH-2024-031,VEG,VEG:SEP1,2024-06-25,Not applicable,2024-06-02,Modification already implemented during previous campaign.
+FLASH-2024-031,SPI,SPI:SEP1,2024-06-25,Applicable,2024-06-27,
+FLASH-2024-031,CAS,CAS:SEP1,2024-06-25,Not applicable,2024-06-26,Modification already implemented during previous campaign.
+FLASH-2024-031,ELE,ELE:SEP1,2024-06-25,Not applicable,2024-06-27,Modification already implemented during previous campaign.
+FLASH-2024-031,BEL,BEL:SEP2,2024-06-25,Not applicable,2024-06-01,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-031,ACR,ACR:SEP1,2024-06-25,Not applicable,2024-06-08,Modification already implemented during previous campaign.
+FLASH-2024-032,ALD,ALD:CT,2024-07-01,Not applicable,2024-06-21,"Inspection completed, condition not present. Records attached."
+FLASH-2024-032,CAP,CAP:STK,2024-07-01,Not applicable,2024-07-08,Modification already implemented during previous campaign.
+FLASH-2024-032,MIR,MIR:BT,2024-07-01,Not applicable,2024-07-16,"Inspection completed, condition not present. Records attached."
+FLASH-2024-032,RIG,RIG:BT,2024-07-01,Not applicable,2024-07-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-032,DEN,DEN:CT,2024-07-01,Not applicable,2024-06-30,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-032,ALT,ALT:BT,2024-07-01,Not applicable,2024-06-25,"Inspection completed, condition not present. Records attached."
+FLASH-2024-032,VEG,VEG:BT,2024-07-01,Applicable,2024-06-14,
+FLASH-2024-032,SPI,SPI:CT,2024-07-01,Not applicable,2024-06-09,"Inspection completed, condition not present. Records attached."
+FLASH-2024-032,CAS,CAS:STK,2024-07-01,Applicable,2024-07-19,
+FLASH-2024-032,ELE,ELE:CT,2024-07-01,Not applicable,2024-06-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-032,BEL,BEL:STK,2024-07-01,Applicable,2024-06-23,
+FLASH-2024-032,ACR,ACR:STK,2024-07-01,Not applicable,2024-07-07,"Inspection completed, condition not present. Records attached."
+FLASH-2024-033,ALD,ALD:EDG,2024-09-26,Not applicable,2024-09-15,Modification already implemented during previous campaign.
+FLASH-2024-033,CAP,CAP:EDG,2024-09-26,Applicable,2024-09-04,
+FLASH-2024-033,MIR,MIR:EDG,2024-09-26,Not applicable,2024-10-11,Modification already implemented during previous campaign.
+FLASH-2024-033,RIG,RIG:EDG,2024-09-26,Not applicable,2024-09-01,Modification already implemented during previous campaign.
+FLASH-2024-033,DEN,DEN:EDG,2024-09-26,Applicable,2024-10-12,
+FLASH-2024-033,ALT,ALT:EDG,2024-09-26,Not applicable,2024-10-11,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-033,VEG,VEG:EDG,2024-09-26,Not applicable,2024-09-07,"Inspection completed, condition not present. Records attached."
+FLASH-2024-033,SPI,SPI:EDG,2024-09-26,Applicable,2024-09-18,
+FLASH-2024-033,CAS,CAS:EDG,2024-09-26,Not applicable,2024-09-28,"Inspection completed, condition not present. Records attached."
+FLASH-2024-033,ELE,ELE:EDG,2024-09-26,Applicable,2024-09-16,
+FLASH-2024-033,BEL,BEL:EDG,2024-09-26,Not applicable,2024-09-24,Modification already implemented during previous campaign.
+FLASH-2024-033,ACR,ACR:EDG,2024-09-26,Not applicable,2024-10-13,Modification already implemented during previous campaign.
+FLASH-2024-034,ALD,ALD:BT,2024-11-03,Applicable,2024-10-12,
+FLASH-2024-034,CAP,CAP:CT,2024-11-03,Applicable,2024-10-23,
+FLASH-2024-034,MIR,MIR:BT,2024-11-03,Not applicable,2024-11-18,Modification already implemented during previous campaign.
+FLASH-2024-034,RIG,RIG:STK,2024-11-03,Applicable,2024-10-18,
+FLASH-2024-034,DEN,DEN:CT,2024-11-03,Not applicable,2024-11-05,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-034,ALT,ALT:BT,2024-11-03,Not applicable,2024-10-24,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-034,VEG,VEG:CT,2024-11-03,Not applicable,2024-10-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-034,SPI,SPI:BT,2024-11-03,Not applicable,2024-10-23,Modification already implemented during previous campaign.
+FLASH-2024-034,CAS,CAS:STK,2024-11-03,Not applicable,2024-11-18,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-034,ELE,ELE:BT,2024-11-03,Not applicable,2024-11-10,Equipment on board is a different variant; failure mode not credible.
+FLASH-2024-034,BEL,BEL:BT,2024-11-03,Applicable,2024-11-01,
+FLASH-2024-034,ACR,ACR:BT,2024-11-03,Not applicable,2024-10-13,Modification already implemented during previous campaign.
+FLASH-2024-035,ALD,,2025-01-26,Applicable,2025-02-01,
+FLASH-2024-035,CAP,,2025-01-26,Not applicable,2025-01-20,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,MIR,,2025-01-26,Not applicable,2025-01-13,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,RIG,,2025-01-26,Not applicable,2025-01-10,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,DEN,,2025-01-26,Not applicable,2025-01-05,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,ALT,,2025-01-26,Not applicable,2025-01-04,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,VEG,,2025-01-26,Not applicable,2025-01-20,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,SPI,,2025-01-26,Not applicable,2025-01-19,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,CAS,,2025-01-26,Not applicable,2025-01-14,Procedure on board already contains the control described in the alert.
+FLASH-2024-035,ELE,,2025-01-26,Not applicable,2025-01-04,Task is not performed on this installation.
+FLASH-2024-035,BEL,,2025-01-26,Not applicable,2025-01-24,Task is not performed on this installation.
+FLASH-2024-035,ACR,,2025-01-26,Not applicable,2025-02-04,Task is not performed on this installation.
+FLASH-2025-034,ALD,ALD:SRU,2025-07-30,Not applicable,2025-08-14,"Inspection completed, condition not present. Records attached."
+FLASH-2025-034,CAP,CAP:SRU,2025-07-30,Not applicable,2025-07-13,"Inspection completed, condition not present. Records attached."
+FLASH-2025-034,MIR,MIR:PWT,2025-07-30,Not applicable,2025-07-22,"Inspection completed, condition not present. Records attached."
+FLASH-2025-034,RIG,RIG:PWT,2025-07-30,Applicable,2025-07-21,
+FLASH-2025-034,DEN,DEN:SRU,2025-07-30,Not applicable,2025-07-16,Modification already implemented during previous campaign.
+FLASH-2025-034,VEG,VEG:SRU,2025-07-30,Not applicable,2025-07-20,Modification already implemented during previous campaign.
+FLASH-2025-034,SPI,SPI:PWT,2025-07-30,Not applicable,2025-08-07,"Inspection completed, condition not present. Records attached."
+FLASH-2025-034,POL,POL:PWT,2025-07-30,Applicable,2025-07-13,
+FLASH-2025-034,CAS,CAS:SRU,2025-07-30,Not applicable,2025-07-31,Modification already implemented during previous campaign.
+FLASH-2025-034,BEL,BEL:PWT,2025-07-30,Not applicable,2025-07-28,Modification already implemented during previous campaign.
+FLASH-2025-034,ACR,ACR:PWT,2025-07-30,Not applicable,2025-07-14,"Inspection completed, condition not present. Records attached."
+FLASH-2025-035,ALD,ALD:WIP1,2025-12-07,Not applicable,2025-12-14,"Inspection completed, condition not present. Records attached."
+FLASH-2025-035,CAP,CAP:WIP2,2025-12-07,Not applicable,2025-11-30,Modification already implemented during previous campaign.
+FLASH-2025-035,VEG,VEG:WIP2,2025-12-07,Not applicable,2025-12-01,"Inspection completed, condition not present. Records attached."
+FLASH-2025-035,SPI,SPI:WIP2,2025-12-07,Not applicable,2025-11-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-035,POL,POL:WIP2,2025-12-07,Applicable,2025-12-05,
+FLASH-2025-035,CAS,CAS:WIP1,2025-12-07,Applicable,2025-12-02,
+FLASH-2025-035,ELE,ELE:WIP2,2025-12-07,Applicable,2025-11-16,
+FLASH-2025-035,ACR,ACR:WIP2,2025-12-07,Applicable,2025-12-26,
+FLASH-2026-025,ALD,,2026-02-11,Applicable,2026-02-28,
+FLASH-2026-025,CAP,,2026-02-11,Not applicable,2026-02-12,Task is not performed on this installation.
+FLASH-2026-025,MIR,,2026-02-11,Applicable,2026-02-05,
+FLASH-2026-025,RIG,,2026-02-11,Not applicable,2026-02-09,Task is not performed on this installation.
+FLASH-2026-025,DEN,,2026-02-11,Not applicable,2026-02-13,Task is not performed on this installation.
+FLASH-2026-025,ALT,,2026-02-11,Applicable,2026-02-07,
+FLASH-2026-025,VEG,,2026-02-11,Not applicable,2026-01-18,Task is not performed on this installation.
+FLASH-2026-025,SPI,,2026-02-11,Not applicable,2026-02-01,Procedure on board already contains the control described in the alert.
+FLASH-2026-025,POL,,2026-02-11,Applicable,2026-02-26,
+FLASH-2026-025,CAS,,2026-02-11,Not applicable,2026-02-08,Task is not performed on this installation.
+FLASH-2026-025,ELE,,2026-02-11,Applicable,2026-02-08,
+FLASH-2026-025,BEL,,2026-02-11,Not applicable,2026-02-28,Task is not performed on this installation.
+FLASH-2026-025,ACR,,2026-02-11,Not applicable,2026-02-08,Procedure on board already contains the control described in the alert.
+FLASH-2026-026,ALD,,2026-03-28,Not applicable,2026-03-11,Task is not performed on this installation.
+FLASH-2026-026,CAP,,2026-03-28,Applicable,2026-03-11,
+FLASH-2026-026,MIR,,2026-03-28,Not applicable,2026-03-18,Task is not performed on this installation.
+FLASH-2026-026,RIG,,2026-03-28,Applicable,2026-03-07,
+FLASH-2026-026,DEN,,2026-03-28,Applicable,2026-03-24,
+FLASH-2026-026,ALT,,2026-03-28,Applicable,2026-04-04,
+FLASH-2026-026,VEG,,2026-03-28,Not applicable,2026-03-26,Task is not performed on this installation.
+FLASH-2026-026,SPI,,2026-03-28,Not applicable,2026-03-04,Task is not performed on this installation.
+FLASH-2026-026,POL,,2026-03-28,Not applicable,2026-03-30,Procedure on board already contains the control described in the alert.
+FLASH-2026-026,CAS,,2026-03-28,Applicable,2026-04-06,
+FLASH-2026-026,ELE,,2026-03-28,Not applicable,2026-04-03,Procedure on board already contains the control described in the alert.
+FLASH-2026-026,BEL,,2026-03-28,Not applicable,2026-03-20,Procedure on board already contains the control described in the alert.
+FLASH-2026-026,ACR,,2026-03-28,Applicable,2026-03-04,
+FLASH-2026-027,ALD,ALD:GTG1,2026-05-09,Not applicable,2026-05-18,Modification already implemented during previous campaign.
+FLASH-2026-027,CAP,CAP:GTG3,2026-05-09,Not applicable,2026-05-14,"Inspection completed, condition not present. Records attached."
+FLASH-2026-027,MIR,MIR:GTG2,2026-05-09,Not applicable,2026-05-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-027,RIG,RIG:GTG2,2026-05-09,Not applicable,2026-05-24,"Inspection completed, condition not present. Records attached."
+FLASH-2026-027,DEN,DEN:GTG3,2026-05-09,Applicable,2026-04-22,
+FLASH-2026-027,ALT,ALT:GTG3,2026-05-09,Not applicable,2026-05-05,"Inspection completed, condition not present. Records attached."
+FLASH-2026-027,VEG,VEG:GTG3,2026-05-09,Not applicable,2026-04-18,Modification already implemented during previous campaign.
+FLASH-2026-027,SPI,SPI:GTG2,2026-05-09,Not applicable,2026-04-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-027,POL,POL:GTG1,2026-05-09,Not applicable,2026-05-28,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-027,CAS,CAS:GTG2,2026-05-09,Not applicable,2026-05-08,"Inspection completed, condition not present. Records attached."
+FLASH-2026-027,ELE,ELE:GTG1,2026-05-09,Applicable,2026-05-05,
+FLASH-2026-027,BEL,BEL:GTG2,2026-05-09,Not applicable,2026-04-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-027,ACR,ACR:GTG2,2026-05-09,Not applicable,2026-05-02,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,ALD,ALD:DLG,2026-08-31,Not applicable,2026-08-06,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,CAP,CAP:DLG,2026-08-31,Not applicable,2026-08-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,MIR,MIR:DLG,2026-08-31,Not applicable,2026-08-30,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,RIG,RIG:DLG,2026-08-31,Not applicable,2026-09-02,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,DEN,DEN:DLG,2026-08-31,Applicable,2026-09-19,
+FLASH-2026-028,ALT,ALT:DLG,2026-08-31,Not applicable,2026-08-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-028,VEG,VEG:DLG,2026-08-31,Not applicable,2026-08-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-028,SPI,SPI:DLG,2026-08-31,Applicable,2026-08-30,
+FLASH-2026-028,POL,POL:DLG,2026-08-31,Not applicable,2026-08-26,Modification already implemented during previous campaign.
+FLASH-2026-028,CAS,CAS:DLG,2026-08-31,Not applicable,2026-08-27,Modification already implemented during previous campaign.
+FLASH-2026-028,ELE,ELE:DLG,2026-08-31,Not applicable,2026-08-07,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-028,BEL,BEL:DLG,2026-08-31,Applicable,2026-08-24,
+FLASH-2026-028,ACR,ACR:DLG,2026-08-31,Not applicable,2026-09-16,"Inspection completed, condition not present. Records attached."
+FLASH-2025-036,ALD,ALD:MWN,2025-09-04,Not applicable,2025-09-12,Modification already implemented during previous campaign.
+FLASH-2025-036,CAP,CAP:HWR,2025-09-04,Not applicable,2025-08-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-036,MIR,MIR:MWN,2025-09-04,Applicable,2025-08-20,
+FLASH-2025-036,RIG,RIG:MWN,2025-09-04,Applicable,2025-09-20,
+FLASH-2025-036,ALT,ALT:HWR,2025-09-04,Not applicable,2025-08-21,Modification already implemented during previous campaign.
+FLASH-2025-036,VEG,VEG:HWR,2025-09-04,Not applicable,2025-09-11,"Inspection completed, condition not present. Records attached."
+FLASH-2025-036,CAS,CAS:MWN,2025-09-04,Not applicable,2025-09-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-036,BEL,BEL:HWR,2025-09-04,Not applicable,2025-08-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-036,ACR,ACR:MWN,2025-09-04,Applicable,2025-08-23,
+FLASH-2025-037,CAP,CAP:MEM,2025-10-03,Not applicable,2025-09-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-037,MIR,MIR:MEM,2025-10-03,Not applicable,2025-10-04,Modification already implemented during previous campaign.
+FLASH-2025-037,RIG,RIG:DEH,2025-10-03,Applicable,2025-10-21,
+FLASH-2025-037,DEN,DEN:DEH,2025-10-03,Not applicable,2025-10-01,Modification already implemented during previous campaign.
+FLASH-2025-037,ALT,ALT:MEM,2025-10-03,Applicable,2025-10-08,
+FLASH-2025-037,VEG,VEG:DEH,2025-10-03,Applicable,2025-10-01,
+FLASH-2025-037,SPI,SPI:MEM,2025-10-03,Not applicable,2025-09-10,Modification already implemented during previous campaign.
+FLASH-2025-037,ANT,ANT:MEM,2025-10-03,Not applicable,2025-10-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-037,CAS,CAS:MEM,2025-10-03,Applicable,2025-09-23,
+FLASH-2025-037,ELE,ELE:DEH,2025-10-03,Applicable,2025-09-25,
+FLASH-2025-037,BEL,BEL:DEH,2025-10-03,Applicable,2025-09-13,
+FLASH-2025-037,ACR,ACR:MEM,2025-10-03,Not applicable,2025-09-30,Modification already implemented during previous campaign.
+FLASH-2025-038,ALD,ALD:CR1,2025-11-16,Not applicable,2025-11-08,Modification already implemented during previous campaign.
+FLASH-2025-038,CAP,CAP:CR3,2025-11-16,Applicable,2025-11-15,
+FLASH-2025-038,MIR,MIR:CR3,2025-11-16,Applicable,2025-10-22,
+FLASH-2025-038,RIG,RIG:CR1,2025-11-16,Applicable,2025-11-06,
+FLASH-2025-038,DEN,DEN:CR2,2025-11-16,Applicable,2025-11-12,
+FLASH-2025-038,ALT,ALT:CR2,2025-11-16,Not applicable,2025-11-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-038,VEG,VEG:CR2,2025-11-16,Applicable,2025-11-14,
+FLASH-2025-038,SPI,SPI:CR2,2025-11-16,Not applicable,2025-10-30,"Inspection completed, condition not present. Records attached."
+FLASH-2025-038,ANT,ANT:CR2,2025-11-16,Not applicable,2025-11-10,Modification already implemented during previous campaign.
+FLASH-2025-038,CAS,CAS:CR2,2025-11-16,Applicable,2025-12-02,
+FLASH-2025-038,ELE,ELE:CR3,2025-11-16,Not applicable,2025-11-06,Modification already implemented during previous campaign.
+FLASH-2025-038,BEL,BEL:CR3,2025-11-16,Not applicable,2025-11-14,"Inspection completed, condition not present. Records attached."
+FLASH-2025-038,ACR,ACR:CR1,2025-11-16,Not applicable,2025-11-05,Modification already implemented during previous campaign.
+FLASH-2025-039,ALD,ALD:LB2,2026-01-14,Applicable,2026-01-11,
+FLASH-2025-039,MIR,MIR:LB1,2026-01-14,Applicable,2026-01-15,
+FLASH-2025-039,DEN,DEN:LB2,2026-01-14,Not applicable,2026-01-05,"Inspection completed, condition not present. Records attached."
+FLASH-2025-039,ALT,ALT:LB2,2026-01-14,Not applicable,2025-12-21,"Inspection completed, condition not present. Records attached."
+FLASH-2025-039,VEG,VEG:LB1,2026-01-14,Applicable,2026-01-15,
+FLASH-2025-039,SPI,SPI:LB2,2026-01-14,Not applicable,2026-01-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-039,ANT,ANT:LB1,2026-01-14,Not applicable,2026-02-01,"Inspection completed, condition not present. Records attached."
+FLASH-2025-039,ELE,ELE:LB2,2026-01-14,Not applicable,2025-12-22,"Inspection completed, condition not present. Records attached."
+FLASH-2025-039,BEL,BEL:LB1,2026-01-14,Applicable,2026-01-29,
+FLASH-2026-029,ALD,,2026-03-30,Applicable,2026-03-23,
+FLASH-2026-029,CAP,,2026-03-30,Applicable,2026-04-14,
+FLASH-2026-029,MIR,,2026-03-30,Not applicable,2026-03-24,Task is not performed on this installation.
+FLASH-2026-029,RIG,,2026-03-30,Not applicable,2026-03-26,Task is not performed on this installation.
+FLASH-2026-029,DEN,,2026-03-30,Not applicable,2026-03-18,Task is not performed on this installation.
+FLASH-2026-029,ALT,,2026-03-30,Not applicable,2026-04-06,Task is not performed on this installation.
+FLASH-2026-029,VEG,,2026-03-30,Not applicable,2026-03-09,Task is not performed on this installation.
+FLASH-2026-029,SPI,,2026-03-30,Not applicable,2026-04-14,Task is not performed on this installation.
+FLASH-2026-029,ANT,,2026-03-30,Applicable,2026-03-20,
+FLASH-2026-029,CAS,,2026-03-30,Not applicable,2026-04-06,Procedure on board already contains the control described in the alert.
+FLASH-2026-029,ELE,,2026-03-30,Not applicable,2026-03-31,Procedure on board already contains the control described in the alert.
+FLASH-2026-029,BEL,,2026-03-30,Not applicable,2026-03-21,Task is not performed on this installation.
+FLASH-2026-029,ACR,,2026-03-30,Not applicable,2026-04-14,Procedure on board already contains the control described in the alert.
+FLASH-2026-030,MIR,MIR:WIP1,2026-04-27,Not applicable,2026-05-12,Modification already implemented during previous campaign.
+FLASH-2026-030,RIG,RIG:WIP2,2026-04-27,Not applicable,2026-04-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-030,DEN,DEN:WIP1,2026-04-27,Applicable,2026-04-06,
+FLASH-2026-030,ALT,ALT:WIP1,2026-04-27,Applicable,2026-05-06,
+FLASH-2026-030,VEG,VEG:WIP1,2026-04-27,Not applicable,2026-04-06,Modification already implemented during previous campaign.
+FLASH-2026-030,CAS,CAS:WIP2,2026-04-27,Applicable,2026-04-09,
+FLASH-2026-030,ELE,ELE:WIP1,2026-04-27,Not applicable,2026-04-24,Modification already implemented during previous campaign.
+FLASH-2026-030,BEL,BEL:WIP2,2026-04-27,Not applicable,2026-04-07,Modification already implemented during previous campaign.
+FLASH-2026-030,ACR,ACR:WIP1,2026-04-27,Applicable,2026-04-16,
+FLASH-2026-031,ALD,ALD:CIS,2026-06-16,Not applicable,2026-07-02,"Inspection completed, condition not present. Records attached."
+FLASH-2026-031,CAP,CAP:CIS,2026-06-16,Not applicable,2026-05-31,Modification already implemented during previous campaign.
+FLASH-2026-031,MIR,MIR:CIS,2026-06-16,Not applicable,2026-05-29,"Inspection completed, condition not present. Records attached."
+FLASH-2026-031,RIG,RIG:CIS,2026-06-16,Not applicable,2026-06-16,"Inspection completed, condition not present. Records attached."
+FLASH-2026-031,DEN,DEN:CIS,2026-06-16,Not applicable,2026-06-05,"Inspection completed, condition not present. Records attached."
+FLASH-2026-031,ALT,ALT:CIS,2026-06-16,Applicable,2026-07-05,
+FLASH-2026-031,VEG,VEG:CIS,2026-06-16,Not applicable,2026-06-11,Modification already implemented during previous campaign.
+FLASH-2026-031,SPI,SPI:CIS,2026-06-16,Not applicable,2026-06-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-031,ANT,ANT:CIS,2026-06-16,Not applicable,2026-05-25,Modification already implemented during previous campaign.
+FLASH-2026-031,CAS,CAS:CIS,2026-06-16,Not applicable,2026-05-27,Modification already implemented during previous campaign.
+FLASH-2026-031,ELE,ELE:CIS,2026-06-16,Not applicable,2026-07-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-031,BEL,BEL:CIS,2026-06-16,Applicable,2026-06-06,
+FLASH-2026-031,ACR,ACR:CIS,2026-06-16,Not applicable,2026-06-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,ALD,ALD:CT,2026-07-27,Not applicable,2026-08-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,CAP,CAP:BT,2026-07-27,Applicable,2026-07-21,
+FLASH-2026-032,MIR,MIR:CT,2026-07-27,Not applicable,2026-08-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,RIG,RIG:STK,2026-07-27,Not applicable,2026-07-17,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,DEN,DEN:STK,2026-07-27,Not applicable,2026-07-26,Modification already implemented during previous campaign.
+FLASH-2026-032,ALT,ALT:STK,2026-07-27,Not applicable,2026-07-06,Modification already implemented during previous campaign.
+FLASH-2026-032,VEG,VEG:STK,2026-07-27,Applicable,2026-08-01,
+FLASH-2026-032,SPI,SPI:BT,2026-07-27,Not applicable,2026-07-07,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,ANT,ANT:STK,2026-07-27,Not applicable,2026-08-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-032,CAS,CAS:BT,2026-07-27,Not applicable,2026-07-12,"Inspection completed, condition not present. Records attached."
+FLASH-2026-032,ELE,ELE:BT,2026-07-27,Applicable,2026-07-20,
+FLASH-2026-032,BEL,BEL:STK,2026-07-27,Applicable,2026-07-22,
+FLASH-2026-032,ACR,ACR:STK,2026-07-27,Not applicable,2026-08-14,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-033,ALD,ALD:CT,2026-09-08,Not applicable,2026-08-20,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-033,CAP,CAP:BT,2026-09-08,Not applicable,2026-08-30,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,MIR,MIR:STK,2026-09-08,Not applicable,2026-08-25,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,RIG,RIG:CT,2026-09-08,Not applicable,2026-09-07,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,DEN,DEN:CT,2026-09-08,Not applicable,2026-08-31,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,ALT,ALT:CT,2026-09-08,Not applicable,2026-09-26,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,VEG,VEG:BT,2026-09-08,Not applicable,2026-09-13,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-033,SPI,SPI:CT,2026-09-08,Not applicable,2026-08-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,ANT,ANT:STK,2026-09-08,Not applicable,2026-09-24,Modification already implemented during previous campaign.
+FLASH-2026-033,CAS,CAS:STK,2026-09-08,Not applicable,2026-08-20,Modification already implemented during previous campaign.
+FLASH-2026-033,ELE,ELE:STK,2026-09-08,Not applicable,2026-08-31,"Inspection completed, condition not present. Records attached."
+FLASH-2026-033,BEL,BEL:STK,2026-09-08,Applicable,2026-08-14,
+FLASH-2026-033,ACR,ACR:STK,2026-09-08,Applicable,2026-09-25,
+FLASH-2024-036,ALD,,2024-02-11,Applicable,2024-02-09,
+FLASH-2024-036,CAP,,2024-02-11,Applicable,2024-02-09,
+FLASH-2024-036,MIR,,2024-02-11,Not applicable,2024-02-01,Task is not performed on this installation.
+FLASH-2024-036,RIG,,2024-02-11,Not applicable,2024-01-23,Task is not performed on this installation.
+FLASH-2024-036,DEN,,2024-02-11,Not applicable,2024-02-08,Task is not performed on this installation.
+FLASH-2024-036,ALT,,2024-02-11,Not applicable,2024-02-28,Task is not performed on this installation.
+FLASH-2024-036,VEG,,2024-02-11,Applicable,2024-02-03,
+FLASH-2024-036,SPI,,2024-02-11,Not applicable,2024-02-17,Task is not performed on this installation.
+FLASH-2024-036,ANT,,2024-02-11,Applicable,2024-01-31,
+FLASH-2024-036,ELE,,2024-02-11,Not applicable,2024-02-02,Task is not performed on this installation.
+FLASH-2024-036,BEL,,2024-02-11,Not applicable,2024-03-01,Task is not performed on this installation.
+FLASH-2024-036,ACR,,2024-02-11,Applicable,2024-02-19,
+FLASH-2024-037,ALD,,2024-07-30,Not applicable,2024-07-09,Task is not performed on this installation.
+FLASH-2024-037,CAP,,2024-07-30,Not applicable,2024-07-29,Procedure on board already contains the control described in the alert.
+FLASH-2024-037,MIR,,2024-07-30,Not applicable,2024-07-05,Task is not performed on this installation.
+FLASH-2024-037,RIG,,2024-07-30,Not applicable,2024-07-14,Procedure on board already contains the control described in the alert.
+FLASH-2024-037,DEN,,2024-07-30,Not applicable,2024-07-05,Task is not performed on this installation.
+FLASH-2024-037,ALT,,2024-07-30,Not applicable,2024-07-19,Task is not performed on this installation.
+FLASH-2024-037,VEG,,2024-07-30,Not applicable,2024-07-16,Procedure on board already contains the control described in the alert.
+FLASH-2024-037,SPI,,2024-07-30,Not applicable,2024-07-25,Procedure on board already contains the control described in the alert.
+FLASH-2024-037,ANT,,2024-07-30,Applicable,2024-07-17,
+FLASH-2024-037,ELE,,2024-07-30,Not applicable,2024-07-24,Procedure on board already contains the control described in the alert.
+FLASH-2024-037,BEL,,2024-07-30,Not applicable,2024-08-07,Task is not performed on this installation.
+FLASH-2024-037,ACR,,2024-07-30,Not applicable,2024-07-10,Task is not performed on this installation.
+FLASH-2025-040,ALD,ALD:WIP2,2025-04-26,Not applicable,2025-04-11,Modification already implemented during previous campaign.
+FLASH-2025-040,CAP,CAP:WIP2,2025-04-26,Applicable,2025-04-19,
+FLASH-2025-040,VEG,VEG:WIP2,2025-04-26,Applicable,2025-04-05,
+FLASH-2025-040,SPI,SPI:WIP2,2025-04-26,Applicable,2025-04-01,
+FLASH-2025-040,ANT,ANT:WIP1,2025-04-26,Applicable,2025-04-25,
+FLASH-2025-040,POL,POL:WIP2,2025-04-26,Applicable,2025-04-13,
+FLASH-2025-040,ELE,ELE:WIP2,2025-04-26,Applicable,2025-05-04,
+FLASH-2025-040,ACR,ACR:WIP2,2025-04-26,Not applicable,2025-04-05,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,ALD,ALD:BT,2025-10-11,Applicable,2025-09-19,
+FLASH-2025-041,CAP,CAP:CT,2025-10-11,Not applicable,2025-10-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,MIR,MIR:CT,2025-10-11,Applicable,2025-10-09,
+FLASH-2025-041,RIG,RIG:CT,2025-10-11,Not applicable,2025-10-09,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,DEN,DEN:CT,2025-10-11,Not applicable,2025-10-20,Modification already implemented during previous campaign.
+FLASH-2025-041,ALT,ALT:CT,2025-10-11,Not applicable,2025-10-13,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,VEG,VEG:STK,2025-10-11,Applicable,2025-10-10,
+FLASH-2025-041,SPI,SPI:CT,2025-10-11,Not applicable,2025-10-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,ANT,ANT:CT,2025-10-11,Applicable,2025-10-02,
+FLASH-2025-041,POL,POL:BT,2025-10-11,Not applicable,2025-09-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-041,ELE,ELE:CT,2025-10-11,Not applicable,2025-09-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-041,BEL,BEL:BT,2025-10-11,Applicable,2025-09-27,
+FLASH-2025-041,ACR,ACR:CT,2025-10-11,Not applicable,2025-10-19,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-042,CAP,CAP:IAC,2025-11-21,Not applicable,2025-10-29,Modification already implemented during previous campaign.
+FLASH-2025-042,MIR,MIR:IAC,2025-11-21,Not applicable,2025-11-05,Modification already implemented during previous campaign.
+FLASH-2025-042,ALT,ALT:IAC,2025-11-21,Applicable,2025-11-27,
+FLASH-2025-042,POL,POL:IAC,2025-11-21,Not applicable,2025-11-23,Modification already implemented during previous campaign.
+FLASH-2025-042,ELE,ELE:IAC,2025-11-21,Not applicable,2025-11-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-042,ACR,ACR:IAC,2025-11-21,Applicable,2025-11-10,
+FLASH-2025-043,CAP,CAP:LB2,2025-12-25,Not applicable,2025-12-16,Modification already implemented during previous campaign.
+FLASH-2025-043,MIR,MIR:LB2,2025-12-25,Applicable,2025-12-23,
+FLASH-2025-043,RIG,RIG:LB2,2025-12-25,Not applicable,2026-01-11,Modification already implemented during previous campaign.
+FLASH-2025-043,ALT,ALT:LB1,2025-12-25,Applicable,2025-12-23,
+FLASH-2025-043,ANT,ANT:LB2,2025-12-25,Applicable,2025-12-08,
+FLASH-2025-043,POL,POL:LB1,2025-12-25,Not applicable,2025-12-24,Modification already implemented during previous campaign.
+FLASH-2025-043,BEL,BEL:LB2,2025-12-25,Applicable,2025-12-21,
+FLASH-2025-043,ACR,ACR:LB2,2025-12-25,Applicable,2025-12-15,
+FLASH-2026-034,ALD,,2026-07-01,Not applicable,2026-06-19,Procedure on board already contains the control described in the alert.
+FLASH-2026-034,CAP,,2026-07-01,Not applicable,2026-06-23,Task is not performed on this installation.
+FLASH-2026-034,MIR,,2026-07-01,Not applicable,2026-06-18,Procedure on board already contains the control described in the alert.
+FLASH-2026-034,RIG,,2026-07-01,Not applicable,2026-06-17,Procedure on board already contains the control described in the alert.
+FLASH-2026-034,DEN,,2026-07-01,Not applicable,2026-07-01,Task is not performed on this installation.
+FLASH-2026-034,ALT,,2026-07-01,Not applicable,2026-06-11,Task is not performed on this installation.
+FLASH-2026-034,VEG,,2026-07-01,Not applicable,2026-07-01,Procedure on board already contains the control described in the alert.
+FLASH-2026-034,SPI,,2026-07-01,Not applicable,2026-06-29,Task is not performed on this installation.
+FLASH-2026-034,ANT,,2026-07-01,Applicable,2026-07-18,
+FLASH-2026-034,POL,,2026-07-01,Not applicable,2026-06-18,Task is not performed on this installation.
+FLASH-2026-034,ELE,,2026-07-01,Not applicable,2026-06-11,Task is not performed on this installation.
+FLASH-2026-034,BEL,,2026-07-01,Not applicable,2026-06-16,Task is not performed on this installation.
+FLASH-2026-034,ACR,,2026-07-01,Not applicable,2026-06-07,Task is not performed on this installation.
+FLASH-2026-035,ALD,ALD:GTG3,2026-10-10,Applicable,2026-09-24,
+FLASH-2026-035,CAP,CAP:GTG2,2026-10-10,Not applicable,2026-10-08,Modification already implemented during previous campaign.
+FLASH-2026-035,MIR,MIR:GTG1,2026-10-10,Not applicable,2026-10-08,"Inspection completed, condition not present. Records attached."
+FLASH-2026-035,RIG,RIG:GTG3,2026-10-10,Not applicable,2026-10-11,"Inspection completed, condition not present. Records attached."
+FLASH-2026-035,ALT,ALT:GTG2,2026-10-10,Not applicable,2026-10-15,Modification already implemented during previous campaign.
+FLASH-2026-035,VEG,VEG:GTG3,2026-10-10,Applicable,2026-10-19,
+FLASH-2026-035,SPI,SPI:GTG3,2026-10-10,Not applicable,2026-10-12,"Inspection completed, condition not present. Records attached."
+FLASH-2026-035,POL,POL:GTG1,2026-10-10,Not applicable,2026-10-25,"Inspection completed, condition not present. Records attached."
+FLASH-2026-035,BEL,BEL:GTG1,2026-10-10,Not applicable,2026-10-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-036,ALD,ALD:EDG,2026-11-26,Not applicable,2026-11-25,Modification already implemented during previous campaign.
+FLASH-2026-036,CAP,CAP:EDG,2026-11-26,Applicable,2026-11-05,
+FLASH-2026-036,MIR,MIR:EDG,2026-11-26,Not applicable,2026-12-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-036,RIG,RIG:EDG,2026-11-26,Not applicable,2026-12-13,"Inspection completed, condition not present. Records attached."
+FLASH-2026-036,DEN,DEN:EDG,2026-11-26,Not applicable,2026-11-09,"Inspection completed, condition not present. Records attached."
+FLASH-2026-036,ALT,ALT:EDG,2026-11-26,Applicable,2026-11-25,
+FLASH-2026-036,VEG,VEG:EDG,2026-11-26,Not applicable,2026-11-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-036,SPI,SPI:EDG,2026-11-26,Not applicable,2026-11-15,Modification already implemented during previous campaign.
+FLASH-2026-036,ANT,ANT:EDG,2026-11-26,Not applicable,2026-11-24,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-036,POL,POL:EDG,2026-11-26,Applicable,2026-11-03,
+FLASH-2026-036,ELE,ELE:EDG,2026-11-26,Applicable,2026-11-25,
+FLASH-2026-036,BEL,BEL:EDG,2026-11-26,Applicable,2026-11-13,
+FLASH-2026-036,ACR,ACR:EDG,2026-11-26,Applicable,2026-12-13,
+FLASH-2026-037,ALD,ALD:WIP2,2027-01-07,Pending,,
+FLASH-2026-037,CAP,CAP:WIP2,2027-01-07,Not applicable,2026-12-17,"Inspection completed, condition not present. Records attached."
+FLASH-2026-037,VEG,VEG:WIP2,2027-01-07,Pending,,
+FLASH-2026-037,SPI,SPI:WIP2,2027-01-07,Pending,,
+FLASH-2026-037,ANT,ANT:WIP1,2027-01-07,Pending,,
+FLASH-2026-037,POL,POL:WIP2,2027-01-07,Pending,,
+FLASH-2026-037,ELE,ELE:WIP2,2027-01-07,Pending,,
+FLASH-2026-037,ACR,ACR:WIP2,2027-01-07,Pending,,
+FLASH-2024-038,ALD,ALD:GTG1,2024-03-23,Applicable,2024-04-01,
+FLASH-2024-038,MIR,MIR:GTG2,2024-03-23,Not applicable,2024-03-10,"Inspection completed, condition not present. Records attached."
+FLASH-2024-038,RIG,RIG:GTG2,2024-03-23,Applicable,2024-03-19,
+FLASH-2024-038,DEN,DEN:GTG3,2024-03-23,Not applicable,2024-04-11,Modification already implemented during previous campaign.
+FLASH-2024-038,VEG,VEG:GTG2,2024-03-23,Applicable,2024-03-10,
+FLASH-2024-038,SPI,SPI:GTG2,2024-03-23,Applicable,2024-03-31,
+FLASH-2024-038,ANT,ANT:GTG2,2024-03-23,Not applicable,2024-03-07,Modification already implemented during previous campaign.
+FLASH-2024-038,CAS,CAS:GTG1,2024-03-23,Applicable,2024-02-29,
+FLASH-2024-038,BEL,BEL:GTG2,2024-03-23,Not applicable,2024-04-08,Modification already implemented during previous campaign.
+FLASH-2024-038,ACR,ACR:GTG1,2024-03-23,Applicable,2024-02-28,
+FLASH-2024-039,ALD,,2024-03-25,Not applicable,2024-03-24,Task is not performed on this installation.
+FLASH-2024-039,CAP,,2024-03-25,Applicable,2024-03-03,
+FLASH-2024-039,MIR,,2024-03-25,Applicable,2024-03-19,
+FLASH-2024-039,RIG,,2024-03-25,Not applicable,2024-03-17,Task is not performed on this installation.
+FLASH-2024-039,DEN,,2024-03-25,Not applicable,2024-03-03,Procedure on board already contains the control described in the alert.
+FLASH-2024-039,ALT,,2024-03-25,Applicable,2024-04-09,
+FLASH-2024-039,VEG,,2024-03-25,Not applicable,2024-03-30,Task is not performed on this installation.
+FLASH-2024-039,SPI,,2024-03-25,Not applicable,2024-03-05,Procedure on board already contains the control described in the alert.
+FLASH-2024-039,ANT,,2024-03-25,Not applicable,2024-03-01,Procedure on board already contains the control described in the alert.
+FLASH-2024-039,CAS,,2024-03-25,Not applicable,2024-03-24,Procedure on board already contains the control described in the alert.
+FLASH-2024-039,BEL,,2024-03-25,Not applicable,2024-03-01,Task is not performed on this installation.
+FLASH-2024-039,ACR,,2024-03-25,Not applicable,2024-03-09,Task is not performed on this installation.
+FLASH-2024-040,ALD,ALD:MEM,2024-07-03,Not applicable,2024-06-27,Modification already implemented during previous campaign.
+FLASH-2024-040,CAP,CAP:DEH,2024-07-03,Not applicable,2024-07-02,Modification already implemented during previous campaign.
+FLASH-2024-040,MIR,MIR:DEH,2024-07-03,Not applicable,2024-06-30,Modification already implemented during previous campaign.
+FLASH-2024-040,RIG,RIG:MEM,2024-07-03,Applicable,2024-06-20,
+FLASH-2024-040,ALT,ALT:DEH,2024-07-03,Not applicable,2024-07-02,"Inspection completed, condition not present. Records attached."
+FLASH-2024-040,VEG,VEG:MEM,2024-07-03,Not applicable,2024-07-22,Modification already implemented during previous campaign.
+FLASH-2024-040,SPI,SPI:DEH,2024-07-03,Applicable,2024-07-12,
+FLASH-2024-040,CAS,CAS:DEH,2024-07-03,Applicable,2024-07-19,
+FLASH-2024-041,ALD,ALD:GTG1,2024-08-12,Not applicable,2024-08-21,Modification already implemented during previous campaign.
+FLASH-2024-041,MIR,MIR:GTG2,2024-08-12,Applicable,2024-08-11,
+FLASH-2024-041,RIG,RIG:GTG2,2024-08-12,Applicable,2024-08-21,
+FLASH-2024-041,DEN,DEN:GTG3,2024-08-12,Not applicable,2024-08-06,"Inspection completed, condition not present. Records attached."
+FLASH-2024-041,VEG,VEG:GTG2,2024-08-12,Applicable,2024-07-27,
+FLASH-2024-041,SPI,SPI:GTG2,2024-08-12,Applicable,2024-08-10,
+FLASH-2024-041,ANT,ANT:GTG3,2024-08-12,Not applicable,2024-08-20,Modification already implemented during previous campaign.
+FLASH-2024-041,CAS,CAS:GTG1,2024-08-12,Applicable,2024-07-31,
+FLASH-2024-041,BEL,BEL:GTG2,2024-08-12,Not applicable,2024-08-19,"Inspection completed, condition not present. Records attached."
+FLASH-2024-041,ACR,ACR:GTG2,2024-08-12,Applicable,2024-08-28,
+FLASH-2025-044,ALD,ALD:CMP1,2025-02-05,Not applicable,2025-02-11,"Inspection completed, condition not present. Records attached."
+FLASH-2025-044,MIR,MIR:CMP2,2025-02-05,Applicable,2025-02-06,
+FLASH-2025-044,RIG,RIG:CMP1,2025-02-05,Applicable,2025-01-12,
+FLASH-2025-044,DEN,DEN:CMP1,2025-02-05,Applicable,2025-01-11,
+FLASH-2025-044,ALT,ALT:CMP2,2025-02-05,Not applicable,2025-02-14,Modification already implemented during previous campaign.
+FLASH-2025-044,VEG,VEG:CMP2,2025-02-05,Not applicable,2025-02-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-044,SPI,SPI:CMP2,2025-02-05,Applicable,2025-01-30,
+FLASH-2025-044,ANT,ANT:CMP1,2025-02-05,Applicable,2025-02-02,
+FLASH-2025-044,POL,POL:CMP1,2025-02-05,Applicable,2025-01-13,
+FLASH-2025-044,CAS,CAS:CMP2,2025-02-05,Applicable,2025-02-21,
+FLASH-2025-044,BEL,BEL:CMP1,2025-02-05,Applicable,2025-01-16,
+FLASH-2025-044,ACR,ACR:CMP2,2025-02-05,Not applicable,2025-01-30,"Inspection completed, condition not present. Records attached."
+FLASH-2025-045,ALD,ALD:CT,2025-03-01,Not applicable,2025-03-19,Modification already implemented during previous campaign.
+FLASH-2025-045,CAP,CAP:BT,2025-03-01,Not applicable,2025-03-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-045,MIR,MIR:STK,2025-03-01,Not applicable,2025-03-16,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-045,RIG,RIG:STK,2025-03-01,Not applicable,2025-02-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-045,DEN,DEN:BT,2025-03-01,Not applicable,2025-03-10,Modification already implemented during previous campaign.
+FLASH-2025-045,ALT,ALT:STK,2025-03-01,Applicable,2025-02-20,
+FLASH-2025-045,VEG,VEG:CT,2025-03-01,Not applicable,2025-02-16,Modification already implemented during previous campaign.
+FLASH-2025-045,SPI,SPI:BT,2025-03-01,Not applicable,2025-03-17,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-045,ANT,ANT:STK,2025-03-01,Applicable,2025-02-28,
+FLASH-2025-045,POL,POL:CT,2025-03-01,Applicable,2025-03-02,
+FLASH-2025-045,CAS,CAS:STK,2025-03-01,Applicable,2025-02-27,
+FLASH-2025-045,BEL,BEL:CT,2025-03-01,Not applicable,2025-03-09,Modification already implemented during previous campaign.
+FLASH-2025-045,ACR,ACR:STK,2025-03-01,Not applicable,2025-02-16,"Inspection completed, condition not present. Records attached."
+FLASH-2025-046,ALD,,2025-06-25,Not applicable,2025-07-02,Procedure on board already contains the control described in the alert.
+FLASH-2025-046,CAP,,2025-06-25,Not applicable,2025-06-09,Task is not performed on this installation.
+FLASH-2025-046,MIR,,2025-06-25,Not applicable,2025-06-23,Task is not performed on this installation.
+FLASH-2025-046,RIG,,2025-06-25,Not applicable,2025-07-01,Task is not performed on this installation.
+FLASH-2025-046,DEN,,2025-06-25,Applicable,2025-06-24,
+FLASH-2025-046,ALT,,2025-06-25,Applicable,2025-06-18,
+FLASH-2025-046,VEG,,2025-06-25,Not applicable,2025-06-27,Procedure on board already contains the control described in the alert.
+FLASH-2025-046,SPI,,2025-06-25,Applicable,2025-06-15,
+FLASH-2025-046,ANT,,2025-06-25,Not applicable,2025-06-08,Procedure on board already contains the control described in the alert.
+FLASH-2025-046,POL,,2025-06-25,Not applicable,2025-07-13,Task is not performed on this installation.
+FLASH-2025-046,CAS,,2025-06-25,Not applicable,2025-06-30,Task is not performed on this installation.
+FLASH-2025-046,BEL,,2025-06-25,Applicable,2025-06-22,
+FLASH-2025-046,ACR,,2025-06-25,Not applicable,2025-06-20,Task is not performed on this installation.
+FLASH-2025-047,ALD,,2025-09-02,Not applicable,2025-08-21,Task is not performed on this installation.
+FLASH-2025-047,CAP,,2025-09-02,Applicable,2025-09-08,
+FLASH-2025-047,MIR,,2025-09-02,Not applicable,2025-09-21,Procedure on board already contains the control described in the alert.
+FLASH-2025-047,RIG,,2025-09-02,Not applicable,2025-08-08,Procedure on board already contains the control described in the alert.
+FLASH-2025-047,DEN,,2025-09-02,Applicable,2025-08-14,
+FLASH-2025-047,ALT,,2025-09-02,Applicable,2025-08-09,
+FLASH-2025-047,VEG,,2025-09-02,Not applicable,2025-09-02,Task is not performed on this installation.
+FLASH-2025-047,SPI,,2025-09-02,Not applicable,2025-09-21,Procedure on board already contains the control described in the alert.
+FLASH-2025-047,ANT,,2025-09-02,Applicable,2025-08-21,
+FLASH-2025-047,POL,,2025-09-02,Not applicable,2025-09-11,Task is not performed on this installation.
+FLASH-2025-047,CAS,,2025-09-02,Not applicable,2025-08-31,Procedure on board already contains the control described in the alert.
+FLASH-2025-047,BEL,,2025-09-02,Not applicable,2025-09-21,Task is not performed on this installation.
+FLASH-2025-047,ACR,,2025-09-02,Not applicable,2025-08-17,Task is not performed on this installation.
+FLASH-2025-048,ALD,ALD:DLG,2025-10-07,Not applicable,2025-09-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-048,CAP,CAP:DLG,2025-10-07,Not applicable,2025-09-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-048,MIR,MIR:DLG,2025-10-07,Not applicable,2025-10-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-048,RIG,RIG:DLG,2025-10-07,Applicable,2025-10-05,
+FLASH-2025-048,DEN,DEN:DLG,2025-10-07,Not applicable,2025-09-24,Modification already implemented during previous campaign.
+FLASH-2025-048,ALT,ALT:DLG,2025-10-07,Not applicable,2025-10-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-048,VEG,VEG:DLG,2025-10-07,Applicable,2025-09-16,
+FLASH-2025-048,SPI,SPI:DLG,2025-10-07,Applicable,2025-10-22,
+FLASH-2025-048,ANT,ANT:DLG,2025-10-07,Not applicable,2025-09-17,Modification already implemented during previous campaign.
+FLASH-2025-048,POL,POL:DLG,2025-10-07,Not applicable,2025-09-27,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-048,CAS,CAS:DLG,2025-10-07,Not applicable,2025-09-28,"Inspection completed, condition not present. Records attached."
+FLASH-2025-048,BEL,BEL:DLG,2025-10-07,Not applicable,2025-10-12,Modification already implemented during previous campaign.
+FLASH-2025-048,ACR,ACR:DLG,2025-10-07,Not applicable,2025-10-25,Modification already implemented during previous campaign.
+FLASH-2025-049,MIR,MIR:WIP1,2025-12-15,Not applicable,2025-12-07,"Inspection completed, condition not present. Records attached."
+FLASH-2025-049,RIG,RIG:WIP1,2025-12-15,Not applicable,2025-12-09,Modification already implemented during previous campaign.
+FLASH-2025-049,DEN,DEN:WIP1,2025-12-15,Not applicable,2025-11-25,Modification already implemented during previous campaign.
+FLASH-2025-049,ALT,ALT:WIP2,2025-12-15,Not applicable,2025-12-09,Modification already implemented during previous campaign.
+FLASH-2025-049,VEG,VEG:WIP1,2025-12-15,Not applicable,2026-01-03,Modification already implemented during previous campaign.
+FLASH-2025-049,POL,POL:WIP1,2025-12-15,Applicable,2025-12-01,
+FLASH-2025-049,CAS,CAS:WIP2,2025-12-15,Applicable,2025-12-16,
+FLASH-2025-049,BEL,BEL:WIP2,2025-12-15,Not applicable,2025-11-29,Modification already implemented during previous campaign.
+FLASH-2025-049,ACR,ACR:WIP1,2025-12-15,Not applicable,2025-11-21,"Inspection completed, condition not present. Records attached."
+FLASH-2026-038,ALD,ALD:HRL,2026-05-03,Applicable,2026-05-21,
+FLASH-2026-038,CAP,CAP:HRL,2026-05-03,Not applicable,2026-05-11,Modification already implemented during previous campaign.
+FLASH-2026-038,MIR,MIR:HRL,2026-05-03,Applicable,2026-04-08,
+FLASH-2026-038,RIG,RIG:HRL,2026-05-03,Applicable,2026-04-18,
+FLASH-2026-038,DEN,DEN:HRL,2026-05-03,Not applicable,2026-04-20,"Inspection completed, condition not present. Records attached."
+FLASH-2026-038,ALT,ALT:HRL,2026-05-03,Not applicable,2026-05-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-038,VEG,VEG:HRL,2026-05-03,Not applicable,2026-05-09,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-038,SPI,SPI:HRL,2026-05-03,Not applicable,2026-04-12,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-038,ANT,ANT:HRL,2026-05-03,Not applicable,2026-04-30,"Inspection completed, condition not present. Records attached."
+FLASH-2026-038,POL,POL:HRL,2026-05-03,Not applicable,2026-04-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-038,CAS,CAS:HRL,2026-05-03,Not applicable,2026-04-12,Modification already implemented during previous campaign.
+FLASH-2026-038,BEL,BEL:HRL,2026-05-03,Not applicable,2026-05-08,Modification already implemented during previous campaign.
+FLASH-2026-038,ACR,ACR:HRL,2026-05-03,Not applicable,2026-04-11,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-039,ALD,ALD:GTG2,2026-05-31,Not applicable,2026-06-01,Modification already implemented during previous campaign.
+FLASH-2026-039,CAP,CAP:GTG2,2026-05-31,Not applicable,2026-06-08,"Inspection completed, condition not present. Records attached."
+FLASH-2026-039,MIR,MIR:GTG1,2026-05-31,Applicable,2026-05-18,
+FLASH-2026-039,RIG,RIG:GTG3,2026-05-31,Not applicable,2026-06-01,"Inspection completed, condition not present. Records attached."
+FLASH-2026-039,DEN,DEN:GTG1,2026-05-31,Applicable,2026-05-18,
+FLASH-2026-039,ALT,ALT:GTG1,2026-05-31,Applicable,2026-06-07,
+FLASH-2026-039,VEG,VEG:GTG1,2026-05-31,Not applicable,2026-06-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-039,SPI,SPI:GTG1,2026-05-31,Not applicable,2026-05-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-039,ANT,ANT:GTG2,2026-05-31,Not applicable,2026-06-19,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-039,POL,POL:GTG2,2026-05-31,Not applicable,2026-06-08,"Inspection completed, condition not present. Records attached."
+FLASH-2026-039,CAS,CAS:GTG3,2026-05-31,Not applicable,2026-05-16,Modification already implemented during previous campaign.
+FLASH-2026-039,BEL,BEL:GTG1,2026-05-31,Not applicable,2026-06-01,"Inspection completed, condition not present. Records attached."
+FLASH-2026-039,ACR,ACR:GTG2,2026-05-31,Not applicable,2026-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2026-040,ALD,ALD:GTG1,2026-08-09,Applicable,2026-07-20,
+FLASH-2026-040,MIR,MIR:GTG2,2026-08-09,Applicable,2026-08-04,
+FLASH-2026-040,RIG,RIG:GTG2,2026-08-09,Applicable,2026-07-28,
+FLASH-2026-040,DEN,DEN:GTG2,2026-08-09,Applicable,2026-08-05,
+FLASH-2026-040,VEG,VEG:GTG2,2026-08-09,Applicable,2026-08-17,
+FLASH-2026-040,SPI,SPI:GTG2,2026-08-09,Not applicable,2026-08-09,"Inspection completed, condition not present. Records attached."
+FLASH-2026-040,ANT,ANT:GTG3,2026-08-09,Applicable,2026-07-26,
+FLASH-2026-040,POL,POL:GTG3,2026-08-09,Not applicable,2026-08-28,"Inspection completed, condition not present. Records attached."
+FLASH-2026-040,CAS,CAS:GTG1,2026-08-09,Applicable,2026-08-06,
+FLASH-2026-040,BEL,BEL:GTG2,2026-08-09,Not applicable,2026-08-07,Modification already implemented during previous campaign.
+FLASH-2026-040,ACR,ACR:GTG3,2026-08-09,Not applicable,2026-07-30,"Inspection completed, condition not present. Records attached."
+FLASH-2026-041,ALD,ALD:SEP1,2026-08-26,Applicable,2026-08-18,
+FLASH-2026-041,CAP,CAP:SEP2,2026-08-26,Not applicable,2026-08-27,"Inspection completed, condition not present. Records attached."
+FLASH-2026-041,MIR,MIR:SEP2,2026-08-26,Not applicable,2026-09-03,Modification already implemented during previous campaign.
+FLASH-2026-041,RIG,RIG:SEP2,2026-08-26,Not applicable,2026-09-04,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-041,DEN,DEN:SEP2,2026-08-26,Not applicable,2026-08-15,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-041,ALT,ALT:SEP1,2026-08-26,Applicable,2026-08-01,
+FLASH-2026-041,VEG,VEG:SEP2,2026-08-26,Not applicable,2026-09-01,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-041,SPI,SPI:SEP1,2026-08-26,Not applicable,2026-08-18,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-041,ANT,ANT:SEP2,2026-08-26,Not applicable,2026-08-21,"Inspection completed, condition not present. Records attached."
+FLASH-2026-041,POL,POL:SEP2,2026-08-26,Not applicable,2026-09-14,"Inspection completed, condition not present. Records attached."
+FLASH-2026-041,CAS,CAS:SEP1,2026-08-26,Applicable,2026-08-01,
+FLASH-2026-041,BEL,BEL:SEP1,2026-08-26,Not applicable,2026-08-14,Modification already implemented during previous campaign.
+FLASH-2026-041,ACR,ACR:SEP2,2026-08-26,Not applicable,2026-08-16,Modification already implemented during previous campaign.
+FLASH-2026-042,ALD,,2026-09-26,Not applicable,2026-09-15,Procedure on board already contains the control described in the alert.
+FLASH-2026-042,CAP,,2026-09-26,Not applicable,2026-09-10,Task is not performed on this installation.
+FLASH-2026-042,MIR,,2026-09-26,Not applicable,2026-10-13,Procedure on board already contains the control described in the alert.
+FLASH-2026-042,RIG,,2026-09-26,Not applicable,2026-09-18,Procedure on board already contains the control described in the alert.
+FLASH-2026-042,DEN,,2026-09-26,Not applicable,2026-10-03,Task is not performed on this installation.
+FLASH-2026-042,ALT,,2026-09-26,Not applicable,2026-09-11,Task is not performed on this installation.
+FLASH-2026-042,VEG,,2026-09-26,Not applicable,2026-09-26,Task is not performed on this installation.
+FLASH-2026-042,SPI,,2026-09-26,Applicable,2026-09-01,
+FLASH-2026-042,ANT,,2026-09-26,Not applicable,2026-09-25,Task is not performed on this installation.
+FLASH-2026-042,POL,,2026-09-26,Not applicable,2026-09-10,Task is not performed on this installation.
+FLASH-2026-042,CAS,,2026-09-26,Not applicable,2026-10-12,Procedure on board already contains the control described in the alert.
+FLASH-2026-042,BEL,,2026-09-26,Applicable,2026-09-18,
+FLASH-2026-042,ACR,,2026-09-26,Not applicable,2026-09-09,Task is not performed on this installation.
+FLASH-2024-042,ALD,ALD:MWN,2024-07-28,Applicable,2024-08-12,
+FLASH-2024-042,CAP,CAP:HWR,2024-07-28,Not applicable,2024-08-02,Modification already implemented during previous campaign.
+FLASH-2024-042,MIR,MIR:MWN,2024-07-28,Applicable,2024-07-07,
+FLASH-2024-042,RIG,RIG:MWN,2024-07-28,Applicable,2024-07-11,
+FLASH-2024-042,ALT,ALT:HWR,2024-07-28,Not applicable,2024-07-19,Modification already implemented during previous campaign.
+FLASH-2024-042,VEG,VEG:HWR,2024-07-28,Applicable,2024-08-12,
+FLASH-2024-042,CAS,CAS:MWN,2024-07-28,Not applicable,2024-07-06,"Inspection completed, condition not present. Records attached."
+FLASH-2024-042,ACR,ACR:MWN,2024-07-28,Applicable,2024-07-20,
+FLASH-2025-050,ALD,ALD:LB2,2025-02-10,Applicable,2025-02-08,
+FLASH-2025-050,MIR,MIR:LB1,2025-02-10,Not applicable,2025-01-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-050,DEN,DEN:LB1,2025-02-10,Not applicable,2025-01-17,Modification already implemented during previous campaign.
+FLASH-2025-050,ALT,ALT:LB2,2025-02-10,Applicable,2025-02-28,
+FLASH-2025-050,VEG,VEG:LB2,2025-02-10,Applicable,2025-02-26,
+FLASH-2025-050,SPI,SPI:LB2,2025-02-10,Not applicable,2025-02-02,"Inspection completed, condition not present. Records attached."
+FLASH-2025-050,ANT,ANT:LB1,2025-02-10,Applicable,2025-02-08,
+FLASH-2025-050,POL,POL:LB2,2025-02-10,Not applicable,2025-01-23,"Inspection completed, condition not present. Records attached."
+FLASH-2025-050,ELE,ELE:LB1,2025-02-10,Not applicable,2025-01-25,Modification already implemented during previous campaign.
+FLASH-2025-051,ALD,,2025-04-08,Applicable,2025-04-04,
+FLASH-2025-051,CAP,,2025-04-08,Not applicable,2025-03-18,Procedure on board already contains the control described in the alert.
+FLASH-2025-051,MIR,,2025-04-08,Applicable,2025-03-18,
+FLASH-2025-051,RIG,,2025-04-08,Not applicable,2025-03-26,Task is not performed on this installation.
+FLASH-2025-051,DEN,,2025-04-08,Not applicable,2025-03-27,Task is not performed on this installation.
+FLASH-2025-051,ALT,,2025-04-08,Not applicable,2025-04-08,Procedure on board already contains the control described in the alert.
+FLASH-2025-051,VEG,,2025-04-08,Not applicable,2025-03-24,Task is not performed on this installation.
+FLASH-2025-051,SPI,,2025-04-08,Applicable,2025-04-24,
+FLASH-2025-051,ANT,,2025-04-08,Not applicable,2025-03-28,Task is not performed on this installation.
+FLASH-2025-051,POL,,2025-04-08,Not applicable,2025-04-02,Procedure on board already contains the control described in the alert.
+FLASH-2025-051,CAS,,2025-04-08,Not applicable,2025-04-17,Task is not performed on this installation.
+FLASH-2025-051,ELE,,2025-04-08,Applicable,2025-04-05,
+FLASH-2025-051,ACR,,2025-04-08,Applicable,2025-03-16,
+FLASH-2025-052,ALD,ALD:GTG2,2025-04-13,Not applicable,2025-03-23,Modification already implemented during previous campaign.
+FLASH-2025-052,CAP,CAP:GTG1,2025-04-13,Applicable,2025-03-29,
+FLASH-2025-052,MIR,MIR:GTG3,2025-04-13,Applicable,2025-04-11,
+FLASH-2025-052,RIG,RIG:GTG3,2025-04-13,Not applicable,2025-03-30,Modification already implemented during previous campaign.
+FLASH-2025-052,ALT,ALT:GTG1,2025-04-13,Applicable,2025-03-20,
+FLASH-2025-052,VEG,VEG:GTG3,2025-04-13,Applicable,2025-03-19,
+FLASH-2025-052,SPI,SPI:GTG3,2025-04-13,Applicable,2025-04-15,
+FLASH-2025-052,POL,POL:GTG1,2025-04-13,Not applicable,2025-04-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-052,CAS,CAS:GTG2,2025-04-13,Not applicable,2025-04-07,Modification already implemented during previous campaign.
+FLASH-2025-053,ALD,ALD:HRL,2025-07-21,Not applicable,2025-08-09,Modification already implemented during previous campaign.
+FLASH-2025-053,CAP,CAP:HRL,2025-07-21,Not applicable,2025-07-06,"Inspection completed, condition not present. Records attached."
+FLASH-2025-053,MIR,MIR:HRL,2025-07-21,Not applicable,2025-07-14,Modification already implemented during previous campaign.
+FLASH-2025-053,RIG,RIG:HRL,2025-07-21,Not applicable,2025-07-14,Modification already implemented during previous campaign.
+FLASH-2025-053,DEN,DEN:HRL,2025-07-21,Not applicable,2025-07-23,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-053,ALT,ALT:HRL,2025-07-21,Not applicable,2025-08-09,"Inspection completed, condition not present. Records attached."
+FLASH-2025-053,VEG,VEG:HRL,2025-07-21,Not applicable,2025-07-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-053,SPI,SPI:HRL,2025-07-21,Not applicable,2025-07-02,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-053,ANT,ANT:HRL,2025-07-21,Not applicable,2025-07-03,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-053,POL,POL:HRL,2025-07-21,Applicable,2025-07-09,
+FLASH-2025-053,CAS,CAS:HRL,2025-07-21,Not applicable,2025-06-26,"Inspection completed, condition not present. Records attached."
+FLASH-2025-053,ELE,ELE:HRL,2025-07-21,Applicable,2025-06-26,
+FLASH-2025-053,ACR,ACR:HRL,2025-07-21,Not applicable,2025-07-29,Equipment on board is a different variant; failure mode not credible.
+FLASH-2025-054,ALD,ALD:CMP2,2025-09-18,Applicable,2025-09-16,
+FLASH-2025-054,CAP,CAP:CMP1,2025-09-18,Applicable,2025-09-04,
+FLASH-2025-054,ALT,ALT:CMP1,2025-09-18,Not applicable,2025-09-27,"Inspection completed, condition not present. Records attached."
+FLASH-2025-054,SPI,SPI:CMP1,2025-09-18,Not applicable,2025-10-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-054,ANT,ANT:CMP2,2025-09-18,Applicable,2025-09-23,
+FLASH-2025-054,POL,POL:CMP2,2025-09-18,Not applicable,2025-09-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-054,CAS,CAS:CMP1,2025-09-18,Applicable,2025-09-17,
+FLASH-2025-054,ELE,ELE:CMP1,2025-09-18,Applicable,2025-08-31,
+FLASH-2025-054,ACR,ACR:CMP1,2025-09-18,Applicable,2025-08-29,
+FLASH-2026-043,ALD,ALD:SEP2,2026-06-18,Not applicable,2026-06-08,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-043,CAP,CAP:SEP1,2026-06-18,Not applicable,2026-05-26,Modification already implemented during previous campaign.
+FLASH-2026-043,MIR,MIR:SEP1,2026-06-18,Applicable,2026-06-16,
+FLASH-2026-043,RIG,RIG:SEP2,2026-06-18,Not applicable,2026-05-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-043,DEN,DEN:SEP2,2026-06-18,Applicable,2026-07-07,
+FLASH-2026-043,ALT,ALT:SEP2,2026-06-18,Not applicable,2026-07-06,Modification already implemented during previous campaign.
+FLASH-2026-043,VEG,VEG:SEP1,2026-06-18,Not applicable,2026-06-25,Modification already implemented during previous campaign.
+FLASH-2026-043,SPI,SPI:SEP2,2026-06-18,Applicable,2026-05-30,
+FLASH-2026-043,ANT,ANT:SEP1,2026-06-18,Applicable,2026-07-04,
+FLASH-2026-043,POL,POL:SEP2,2026-06-18,Not applicable,2026-05-26,"Inspection completed, condition not present. Records attached."
+FLASH-2026-043,CAS,CAS:SEP1,2026-06-18,Not applicable,2026-06-16,"Inspection completed, condition not present. Records attached."
+FLASH-2026-043,ELE,ELE:SEP2,2026-06-18,Not applicable,2026-05-24,"Inspection completed, condition not present. Records attached."
+FLASH-2026-043,ACR,ACR:SEP2,2026-06-18,Not applicable,2026-05-31,Modification already implemented during previous campaign.
+FLASH-2024-043,ALD,,2024-02-27,Not applicable,2024-02-03,Task is not performed on this installation.
+FLASH-2024-043,CAP,,2024-02-27,Not applicable,2024-02-02,Task is not performed on this installation.
+FLASH-2024-043,MIR,,2024-02-27,Applicable,2024-02-21,
+FLASH-2024-043,RIG,,2024-02-27,Not applicable,2024-02-10,Procedure on board already contains the control described in the alert.
+FLASH-2024-043,DEN,,2024-02-27,Applicable,2024-02-24,
+FLASH-2024-043,ALT,,2024-02-27,Applicable,2024-02-06,
+FLASH-2024-043,VEG,,2024-02-27,Not applicable,2024-02-29,Task is not performed on this installation.
+FLASH-2024-043,SPI,,2024-02-27,Not applicable,2024-03-14,Task is not performed on this installation.
+FLASH-2024-043,ANT,,2024-02-27,Not applicable,2024-03-13,Task is not performed on this installation.
+FLASH-2024-043,CAS,,2024-02-27,Applicable,2024-02-27,
+FLASH-2024-043,ELE,,2024-02-27,Applicable,2024-03-14,
+FLASH-2024-043,BEL,,2024-02-27,Applicable,2024-02-29,
+FLASH-2024-044,ALD,,2024-05-08,Not applicable,2024-04-30,Task is not performed on this installation.
+FLASH-2024-044,CAP,,2024-05-08,Not applicable,2024-04-15,Procedure on board already contains the control described in the alert.
+FLASH-2024-044,MIR,,2024-05-08,Not applicable,2024-04-30,Procedure on board already contains the control described in the alert.
+FLASH-2024-044,RIG,,2024-05-08,Applicable,2024-05-06,
+FLASH-2024-044,DEN,,2024-05-08,Not applicable,2024-05-16,Task is not performed on this installation.
+FLASH-2024-044,ALT,,2024-05-08,Not applicable,2024-05-27,Task is not performed on this installation.
+FLASH-2024-044,VEG,,2024-05-08,Not applicable,2024-05-17,Procedure on board already contains the control described in the alert.
+FLASH-2024-044,SPI,,2024-05-08,Not applicable,2024-05-01,Procedure on board already contains the control described in the alert.
+FLASH-2024-044,ANT,,2024-05-08,Applicable,2024-05-26,
+FLASH-2024-044,CAS,,2024-05-08,Applicable,2024-05-08,
+FLASH-2024-044,ELE,,2024-05-08,Not applicable,2024-04-21,Task is not performed on this installation.
+FLASH-2024-044,BEL,,2024-05-08,Not applicable,2024-04-23,Procedure on board already contains the control described in the alert.
+FLASH-2024-045,ALD,ALD:SRU,2024-06-21,Applicable,2024-07-10,
+FLASH-2024-045,CAP,CAP:SRU,2024-06-21,Not applicable,2024-05-28,Modification already implemented during previous campaign.
+FLASH-2024-045,MIR,MIR:PWT,2024-06-21,Not applicable,2024-06-12,"Inspection completed, condition not present. Records attached."
+FLASH-2024-045,RIG,RIG:PWT,2024-06-21,Applicable,2024-06-16,
+FLASH-2024-045,DEN,DEN:PWT,2024-06-21,Not applicable,2024-06-28,"Inspection completed, condition not present. Records attached."
+FLASH-2024-045,VEG,VEG:SRU,2024-06-21,Not applicable,2024-06-13,"Inspection completed, condition not present. Records attached."
+FLASH-2024-045,SPI,SPI:PWT,2024-06-21,Not applicable,2024-06-17,"Inspection completed, condition not present. Records attached."
+FLASH-2024-045,ANT,ANT:PWT,2024-06-21,Applicable,2024-07-08,
+FLASH-2024-045,CAS,CAS:SRU,2024-06-21,Not applicable,2024-06-04,"Inspection completed, condition not present. Records attached."
+FLASH-2024-045,BEL,BEL:PWT,2024-06-21,Applicable,2024-06-17,
+FLASH-2024-046,ALD,,2024-12-03,Not applicable,2024-12-12,Procedure on board already contains the control described in the alert.
+FLASH-2024-046,CAP,,2024-12-03,Not applicable,2024-11-09,Task is not performed on this installation.
+FLASH-2024-046,MIR,,2024-12-03,Not applicable,2024-11-15,Procedure on board already contains the control described in the alert.
+FLASH-2024-046,RIG,,2024-12-03,Not applicable,2024-12-04,Task is not performed on this installation.
+FLASH-2024-046,DEN,,2024-12-03,Applicable,2024-12-22,
+FLASH-2024-046,ALT,,2024-12-03,Not applicable,2024-12-01,Task is not performed on this installation.
+FLASH-2024-046,VEG,,2024-12-03,Applicable,2024-11-09,
+FLASH-2024-046,SPI,,2024-12-03,Not applicable,2024-11-15,Procedure on board already contains the control described in the alert.
+FLASH-2024-046,ANT,,2024-12-03,Not applicable,2024-11-16,Procedure on board already contains the control described in the alert.
+FLASH-2024-046,CAS,,2024-12-03,Not applicable,2024-11-28,Procedure on board already contains the control described in the alert.
+FLASH-2024-046,ELE,,2024-12-03,Applicable,2024-12-11,
+FLASH-2024-046,BEL,,2024-12-03,Not applicable,2024-11-21,Task is not performed on this installation.
+FLASH-2025-055,CAP,CAP:SWV,2025-03-06,Applicable,2025-02-19,
+FLASH-2025-055,SPI,SPI:SWV,2025-03-06,Not applicable,2025-03-08,Modification already implemented during previous campaign.
+FLASH-2025-055,ANT,ANT:SWV,2025-03-06,Not applicable,2025-03-14,Modification already implemented during previous campaign.
+FLASH-2025-055,POL,POL:SWV,2025-03-06,Applicable,2025-02-18,
+FLASH-2025-055,ELE,ELE:SWV,2025-03-06,Not applicable,2025-02-18,"Inspection completed, condition not present. Records attached."
+FLASH-2025-055,BEL,BEL:SWV,2025-03-06,Applicable,2025-02-19,
+FLASH-2025-056,ALD,,2025-04-19,Applicable,2025-05-06,
+FLASH-2025-056,CAP,,2025-04-19,Not applicable,2025-03-30,Task is not performed on this installation.
+FLASH-2025-056,MIR,,2025-04-19,Applicable,2025-04-25,
+FLASH-2025-056,RIG,,2025-04-19,Not applicable,2025-04-17,Task is not performed on this installation.
+FLASH-2025-056,DEN,,2025-04-19,Applicable,2025-03-28,
+FLASH-2025-056,ALT,,2025-04-19,Not applicable,2025-03-28,Procedure on board already contains the control described in the alert.
+FLASH-2025-056,VEG,,2025-04-19,Applicable,2025-04-03,
+FLASH-2025-056,SPI,,2025-04-19,Not applicable,2025-05-04,Task is not performed on this installation.
+FLASH-2025-056,ANT,,2025-04-19,Not applicable,2025-04-26,Procedure on board already contains the control described in the alert.
+FLASH-2025-056,POL,,2025-04-19,Applicable,2025-04-13,
+FLASH-2025-056,CAS,,2025-04-19,Applicable,2025-04-17,
+FLASH-2025-056,ELE,,2025-04-19,Not applicable,2025-04-12,Procedure on board already contains the control described in the alert.
+FLASH-2025-056,BEL,,2025-04-19,Not applicable,2025-05-05,Procedure on board already contains the control described in the alert.
+FLASH-2025-057,ALD,,2025-05-03,Not applicable,2025-04-26,Task is not performed on this installation.
+FLASH-2025-057,CAP,,2025-05-03,Not applicable,2025-05-12,Task is not performed on this installation.
+FLASH-2025-057,MIR,,2025-05-03,Not applicable,2025-05-01,Procedure on board already contains the control described in the alert.
+FLASH-2025-057,RIG,,2025-05-03,Not applicable,2025-04-10,Procedure on board already contains the control described in the alert.
+FLASH-2025-057,DEN,,2025-05-03,Applicable,2025-04-25,
+FLASH-2025-057,ALT,,2025-05-03,Not applicable,2025-04-19,Task is not performed on this installation.
+FLASH-2025-057,VEG,,2025-05-03,Not applicable,2025-05-22,Task is not performed on this installation.
+FLASH-2025-057,SPI,,2025-05-03,Applicable,2025-04-17,
+FLASH-2025-057,ANT,,2025-05-03,Applicable,2025-05-05,
+FLASH-2025-057,POL,,2025-05-03,Applicable,2025-04-12,
+FLASH-2025-057,CAS,,2025-05-03,Applicable,2025-05-05,
+FLASH-2025-057,ELE,,2025-05-03,Applicable,2025-04-23,
+FLASH-2025-057,BEL,,2025-05-03,Not applicable,2025-04-14,Task is not performed on this installation.
+FLASH-2025-058,ALD,ALD:CR1,2025-05-19,Applicable,2025-04-28,
+FLASH-2025-058,CAP,CAP:CR3,2025-05-19,Applicable,2025-06-07,
+FLASH-2025-058,MIR,MIR:CR1,2025-05-19,Not applicable,2025-05-12,Modification already implemented during previous campaign.
+FLASH-2025-058,RIG,RIG:CR1,2025-05-19,Applicable,2025-05-18,
+FLASH-2025-058,DEN,DEN:CR2,2025-05-19,Applicable,2025-04-26,
+FLASH-2025-058,ALT,ALT:CR3,2025-05-19,Applicable,2025-05-01,
+FLASH-2025-058,VEG,VEG:CR3,2025-05-19,Applicable,2025-04-24,
+FLASH-2025-058,SPI,SPI:CR2,2025-05-19,Not applicable,2025-05-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-058,ANT,ANT:CR2,2025-05-19,Applicable,2025-05-18,
+FLASH-2025-058,POL,POL:CR2,2025-05-19,Applicable,2025-05-14,
+FLASH-2025-058,CAS,CAS:CR1,2025-05-19,Applicable,2025-05-10,
+FLASH-2025-058,ELE,ELE:CR3,2025-05-19,Applicable,2025-04-27,
+FLASH-2025-058,BEL,BEL:CR3,2025-05-19,Not applicable,2025-05-19,"Inspection completed, condition not present. Records attached."
+FLASH-2025-059,ALD,ALD:FWP2,2025-06-10,Not applicable,2025-06-08,Modification already implemented during previous campaign.
+FLASH-2025-059,CAP,CAP:FWP1,2025-06-10,Not applicable,2025-06-09,"Inspection completed, condition not present. Records attached."
+FLASH-2025-059,ALT,ALT:FWP1,2025-06-10,Not applicable,2025-05-16,Modification already implemented during previous campaign.
+FLASH-2025-059,VEG,VEG:FWP1,2025-06-10,Applicable,2025-06-12,
+FLASH-2025-059,SPI,SPI:FWP2,2025-06-10,Not applicable,2025-06-19,Modification already implemented during previous campaign.
+FLASH-2025-059,ANT,ANT:FWP1,2025-06-10,Applicable,2025-05-24,
+FLASH-2025-059,POL,POL:FWP1,2025-06-10,Applicable,2025-05-23,
+FLASH-2025-059,BEL,BEL:FWP2,2025-06-10,Not applicable,2025-06-17,"Inspection completed, condition not present. Records attached."
+FLASH-2025-060,ALD,ALD:SRU,2025-10-20,Not applicable,2025-10-03,"Inspection completed, condition not present. Records attached."
+FLASH-2025-060,CAP,CAP:SRU,2025-10-20,Applicable,2025-10-21,
+FLASH-2025-060,MIR,MIR:PWT,2025-10-20,Not applicable,2025-10-20,"Inspection completed, condition not present. Records attached."
+FLASH-2025-060,RIG,RIG:PWT,2025-10-20,Not applicable,2025-09-28,Modification already implemented during previous campaign.
+FLASH-2025-060,DEN,DEN:PWT,2025-10-20,Not applicable,2025-10-04,"Inspection completed, condition not present. Records attached."
+FLASH-2025-060,VEG,VEG:SRU,2025-10-20,Not applicable,2025-10-28,Modification already implemented during previous campaign.
+FLASH-2025-060,SPI,SPI:PWT,2025-10-20,Not applicable,2025-10-19,Modification already implemented during previous campaign.
+FLASH-2025-060,ANT,ANT:PWT,2025-10-20,Not applicable,2025-10-19,Modification already implemented during previous campaign.
+FLASH-2025-060,POL,POL:SRU,2025-10-20,Not applicable,2025-10-21,Modification already implemented during previous campaign.
+FLASH-2025-060,CAS,CAS:SRU,2025-10-20,Applicable,2025-10-15,
+FLASH-2025-060,BEL,BEL:SRU,2025-10-20,Not applicable,2025-11-04,Modification already implemented during previous campaign.
+FLASH-2026-044,ALD,,2026-07-23,Not applicable,2026-07-22,Procedure on board already contains the control described in the alert.
+FLASH-2026-044,CAP,,2026-07-23,Applicable,2026-07-14,
+FLASH-2026-044,MIR,,2026-07-23,Applicable,2026-07-29,
+FLASH-2026-044,RIG,,2026-07-23,Applicable,2026-07-13,
+FLASH-2026-044,DEN,,2026-07-23,Not applicable,2026-08-09,Procedure on board already contains the control described in the alert.
+FLASH-2026-044,ALT,,2026-07-23,Applicable,2026-06-30,
+FLASH-2026-044,VEG,,2026-07-23,Not applicable,2026-06-29,Task is not performed on this installation.
+FLASH-2026-044,SPI,,2026-07-23,Not applicable,2026-06-30,Task is not performed on this installation.
+FLASH-2026-044,ANT,,2026-07-23,Not applicable,2026-08-07,Procedure on board already contains the control described in the alert.
+FLASH-2026-044,POL,,2026-07-23,Applicable,2026-07-06,
+FLASH-2026-044,CAS,,2026-07-23,Not applicable,2026-07-18,Procedure on board already contains the control described in the alert.
+FLASH-2026-044,ELE,,2026-07-23,Not applicable,2026-07-04,Task is not performed on this installation.
+FLASH-2026-044,BEL,,2026-07-23,Applicable,2026-07-21,
+FLASH-2026-045,ALD,,2026-08-15,Not applicable,2026-08-31,Procedure on board already contains the control described in the alert.
+FLASH-2026-045,CAP,,2026-08-15,Not applicable,2026-08-20,Procedure on board already contains the control described in the alert.
+FLASH-2026-045,MIR,,2026-08-15,Applicable,2026-08-01,
+FLASH-2026-045,RIG,,2026-08-15,Not applicable,2026-08-31,Procedure on board already contains the control described in the alert.
+FLASH-2026-045,DEN,,2026-08-15,Applicable,2026-08-16,
+FLASH-2026-045,ALT,,2026-08-15,Not applicable,2026-08-01,Procedure on board already contains the control described in the alert.
+FLASH-2026-045,VEG,,2026-08-15,Applicable,2026-08-14,
+FLASH-2026-045,SPI,,2026-08-15,Not applicable,2026-08-14,Task is not performed on this installation.
+FLASH-2026-045,ANT,,2026-08-15,Applicable,2026-08-01,
+FLASH-2026-045,POL,,2026-08-15,Applicable,2026-07-25,
+FLASH-2026-045,CAS,,2026-08-15,Not applicable,2026-08-12,Task is not performed on this installation.
+FLASH-2026-045,ELE,,2026-08-15,Not applicable,2026-08-02,Task is not performed on this installation.
+FLASH-2026-045,BEL,,2026-08-15,Not applicable,2026-07-26,Procedure on board already contains the control described in the alert.
+FLASH-2026-046,ALD,,2026-09-06,Not applicable,2026-08-19,Task is not performed on this installation.
+FLASH-2026-046,CAP,,2026-09-06,Applicable,2026-08-15,
+FLASH-2026-046,MIR,,2026-09-06,Applicable,2026-08-14,
+FLASH-2026-046,RIG,,2026-09-06,Not applicable,2026-09-05,Task is not performed on this installation.
+FLASH-2026-046,DEN,,2026-09-06,Applicable,2026-09-21,
+FLASH-2026-046,ALT,,2026-09-06,Not applicable,2026-08-22,Procedure on board already contains the control described in the alert.
+FLASH-2026-046,VEG,,2026-09-06,Not applicable,2026-08-26,Procedure on board already contains the control described in the alert.
+FLASH-2026-046,SPI,,2026-09-06,Applicable,2026-08-25,
+FLASH-2026-046,ANT,,2026-09-06,Not applicable,2026-09-04,Procedure on board already contains the control described in the alert.
+FLASH-2026-046,POL,,2026-09-06,Not applicable,2026-09-08,Task is not performed on this installation.
+FLASH-2026-046,CAS,,2026-09-06,Not applicable,2026-08-22,Task is not performed on this installation.
+FLASH-2026-046,ELE,,2026-09-06,Not applicable,2026-08-27,Procedure on board already contains the control described in the alert.
+FLASH-2026-046,BEL,,2026-09-06,Not applicable,2026-08-22,Procedure on board already contains the control described in the alert.
+FLASH-2026-047,ALD,ALD:SEP1,2026-11-19,Not applicable,2026-10-25,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-047,CAP,CAP:SEP1,2026-11-19,Not applicable,2026-11-08,Modification already implemented during previous campaign.
+FLASH-2026-047,MIR,MIR:SEP2,2026-11-19,Not applicable,2026-12-05,"Inspection completed, condition not present. Records attached."
+FLASH-2026-047,RIG,RIG:SEP2,2026-11-19,Not applicable,2026-11-26,Equipment on board is a different variant; failure mode not credible.
+FLASH-2026-047,DEN,DEN:SEP2,2026-11-19,Applicable,2026-11-18,
+FLASH-2026-047,ALT,ALT:SEP1,2026-11-19,Not applicable,2026-11-10,Modification already implemented during previous campaign.
+FLASH-2026-047,VEG,VEG:SEP2,2026-11-19,Applicable,2026-11-19,
+FLASH-2026-047,SPI,SPI:SEP1,2026-11-19,Not applicable,2026-11-19,"Inspection completed, condition not present. Records attached."
+FLASH-2026-047,ANT,ANT:SEP1,2026-11-19,Not applicable,2026-11-10,Modification already implemented during previous campaign.
+FLASH-2026-047,POL,POL:SEP1,2026-11-19,Not applicable,2026-10-27,Modification already implemented during previous campaign.
+FLASH-2026-047,CAS,CAS:SEP1,2026-11-19,Applicable,2026-10-30,
+FLASH-2026-047,ELE,ELE:SEP1,2026-11-19,Applicable,2026-10-30,
+FLASH-2026-047,BEL,BEL:SEP1,2026-11-19,Not applicable,2026-10-29,Equipment on board is a different variant; failure mode not credible.
