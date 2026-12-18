@@ -1,0 +1,8 @@
+# Data generation uses the standard library only.
+# The notebook and its build script need:
+pandas>=2.2
+matplotlib>=3.8
+numpy>=1.26
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29

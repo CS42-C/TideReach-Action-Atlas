@@ -1,0 +1,11 @@
+Copyright (c) 2026 Francisco Costa. All rights reserved.
+
+This repository and its contents (source code, data model, generated data, documentation,
+images and design) are published for viewing only. No permission is granted to copy,
+modify, distribute, sublicense, or use any part of it, in whole or in part, for any purpose,
+commercial or otherwise, without prior written authorisation from the author, given case by case.
+
+Third-party components keep their own licences:
+  - three.js (docs/assets/vendor), MIT licence, see docs/assets/vendor/THREE-LICENSE.txt
+  - The earth texture (docs/assets/data/earth.jpg) is drawn from Natural Earth data
+    (public domain) via the world-atlas package.
