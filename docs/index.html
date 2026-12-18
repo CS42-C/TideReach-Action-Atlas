@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidereach Offshore · Action Atlas</title>
+  <meta name="claude:search" content="An interactive 3D atlas of safety incidents, flash alerts and actions for a fictional offshore oil operator. You spin a dark globe of sites, open a vessel or office building in 3D and click down to modules, rooms and equipment to see open and overdue actions. It also has an incident classification matrix, alert tracking and analytics charts, like an HSE action tracker or operations dashboard.">
+  <meta name="description" content="Incidents, flash alerts and actions across a global FPSO fleet, explored from the globe down to the equipment. Synthetic data.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script type="importmap">
+    { "imports": { "three": "./assets/vendor/three.module.min.js", "three/addons/": "./assets/vendor/addons/" } }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M2 20c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M2 26c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 4 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".5"/>
+        <path d="M16 4l5 9H11z" fill="currentColor"/>
+      </svg>
+      <div>
+        <div class="brand-name">Tidereach Offshore</div>
+        <div class="brand-sub">Action Atlas</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab is-active" data-view="atlas" role="tab">Atlas</button>
+      <button class="tab" data-view="incidents" role="tab">Incidents &amp; alerts</button>
+      <button class="tab" data-view="analytics" role="tab">Analytics</button>
+      <button class="tab" data-view="about" role="tab">About</button>
+    </nav>
+    <div class="asof" id="asof"></div>
+  </header>
+
+  <section class="filters" id="filters" aria-label="Filters"></section>
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+  <main class="stage">
+    <section class="view is-active" id="view-atlas">
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="scene"></canvas>
+        <div class="labels" id="labels"></div>
+        <nav class="crumbs" id="crumbs"></nav>
+        <div class="scene-tools" id="scene-tools"></div>
+        <div class="legend" id="legend"></div>
+        <div class="fade" id="fade"></div>
+        <div class="loading" id="loading"><div class="spinner"></div><span>Loading fleet</span></div>
+      </div>
+      <aside class="panel" id="panel"></aside>
+    </section>
+
+    <section class="view" id="view-incidents"></section>
+    <section class="view" id="view-analytics"></section>
+    <section class="view" id="view-about"></section>
+  </main>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawer-close" aria-label="Close">×</button>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+  <div class="tip" id="tip" role="tooltip"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
